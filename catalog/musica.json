@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-11-28T15:37:58.306730+00:00",
-  "count": 451,
+  "updatedAt": "2026-11-29T15:41:35.192376+00:00",
+  "count": 452,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -12973,6 +12973,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
       "validatedAt": "2026-10-20T16:37:52.019947+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:1275",
+      "source": "pixabay",
+      "source_id": "1275",
+      "title": "rotting christ, rock, concert, band, heavy metal, rock concert, music, entertainment, performance, stage, people, crowd, audience, club, light, stage lights, sound, live, party, event, fun, night, nightlife, 130680504",
+      "description": "",
+      "creator": "Vimeo-Free-Videos",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1275/",
+      "sourceUrl": "https://pixabay.com/videos/id-1275/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:55.786941+00:00",
+      "files": [
+        {
+          "name": "rotting christ, rock, concert, band, heavy metal, rock concert, music, entertainment, performance, stage, people, crowd, audience, club, light, stage lights, sound, live, party, event, fun, night, nightlife, 130680504",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/11/07/1275-145116912_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/11/07/1275-145116912_medium.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188417+00:00",
       "moderationPolicy": "paused"
     },
     {

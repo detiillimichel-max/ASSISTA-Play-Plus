@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-11-28T15:37:58.306730+00:00",
-  "count": 521,
+  "updatedAt": "2026-11-29T15:41:35.192376+00:00",
+  "count": 523,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -4299,6 +4299,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:130787",
+      "source": "pixabay",
+      "source_id": "130787",
+      "title": "boy, walking, cartoon, character, green screen, young, 2d animation",
+      "description": "",
+      "creator": "GreenScreenFX",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-130787/",
+      "sourceUrl": "https://pixabay.com/videos/id-130787/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:57.118090+00:00",
+      "files": [
+        {
+          "name": "boy, walking, cartoon, character, green screen, young, 2d animation",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/10/130787-748398315_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/10/130787-748398315_large.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188451+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Breakfas1939",
       "title": "Breakfast Pals",
       "description": "Snap, Crackle and Pop take on Soggy, Mushy and Toughy.",
@@ -4518,6 +4546,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-20T16:19:11.519707+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:3262",
+      "source": "pixabay",
+      "source_id": "3262",
+      "title": "bullet, ring, reflection, tracking shot, ball, shape, round, circle, move, flight, rotation, light, render, computer graphics, computer animation, animation, 3d",
+      "description": "",
+      "creator": "849356",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-3262/",
+      "sourceUrl": "https://pixabay.com/videos/id-3262/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:57.118068+00:00",
+      "files": [
+        {
+          "name": "bullet, ring, reflection, tracking shot, ball, shape, round, circle, move, flight, rotation, light, render, computer graphics, computer animation, animation, 3d",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/05/22/3262-167695261_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/05/22/3262-167695261_large.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188443+00:00",
       "moderationPolicy": "paused"
     },
     {

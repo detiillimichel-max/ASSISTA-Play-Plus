@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-11-28T15:37:58.306730+00:00",
-  "count": 422,
+  "updatedAt": "2026-11-29T15:41:35.192376+00:00",
+  "count": 423,
   "items": [
     {
       "identifier": "32892WingsToGuatemala",
@@ -13313,6 +13313,34 @@
       "playbackUrl": "https://archive.org/download/thehumanitiesabridgetoourselves/thehumanitiesabridgetoourselves.mp4",
       "validatedAt": "2026-10-21T19:42:31.788773+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:7566507",
+      "source": "pexels",
+      "source_id": "7566507",
+      "title": "The Instagrapher — vídeo 7566507",
+      "description": "",
+      "creator": "The Instagrapher",
+      "category": "historia",
+      "thumbnail": "https://images.pexels.com/videos/7566507/pexels-photo-7566507.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/hieroglyphics-on-a-stone-tablet-7566507/",
+      "sourceUrl": "https://www.pexels.com/video/hieroglyphics-on-a-stone-tablet-7566507/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:51.216119+00:00",
+      "files": [
+        {
+          "name": "The Instagrapher — vídeo 7566507",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/7566507/7566507-hd_1920_1080_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/7566507/7566507-hd_1920_1080_24fps.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188289+00:00",
       "moderationPolicy": "paused"
     },
     {

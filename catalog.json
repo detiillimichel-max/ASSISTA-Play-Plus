@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-11-28T15:37:58.306730+00:00",
+  "updatedAt": "2026-11-29T15:41:35.192376+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 117,
-  "multiSourceAcceptedThisRun": 0,
+  "metadataChecksThisRun": 113,
+  "multiSourceAcceptedThisRun": 9,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -18,7 +18,7 @@
     "pixabay": {
       "requests": 1,
       "found": 150,
-      "accepted": 149,
+      "accepted": 147,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -145,7 +145,7 @@
     },
     "peertube:video.blender.org": {
       "requests": 25,
-      "found": 1239,
+      "found": 1241,
       "accepted": 0,
       "errors": 0,
       "status": "below_target_or_insufficient_results",
@@ -191,14 +191,20 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 225,
-      "cacheMisses": 24,
+      "cacheHits": 3,
+      "cacheMisses": 246,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
+        "pexels": 8,
+        "pixabay": 8,
+        "nasa": 134,
+        "wikimedia_commons": 7,
+        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 4
+        "library_of_congress": 3,
+        "internet_archive": 1
       },
       "apiBudgets": {
         "pexels": 60,
@@ -303,7 +309,7 @@
           },
           {
             "type": "request",
-            "error": "The read operation timed out"
+            "error": "HTTP Error 429: Too Many Requests"
           }
         ],
         "other": [
@@ -319,7 +325,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3754,
+  "count": 3763,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -40356,6 +40362,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:130787",
+      "source": "pixabay",
+      "source_id": "130787",
+      "title": "boy, walking, cartoon, character, green screen, young, 2d animation",
+      "description": "",
+      "creator": "GreenScreenFX",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-130787/",
+      "sourceUrl": "https://pixabay.com/videos/id-130787/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:57.118090+00:00",
+      "files": [
+        {
+          "name": "boy, walking, cartoon, character, green screen, young, 2d animation",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/10/130787-748398315_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/10/130787-748398315_large.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188451+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Breakfas1939",
       "title": "Breakfast Pals",
       "description": "Snap, Crackle and Pop take on Soggy, Mushy and Toughy.",
@@ -40575,6 +40609,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-20T16:19:11.519707+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:3262",
+      "source": "pixabay",
+      "source_id": "3262",
+      "title": "bullet, ring, reflection, tracking shot, ball, shape, round, circle, move, flight, rotation, light, render, computer graphics, computer animation, animation, 3d",
+      "description": "",
+      "creator": "849356",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-3262/",
+      "sourceUrl": "https://pixabay.com/videos/id-3262/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:57.118068+00:00",
+      "files": [
+        {
+          "name": "bullet, ring, reflection, tracking shot, ball, shape, round, circle, move, flight, rotation, light, render, computer graphics, computer animation, animation, 3d",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/05/22/3262-167695261_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/05/22/3262-167695261_large.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188443+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -79078,6 +79140,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:106490080",
+      "source": "wikimedia-commons",
+      "source_id": "106490080",
+      "title": "Branches-in-quebec.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jac307&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jac307 (page does not exist)\">Jac307</a>",
+      "category": "filmes",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Branches-in-quebec.webm/500px-Branches-in-quebec.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ABranches-in-quebec.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABranches-in-quebec.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-11-29T15:38:32.797635+00:00",
+      "files": [
+        {
+          "name": "Branches-in-quebec.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Branches-in-quebec.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Branches-in-quebec.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-11-29T15:41:35.188462+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:16786608",
       "source": "pexels",
       "source_id": "16786608",
@@ -80683,6 +80773,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:39009",
+      "source": "pixabay",
+      "source_id": "39009",
+      "title": "cat, animal, sleep, pet, cozyness, white cat, domestic cat",
+      "description": "",
+      "creator": "yeracastelan",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-39009/",
+      "sourceUrl": "https://pixabay.com/videos/id-39009/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:54.689053+00:00",
+      "files": [
+        {
+          "name": "cat, animal, sleep, pet, cozyness, white cat, domestic cat",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_large.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188387+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:233037",
       "source": "pixabay",
       "source_id": "233037",
@@ -81198,6 +81316,34 @@
       "playbackUrl": "https://archive.org/download/cold_sweat.avi/Cold_Sweat.mp4",
       "validatedAt": "2026-10-20T16:17:08.030346+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:128562512",
+      "source": "wikimedia-commons",
+      "source_id": "128562512",
+      "title": "Comment diminuer notre impact environnemental ? Partie 1-L’approche scientifique.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:Graineahumus\" title=\"User:Graineahumus\">Graineahumus</a>",
+      "category": "filmes",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Comment_diminuer_notre_impact_environnemental_%3F_Partie_1-L%E2%80%99approche_scientifique.webm/500px-Comment_diminuer_notre_impact_environnemental_%3F_Partie_1-L%E2%80%99approche_scientifique.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AComment_diminuer_notre_impact_environnemental_%3F_Partie_1-L%E2%80%99approche_scientifique.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AComment_diminuer_notre_impact_environnemental_%3F_Partie_1-L%E2%80%99approche_scientifique.webm",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-11-29T15:38:37.073025+00:00",
+      "files": [
+        {
+          "name": "Comment diminuer notre impact environnemental ? Partie 1-L’approche scientifique.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Comment_diminuer_notre_impact_environnemental_%3F_Partie_1-L%E2%80%99approche_scientifique.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Comment_diminuer_notre_impact_environnemental_%3F_Partie_1-L%E2%80%99approche_scientifique.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-11-29T15:41:35.188521+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -86236,6 +86382,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:386858",
+      "source": "pixabay",
+      "source_id": "386858",
+      "title": "horses, nature, landscape, animal, mammal, traveling",
+      "description": "",
+      "creator": "Turkuphoto",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-386858/",
+      "sourceUrl": "https://pixabay.com/videos/id-386858/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:54.689037+00:00",
+      "files": [
+        {
+          "name": "horses, nature, landscape, animal, mammal, traveling",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/11/03/386858_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/11/03/386858_large.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188377+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "house.-1977.1080p.-blu-ray.x-264.-aac-yts.-mx",
       "title": "House (1977)",
       "description": "Hausu",
@@ -86602,6 +86776,34 @@
       "playbackUrl": "https://archive.org/download/InternationalCrime1938/InternationalCrime720p.mp4",
       "validatedAt": "2026-10-20T16:17:55.591064+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:203792306",
+      "source": "wikimedia-commons",
+      "source_id": "203792306",
+      "title": "Invitación a conocer la Sala Museal Orreguinaː Desde el rio a la pampa.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:Futuropopular\" title=\"User:Futuropopular\">Futuropopular</a>",
+      "category": "filmes",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Invitaci%C3%B3n_a_conocer_la_Sala_Museal_Orreguina%CB%90_Desde_el_rio_a_la_pampa.webm/500px-Invitaci%C3%B3n_a_conocer_la_Sala_Museal_Orreguina%CB%90_Desde_el_rio_a_la_pampa.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AInvitaci%C3%B3n_a_conocer_la_Sala_Museal_Orreguina%CB%90_Desde_el_rio_a_la_pampa.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AInvitaci%C3%B3n_a_conocer_la_Sala_Museal_Orreguina%CB%90_Desde_el_rio_a_la_pampa.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-11-29T15:38:36.020770+00:00",
+      "files": [
+        {
+          "name": "Invitación a conocer la Sala Museal Orreguinaː Desde el rio a la pampa.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Invitaci%C3%B3n_a_conocer_la_Sala_Museal_Orreguina%CB%90_Desde_el_rio_a_la_pampa.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Invitaci%C3%B3n_a_conocer_la_Sala_Museal_Orreguina%CB%90_Desde_el_rio_a_la_pampa.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-11-29T15:41:35.188504+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -115511,6 +115713,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:7566507",
+      "source": "pexels",
+      "source_id": "7566507",
+      "title": "The Instagrapher — vídeo 7566507",
+      "description": "",
+      "creator": "The Instagrapher",
+      "category": "historia",
+      "thumbnail": "https://images.pexels.com/videos/7566507/pexels-photo-7566507.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/hieroglyphics-on-a-stone-tablet-7566507/",
+      "sourceUrl": "https://www.pexels.com/video/hieroglyphics-on-a-stone-tablet-7566507/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:51.216119+00:00",
+      "files": [
+        {
+          "name": "The Instagrapher — vídeo 7566507",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/7566507/7566507-hd_1920_1080_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/7566507/7566507-hd_1920_1080_24fps.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188289+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:7574278",
       "source": "pexels",
       "source_id": "7574278",
@@ -131484,6 +131714,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
       "validatedAt": "2026-10-20T16:37:52.019947+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:1275",
+      "source": "pixabay",
+      "source_id": "1275",
+      "title": "rotting christ, rock, concert, band, heavy metal, rock concert, music, entertainment, performance, stage, people, crowd, audience, club, light, stage lights, sound, live, party, event, fun, night, nightlife, 130680504",
+      "description": "",
+      "creator": "Vimeo-Free-Videos",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1275/",
+      "sourceUrl": "https://pixabay.com/videos/id-1275/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-29T15:37:55.786941+00:00",
+      "files": [
+        {
+          "name": "rotting christ, rock, concert, band, heavy metal, rock concert, music, entertainment, performance, stage, people, crowd, audience, club, light, stage lights, sound, live, party, event, fun, night, nightlife, 130680504",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/11/07/1275-145116912_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/11/07/1275-145116912_medium.mp4",
+      "validatedAt": "2026-11-29T15:41:35.188417+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -158200,13 +158458,13 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 659,
+      "count": 664,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 521,
+      "count": 523,
       "path": "catalog/desenhos.json"
     },
     {
@@ -158230,7 +158488,7 @@
     {
       "key": "historia",
       "title": "História",
-      "count": 422,
+      "count": 423,
       "path": "catalog/historia.json"
     },
     {
@@ -158242,7 +158500,7 @@
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 451,
+      "count": 452,
       "path": "catalog/musica.json"
     }
   ],
