@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-11-29T15:41:35.192376+00:00",
+  "updatedAt": "2026-11-30T19:22:49.526476+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 113,
-  "multiSourceAcceptedThisRun": 9,
+  "metadataChecksThisRun": 115,
+  "multiSourceAcceptedThisRun": 2,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
       "found": 120,
-      "accepted": 119,
+      "accepted": 118,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -18,7 +18,7 @@
     "pixabay": {
       "requests": 1,
       "found": 150,
-      "accepted": 147,
+      "accepted": 148,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -33,8 +33,8 @@
     },
     "wikimedia_commons": {
       "requests": 1,
-      "found": 117,
-      "accepted": 116,
+      "found": 99,
+      "accepted": 98,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -325,7 +325,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3763,
+  "count": 3766,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -19605,6 +19605,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:132253",
+      "source": "pixabay",
+      "source_id": "132253",
+      "title": "wormhole, black hole, space",
+      "description": "",
+      "creator": "AdisResic",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-132253/",
+      "sourceUrl": "https://pixabay.com/videos/id-132253/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-30T19:19:44.136323+00:00",
+      "files": [
+        {
+          "name": "wormhole, black hole, space",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/23/132253-752803366_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/23/132253-752803366_large.mp4",
+      "validatedAt": "2026-11-30T19:22:49.523237+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:6797",
       "source": "pixabay",
       "source_id": "6797",
@@ -24272,6 +24300,74 @@
       ],
       "playbackUrl": "https://archive.org/download/evenstevensclips/Specials%20%282003%29/EVEN%20STEVENS%20-%20S00%20E01%20-%20THE%20Even%20Stevens%20MOVIE%2C%20with%20Commentary%20%282003%20-%20480p%20DVDRip%29.mp4",
       "validatedAt": "2026-10-20T16:29:27.596723+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "familymatters_202507",
+      "title": "Family Matters complete series",
+      "description": "<div>Family Matters is an American television sitcom that originally aired on ABC for eight seasons from September 22, 1989, to May 9, 1997, then moved to CBS for its ninth and final season from September 19, 1997, to July 17, 1998. A spin-off of Perfect Strangers, the series was created by William Bickley and Michael Warren, and revolves around the Winslow family, a Black middle class family living in Chicago, Illinois. Midway through the first season, the show introduced the Winslows' nerdy neighbor Steve Urkel (Jaleel White), originally as a one-time appearance. However, he quickly became the show's breakout character (and eventually the main character), joining the main cast.[3]</div><div><br /></div><div>Running for 215 episodes over nine seasons, Family Matters is the third-longest-running live action American sitcom with a predominantly African American cast, behind The Jeffersons with 253 episodes over 11 seasons and Tyler Perry's House of Payne with 355 episodes as of 2023. Family Matters was the last live-action scripted primetime show that debuted in the 1980s to end its run; the only scripted show that started in the 1980s and lasts longer in continuous production is The Simpsons.</div>",
+      "year": "1989",
+      "creator": "William Bickley and Michael Warren",
+      "subject": "familymatters, family matters, tgif, classic tv, classic, did i do that?, urkel, winslows, steve urkel, steveurkle, jaleel white, sitcom, comedy, tv, television, black, series, 90s, sci fi, family, scifi, robots, space, black family, family sitcom, chicago",
+      "collection": "classic_tv_1980s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/familymatters_202507",
+      "thumbnail": "https://archive.org/services/img/familymatters_202507",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Season 4/Family Matters - 4x13 - The Way the Ball Bounces (TV-DVDRip Hå®T)(1).mp4",
+          "format": "h.264",
+          "size": 147335569,
+          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x13%20-%20The%20Way%20the%20Ball%20Bounces%20%28TV-DVDRip%20H%C3%A5%C2%AET%29%281%29.mp4"
+        },
+        {
+          "name": "season 5/Family Matters - 5x05 - Money Out the Window (TV-DVDRip Hå®T).mp4",
+          "format": "h.264",
+          "size": 135199936,
+          "url": "https://archive.org/download/familymatters_202507/season%205/Family%20Matters%20-%205x05%20-%20Money%20Out%20the%20Window%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
+        },
+        {
+          "name": "Season 4/Family Matters - 4x19 - Mama's Wedding (TV-DVDRip Hå®T).mp4",
+          "format": "h.264",
+          "size": 133951324,
+          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x19%20-%20Mama%27s%20Wedding%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
+        },
+        {
+          "name": "Season 4/Family Matters - 4x07 - An Officer and a Waldo.mp4",
+          "format": "h.264",
+          "size": 133582747,
+          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x07%20-%20An%20Officer%20and%20a%20Waldo.mp4"
+        },
+        {
+          "name": "Season 4/Family Matters - 4x09 - The Oddest Couple.mp4",
+          "format": "h.264",
+          "size": 132975122,
+          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x09%20-%20The%20Oddest%20Couple.mp4"
+        },
+        {
+          "name": "Season 4/Family Matters - 4x18 - Higher Anxiety (TV-DVDRip Hå®T).mp4",
+          "format": "h.264",
+          "size": 132553823,
+          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x18%20-%20Higher%20Anxiety%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
+        },
+        {
+          "name": "season 5/Family Matters - 5x03 - Saved by the Urkel (TV-DVDRip Hå®T).mp4",
+          "format": "h.264",
+          "size": 132142570,
+          "url": "https://archive.org/download/familymatters_202507/season%205/Family%20Matters%20-%205x03%20-%20Saved%20by%20the%20Urkel%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
+        },
+        {
+          "name": "Season 4/Family Matters - 4x10 - It's Beginning to Look a Lot Like Urkel.mp4",
+          "format": "h.264",
+          "size": 131983994,
+          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x10%20-%20It%27s%20Beginning%20to%20Look%20a%20Lot%20Like%20Urkel.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x13%20-%20The%20Way%20the%20Ball%20Bounces%20%28TV-DVDRip%20H%C3%A5%C2%AET%29%281%29.mp4",
+      "validatedAt": "2026-10-21T19:39:26.288503+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -128688,6 +128784,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:27467",
+      "source": "pixabay",
+      "source_id": "27467",
+      "title": "meter, music, amp, his, record, needle, buttons",
+      "description": "",
+      "creator": "Bastien86",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-27467/",
+      "sourceUrl": "https://pixabay.com/videos/id-27467/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-11-30T19:19:45.659918+00:00",
+      "files": [
+        {
+          "name": "meter, music, amp, his, record, needle, buttons",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/10/02/27467-363961188_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/10/02/27467-363961188_large.mp4",
+      "validatedAt": "2026-11-30T19:22:49.523293+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-0htaV3gssLU",
       "title": "Michael Jackson 'MOONWALKER' Full Movie (1988) - 4K UPSCALE",
       "description": "#music​ #video​ #nostalgia​ Highest quality available, thanks to Topaz Video AI Enhancer. My AI UltraHD upscale of Michael's iconic full-length feature film.<div><br /></div><div>No copyright infringement intended.</div><div><br /></div><div>Copied from Wikipedia:</div><div><br /></div><div>Moonwalker is a 1988 American experimental anthology musical film starring Michael Jackson.[3] Rather than featuring one continuous narrative, the film expresses the influence of fandom and innocence through a collection of short films about Jackson, several of which are long-form music videos from Jackson's 1987 album Bad.[4] The film is named after the dance technique known as the moonwalk, which Jackson was known for performing.[5]</div><div><br /></div><div>The film was released theatrically in Europe and South America, but Warner Bros. canceled plans for a Christmas 1988 theatrical release in the United States. Moonwalker was released on VHS, and remained #1 on Billboard's Video Chart for 22 weeks. Moonwalker also spent 14 weeks at #1 on Billboards Top Video- Cassette sales chart[6] In 1989, Moonwalker was honoured with a certification of 800,000 copies sold by the Recording Industry Association of America (RIAA).[7] Moonwalker has been certified 9 x Platinum in the United Kingdom.[8]</div><div><br /></div><div>The \"Leave Me Alone\" video aired as a separate entity and won a Grammy in 1990 for Best Music Video, Short Form, which is the only Grammy Award Jackson received for the album Bad. \"Leave Me Alone\" video also won the Cannes Gold Lion Award for Best Special Effects.[9]</div><div><br /></div><div>Summary:</div><div>The film's segments are connected by an underlying but overall narrative meant to represent the different stages in Jackson's career and were based on his own view of how his fans idolized him rather than listening to the messages he wanted to say with his music.</div><div><br /></div><div>\"Man in the Mirror\"</div><div>The first segment of Moonwalker is a live performance of \"Man in the Mirror\" during his Bad World Tour in Europe and America. Clips from Met Center in Minneapolis among others can be seen. It also features a montage of clips of children in Africa, Martin Luther King Jr., Mother Teresa, Mahatma Gandhi, Desmond Tutu, Jesus Christ, kids in graduation, and other historical figures.</div><div><br /></div><div>\"Retrospective\"</div><div>The second segment is a 10-minute biographical film about Jackson, covering the early years from the Jackson 5 until the Bad World Tour.</div><div><br /></div><div>The songs in order of appearance are:</div><div>1. \"Music and Me\"</div><div>2. \"I Want You Back\"</div><div>3. \"ABC\"</div><div>4. \"The Love You Save\"</div><div>5. \"2-4-6-8\"</div><div>6. \"Who's Lovin' You\"</div><div>7. \"Ben\"</div><div>8. \"Dancing Machine\"</div><div>9. \"Blame It on the Boogie\"</div><div>10. \"Shake Your Body (Down to the Ground)\"</div><div>11. \"Rock with You\"</div><div>12. \"Don't Stop 'Til You Get Enough\"</div><div>13. \"Can You Feel It\"</div><div>14. \"Human Nature\"</div><div>15. \"Beat It\"</div><div>16. \"Thriller\"</div><div>17. \"Billie Jean\"</div><div>18. \"State of Shock\"</div><div>19. \"We Are the World\"</div><div>20. \"The Way You Make Me Feel\"</div><div>21. \"Dirty Diana\"</div><div><br /></div><div>\"Badder\"</div><div>The third segment is a parody of the music video for Bad's title song, featuring children filling the roles of various people from the original clip. The video stars Brandon Quintin Adams (who also appears in the \"Smooth Criminal\" segment) as the young Michael Jackson. It also featured three of Michael's nephews Jermaine La Jaune Jackson, Jr. along with TJ and Taryll Jackson and a young Nikki Cox. The singing group The Boys appeared as background dancers. Ingrid Dupree of the Kidsongs kids also appear in this segment.</div><div><br /></div><div>\"Speed Demon\"</div><div>The fourth segment begins with the \"Badder\" short film transitioning into the second short film, \"Speed Demon\", produced by Claymation innovator Will Vinton. A portion of the clip is set to Jackson's song \"Speed Demon\". After filming \"Badder\", Little Michael and his bodyguards (also young kids) are leaving the set and walk through a cloud of smoke and come out as their regular adult age. As he exits the set, he is spotted by tourists and they suddenly begin to chase him for an autograph. In an attempt to avoid the overzealous fans and the interviewers (including camera-happy Japanese tourists accompanied by stereotyped \"Oriental\" music, the press, and even The Noid) plus some gunslingers (after stumbling upon the filming of a Western helmed by a director resembling Steven Spielberg), Jackson soon disguises himself as a rabbit named Spike, using a costume from one of the film sets (imbued with animatronic properties using Claymation, giving a similar combined-media effect as Who Framed Roger Rabbit, but with more obvious bluescreening).</div><div><br /></div><div>Michael taunts the fans into chasing him, once they realize it is him. Michael steals a bicycle which then turns into a motorcycle once he hits the highway in order to flee, with the fans and the paparazzi (now also appearing in Claymation form) giving chase in various other, more cartoonish vehicles. During the chase, he morphs into other celebrities, namely Sylvester Stallone, Tina Turner and Pee-wee Herman, with the bike also briefly morphing (into a jackhammer, stop sign, waterski, and jet pack) in repeatedly unsuccessful attempts to throw the fans off.</div><div><br /></div><div>Continued:</div><div>https://en.wikipedia.org/wiki/Moonwalker</div>",
@@ -142785,74 +142909,6 @@
       "moderationPolicy": "paused"
     },
     {
-      "identifier": "familymatters_202507",
-      "title": "Family Matters complete series",
-      "description": "<div>Family Matters is an American television sitcom that originally aired on ABC for eight seasons from September 22, 1989, to May 9, 1997, then moved to CBS for its ninth and final season from September 19, 1997, to July 17, 1998. A spin-off of Perfect Strangers, the series was created by William Bickley and Michael Warren, and revolves around the Winslow family, a Black middle class family living in Chicago, Illinois. Midway through the first season, the show introduced the Winslows' nerdy neighbor Steve Urkel (Jaleel White), originally as a one-time appearance. However, he quickly became the show's breakout character (and eventually the main character), joining the main cast.[3]</div><div><br /></div><div>Running for 215 episodes over nine seasons, Family Matters is the third-longest-running live action American sitcom with a predominantly African American cast, behind The Jeffersons with 253 episodes over 11 seasons and Tyler Perry's House of Payne with 355 episodes as of 2023. Family Matters was the last live-action scripted primetime show that debuted in the 1980s to end its run; the only scripted show that started in the 1980s and lasts longer in continuous production is The Simpsons.</div>",
-      "year": "1989",
-      "creator": "William Bickley and Michael Warren",
-      "subject": "familymatters, family matters, tgif, classic tv, classic, did i do that?, urkel, winslows, steve urkel, steveurkle, jaleel white, sitcom, comedy, tv, television, black, series, 90s, sci fi, family, scifi, robots, space, black family, family sitcom, chicago",
-      "collection": "classic_tv_1980s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "",
-      "detailsUrl": "https://archive.org/details/familymatters_202507",
-      "thumbnail": "https://archive.org/services/img/familymatters_202507",
-      "category": "series",
-      "files": [
-        {
-          "name": "Season 4/Family Matters - 4x13 - The Way the Ball Bounces (TV-DVDRip Hå®T)(1).mp4",
-          "format": "h.264",
-          "size": 147335569,
-          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x13%20-%20The%20Way%20the%20Ball%20Bounces%20%28TV-DVDRip%20H%C3%A5%C2%AET%29%281%29.mp4"
-        },
-        {
-          "name": "season 5/Family Matters - 5x05 - Money Out the Window (TV-DVDRip Hå®T).mp4",
-          "format": "h.264",
-          "size": 135199936,
-          "url": "https://archive.org/download/familymatters_202507/season%205/Family%20Matters%20-%205x05%20-%20Money%20Out%20the%20Window%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
-        },
-        {
-          "name": "Season 4/Family Matters - 4x19 - Mama's Wedding (TV-DVDRip Hå®T).mp4",
-          "format": "h.264",
-          "size": 133951324,
-          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x19%20-%20Mama%27s%20Wedding%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
-        },
-        {
-          "name": "Season 4/Family Matters - 4x07 - An Officer and a Waldo.mp4",
-          "format": "h.264",
-          "size": 133582747,
-          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x07%20-%20An%20Officer%20and%20a%20Waldo.mp4"
-        },
-        {
-          "name": "Season 4/Family Matters - 4x09 - The Oddest Couple.mp4",
-          "format": "h.264",
-          "size": 132975122,
-          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x09%20-%20The%20Oddest%20Couple.mp4"
-        },
-        {
-          "name": "Season 4/Family Matters - 4x18 - Higher Anxiety (TV-DVDRip Hå®T).mp4",
-          "format": "h.264",
-          "size": 132553823,
-          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x18%20-%20Higher%20Anxiety%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
-        },
-        {
-          "name": "season 5/Family Matters - 5x03 - Saved by the Urkel (TV-DVDRip Hå®T).mp4",
-          "format": "h.264",
-          "size": 132142570,
-          "url": "https://archive.org/download/familymatters_202507/season%205/Family%20Matters%20-%205x03%20-%20Saved%20by%20the%20Urkel%20%28TV-DVDRip%20H%C3%A5%C2%AET%29.mp4"
-        },
-        {
-          "name": "Season 4/Family Matters - 4x10 - It's Beginning to Look a Lot Like Urkel.mp4",
-          "format": "h.264",
-          "size": 131983994,
-          "url": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x10%20-%20It%27s%20Beginning%20to%20Look%20a%20Lot%20Like%20Urkel.mp4"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/familymatters_202507/Season%204/Family%20Matters%20-%204x13%20-%20The%20Way%20the%20Ball%20Bounces%20%28TV-DVDRip%20H%C3%A5%C2%AET%29%281%29.mp4",
-      "validatedAt": "2026-10-21T19:39:26.288503+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
       "identifier": "father-of-the-pride-lauvas-lasvegasa-2004-animacijas-serials-latviski",
       "title": "Father Of The Pride (Lauvas Lasvegasā) 2004 animācijas seriāls latviski",
       "description": "animācijas seriāls latviski",
@@ -151369,6 +151425,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "roar_complete_series",
+      "title": "Roar (1997) [Complete Series]",
+      "description": "<i>Roar</i> is a 1997 American fantasy adventure television series created by Shaun Cassidy and Ron Koslow.  The show revolves around a young Irishman in 400 AD who must unite the Celtic clans in order to rid his land of the invading Romans.  <i>Roar</i> aired its first eight episodes on Fox from July 14, 1997 to September 1, 1997, with the remaining five episodes not being aired until 2000.  Included here are all thirteen episodes of the series.",
+      "year": "1997",
+      "creator": "Shaun Cassidy, Ron Koslow",
+      "subject": "Shaun Cassidy, Ron Koslow, Heath Ledger, Fox, fantasy adventure, adventure fantasy, fantasy, fantasy series, fantasy show, adventure, adventure series, adventure show",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/roar_complete_series",
+      "thumbnail": "https://archive.org/services/img/roar_complete_series",
+      "category": "series",
+      "files": [
+        {
+          "name": "S01E01-Pilot.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 306538154,
+          "url": "https://archive.org/download/roar_complete_series/S01E01-Pilot.DVDRip.480p.x264.mp4"
+        },
+        {
+          "name": "S01E03-The Chosen.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 264934253,
+          "url": "https://archive.org/download/roar_complete_series/S01E03-The%20Chosen.DVDRip.480p.x264.mp4"
+        },
+        {
+          "name": "S01E02-Projector.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 263398797,
+          "url": "https://archive.org/download/roar_complete_series/S01E02-Projector.DVDRip.480p.x264.mp4"
+        },
+        {
+          "name": "S01E07-The Spear of Destiny.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 263370592,
+          "url": "https://archive.org/download/roar_complete_series/S01E07-The%20Spear%20of%20Destiny.DVDRip.480p.x264.mp4"
+        },
+        {
+          "name": "S01E08-The Eternal.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 262378215,
+          "url": "https://archive.org/download/roar_complete_series/S01E08-The%20Eternal.DVDRip.480p.x264.mp4"
+        },
+        {
+          "name": "S01E10-Traps.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 262313669,
+          "url": "https://archive.org/download/roar_complete_series/S01E10-Traps.DVDRip.480p.x264.mp4"
+        },
+        {
+          "name": "S01E06-Red Boot.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 262200392,
+          "url": "https://archive.org/download/roar_complete_series/S01E06-Red%20Boot.DVDRip.480p.x264.mp4"
+        },
+        {
+          "name": "S01E09-Tash.DVDRip.480p.x264.mp4",
+          "format": "h.264",
+          "size": 260828487,
+          "url": "https://archive.org/download/roar_complete_series/S01E09-Tash.DVDRip.480p.x264.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/roar_complete_series/S01E01-Pilot.DVDRip.480p.x264.mp4",
+      "validatedAt": "2026-11-30T19:18:07.808089+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "RobinsonCrusoeOfClipperIslandTrailer",
       "title": "ROBINSON CRUSOE OF CLIPPER ISLAND trailer",
       "description": "Republic Serial",
@@ -158482,7 +158606,7 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 376,
+      "count": 377,
       "path": "catalog/comedia.json"
     },
     {
@@ -158494,13 +158618,13 @@
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 467,
+      "count": 468,
       "path": "catalog/ciencia.json"
     },
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 452,
+      "count": 453,
       "path": "catalog/musica.json"
     }
   ],
