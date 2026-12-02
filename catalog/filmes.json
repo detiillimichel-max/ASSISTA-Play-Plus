@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-11-30T19:22:49.526476+00:00",
-  "count": 664,
+  "updatedAt": "2026-12-02T02:41:59.569584+00:00",
+  "count": 665,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -10728,6 +10728,74 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/36511266/15481537_720_540_30fps.mp4",
       "validatedAt": "2026-10-27T12:20:12.885095+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "jonny-quest-e-07-calcutta-adventure",
+      "title": "Jonny Quest (1964)",
+      "description": "<span>Jonny Quest is <em>an American science fiction–adventure media franchise</em> created by cartoonist and comic book artist Doug Wildey for Hanna-Barbera.</span>",
+      "year": "1964",
+      "creator": "Doug Wildey",
+      "subject": "animation, animated, action/adventure",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/jonny-quest-e-07-calcutta-adventure",
+      "thumbnail": "https://archive.org/services/img/jonny-quest-e-07-calcutta-adventure",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Jonny Quest E20 - The Invisible Monster.ia.mp4",
+          "format": "h.264 IA",
+          "size": 497427599,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E20%20-%20The%20Invisible%20Monster.ia.mp4"
+        },
+        {
+          "name": "Jonny Quest E20 - The Invisible Monster.mp4",
+          "format": "MPEG4",
+          "size": 497427599,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E20%20-%20The%20Invisible%20Monster.mp4"
+        },
+        {
+          "name": "Jonny Quest E21 - The Devils Tower.ia.mp4",
+          "format": "h.264 IA",
+          "size": 485672815,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E21%20-%20The%20Devils%20Tower.ia.mp4"
+        },
+        {
+          "name": "Jonny Quest E21 - The Devils Tower.mp4",
+          "format": "MPEG4",
+          "size": 485672815,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E21%20-%20The%20Devils%20Tower.mp4"
+        },
+        {
+          "name": "Jonny Quest E16 - The Fraudulent Volcano.ia.mp4",
+          "format": "h.264 IA",
+          "size": 477499257,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E16%20-%20The%20Fraudulent%20Volcano.ia.mp4"
+        },
+        {
+          "name": "Jonny Quest E16 - The Fraudulent Volcano.mp4",
+          "format": "MPEG4",
+          "size": 477499257,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E16%20-%20The%20Fraudulent%20Volcano.mp4"
+        },
+        {
+          "name": "Jonny Quest E22 - The Quetong Missile Mystery.ia.mp4",
+          "format": "h.264 IA",
+          "size": 452046361,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E22%20-%20The%20Quetong%20Missile%20Mystery.ia.mp4"
+        },
+        {
+          "name": "Jonny Quest E22 - The Quetong Missile Mystery.mp4",
+          "format": "MPEG4",
+          "size": 452046361,
+          "url": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E22%20-%20The%20Quetong%20Missile%20Mystery.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/jonny-quest-e-07-calcutta-adventure/Jonny%20Quest%20E20%20-%20The%20Invisible%20Monster.ia.mp4",
+      "validatedAt": "2026-12-02T02:36:31.297589+00:00",
+      "source": "internet-archive",
       "moderationPolicy": "paused"
     },
     {
