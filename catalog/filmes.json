@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-02T02:41:59.569584+00:00",
-  "count": 665,
+  "updatedAt": "2026-12-03T07:31:12.058057+00:00",
+  "count": 666,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -18726,6 +18726,74 @@
       ],
       "playbackUrl": "https://archive.org/download/kuranogreniyorumdavutkaya/37-Ders-Vakif-Durma-isaretleri_512kb.mp4",
       "validatedAt": "2026-10-16T03:51:20.586310+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "tek-war-complete-series-1994",
+      "title": "Tek War - Complete Series 1994",
+      "description": "<p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><i><b>TekWar</b></i> is a television series, based on the <a href=\"https://en.wikipedia.org/wiki/TekWar\" title=\"TekWar\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\"><i>TekWar</i> novels</a> <a href=\"https://en.wikipedia.org/wiki/Ghostwriter\" title=\"Ghostwriter\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">ghost-written</a> by <a href=\"https://en.wikipedia.org/wiki/Ron_Goulart\" title=\"Ron Goulart\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Ron Goulart</a> from outlines by <a href=\"https://en.wikipedia.org/wiki/William_Shatner\" title=\"William Shatner\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">William Shatner</a> and developed for television by Stephen Roloff. The series follows Jake Cardigan (played by <a href=\"https://en.wikipedia.org/wiki/Greg_Evigan\" title=\"Greg Evigan\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Greg Evigan</a>), a former police officer turned private investigator working for Cosmos, a <a href=\"https://en.wikipedia.org/wiki/Security_company\" title=\"Security company\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">private security firm</a> owned and operated by Walter Bascom.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">The series was broadcast in Canada on <a href=\"https://en.wikipedia.org/wiki/CTV_Television_Network\" title=\"CTV Television Network\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">CTV</a> and in the United States on <a href=\"https://en.wikipedia.org/wiki/USA_Network\" title=\"USA Network\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">USA Network</a> and the <a href=\"https://en.wikipedia.org/wiki/SyFy\" class=\"mw-redirect\" title=\"SyFy\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Sci Fi Channel</a>. The series, which was a co-production between <a href=\"https://en.wikipedia.org/wiki/Alliance_Atlantis\" title=\"Alliance Atlantis\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Atlantis Films</a> and <a href=\"https://en.wikipedia.org/wiki/Universal_Television\" title=\"Universal Television\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Universal Television</a> premiered on January 17, 1994 and ended on February 9, 1996.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Set in the year 2044, the series follows Jake Cardigan, a former <a href=\"https://en.wikipedia.org/wiki/Police_officer\" title=\"Police officer\" style=\"color:rgb(51,102,204);background-image:none;\" rel=\"ugc nofollow\">police officer</a> who lost his badge after being framed for dealing in <i>tek</i> (an illicit <a href=\"https://en.wikipedia.org/wiki/Narcotic\" title=\"Narcotic\" style=\"color:rgb(51,102,204);background-image:none;\" rel=\"ugc nofollow\">narcotic</a>-like substance) and murdering his fellow officers on a bust. Sentenced to fifteen years in cryo-detainment, Jake is released after four years, three months, and twenty-seven days. Shortly after his release, Jake is contacted by Sid Gomez, his former partner. Sid is now in the private sector, working as an investigator for the large security firm Cosmos. After Sid reveals that it was Cosmos's CEO, Walter Bascom, who arranged to have him released early, Jake agrees to meet him. At the meeting, Jake agrees to work for Bascom as a private investigator going after Tek Lords, in return for Bascom's help in clearing his name.</p>",
+      "year": "1994",
+      "creator": "William Shatner",
+      "subject": "Sci-Fi, Detective, Crime, Action, Adventure, USA TV, 1990s TV",
+      "collection": "classic_tv_1990s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/tek-war-complete-series-1994",
+      "thumbnail": "https://archive.org/services/img/tek-war-complete-series-1994",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "TekWar S00E01 - TekWar 1994.mp4",
+          "format": "h.264",
+          "size": 530172055,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E01%20-%20TekWar%201994.mp4"
+        },
+        {
+          "name": "TekWar S00E02 - TekJustice 1994.mp4",
+          "format": "h.264",
+          "size": 519177165,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E02%20-%20TekJustice%201994.mp4"
+        },
+        {
+          "name": "TekWar S00E04 - TekLords 1994.mp4",
+          "format": "h.264",
+          "size": 518796001,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E04%20-%20TekLords%201994.mp4"
+        },
+        {
+          "name": "TekWar S00E03 - TekLab 1994.mp4",
+          "format": "h.264",
+          "size": 512348105,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E03%20-%20TekLab%201994.mp4"
+        },
+        {
+          "name": "TekWar S01E03 Tek Posse.mp4",
+          "format": "h.264",
+          "size": 266558330,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E03%20Tek%20Posse.mp4"
+        },
+        {
+          "name": "TekWar S01E13 Zero Tolerance.mp4",
+          "format": "h.264",
+          "size": 266000002,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E13%20Zero%20Tolerance.mp4"
+        },
+        {
+          "name": "TekWar S01E04 Promises to Keep.mp4",
+          "format": "h.264",
+          "size": 265741398,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E04%20Promises%20to%20Keep.mp4"
+        },
+        {
+          "name": "TekWar S01E08 Chill Factor.mp4",
+          "format": "h.264",
+          "size": 265726357,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E08%20Chill%20Factor.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E01%20-%20TekWar%201994.mp4",
+      "validatedAt": "2026-12-03T07:26:07.513846+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

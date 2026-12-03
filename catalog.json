@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-02T02:41:59.569584+00:00",
+  "updatedAt": "2026-12-03T07:31:12.058057+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 122,
-  "multiSourceAcceptedThisRun": 2,
+  "metadataChecksThisRun": 119,
+  "multiSourceAcceptedThisRun": 4,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
       "found": 120,
-      "accepted": 119,
+      "accepted": 120,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -18,7 +18,7 @@
     "pixabay": {
       "requests": 1,
       "found": 150,
-      "accepted": 147,
+      "accepted": 149,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -145,7 +145,7 @@
     },
     "peertube:video.blender.org": {
       "requests": 25,
-      "found": 1241,
+      "found": 1242,
       "accepted": 0,
       "errors": 0,
       "status": "below_target_or_insufficient_results",
@@ -329,7 +329,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3777,
+  "count": 3787,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -7646,6 +7646,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:9430414",
+      "source": "pexels",
+      "source_id": "9430414",
+      "title": "Mikhail Nilov — vídeo 9430414",
+      "description": "",
+      "creator": "Mikhail Nilov",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/9430414/pexels-photo-9430414.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/close-up-video-of-a-microscope-9430414/",
+      "sourceUrl": "https://www.pexels.com/video/close-up-video-of-a-microscope-9430414/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:45.123456+00:00",
+      "files": [
+        {
+          "name": "Mikhail Nilov — vídeo 9430414",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/9430414/9430414-hd_1920_1080_25fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/9430414/9430414-hd_1920_1080_25fps.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054796+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:10339",
       "source": "pixabay",
       "source_id": "10339",
@@ -7730,6 +7758,34 @@
       "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
       "validatedAt": "2026-10-21T19:44:12.049923+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:40122919",
+      "source": "pexels",
+      "source_id": "40122919",
+      "title": "Muslim Abbas — vídeo 40122919",
+      "description": "",
+      "creator": "Muslim Abbas",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/40122919/pexels-photo-40122919.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/thoughtful-teacher-marking-papers-in-classroom-40122919/",
+      "sourceUrl": "https://www.pexels.com/video/thoughtful-teacher-marking-papers-in-classroom-40122919/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:47.324610+00:00",
+      "files": [
+        {
+          "name": "Muslim Abbas — vídeo 40122919",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/40122919/17132276_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/40122919/17132276_640_360_30fps.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054850+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -16054,6 +16110,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:31362161",
+      "source": "pexels",
+      "source_id": "31362161",
+      "title": "sagar tiwari — vídeo 31362161",
+      "description": "",
+      "creator": "sagar tiwari",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/31362161/pexels-photo-31362161.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+      "detailsUrl": "https://www.pexels.com/video/interactive-classroom-learning-session-31362161/",
+      "sourceUrl": "https://www.pexels.com/video/interactive-classroom-learning-session-31362161/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:47.324637+00:00",
+      "files": [
+        {
+          "name": "sagar tiwari — vídeo 31362161",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/31362161/13383198_720_1280_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/31362161/13383198_720_1280_30fps.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054860+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:197483",
       "source": "pixabay",
       "source_id": "197483",
@@ -19893,6 +19977,51 @@
       ],
       "playbackUrl": "https://archive.org/download/TheFlapper1920/The-Flapper-1920.mp4",
       "validatedAt": "2026-10-21T19:41:08.111379+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "OzzieNelsonInLaws",
+      "title": "''Ozzie and Harriet'' - David's Almost In-Laws (Aired 23 November 1960)",
+      "description": "An episode of the ABC-TV sitcom \"The Adventures of Ozzie and Harriet\". This episode contains  some original commercials and a rebuttle to \"Rockchester - City of Quality\" (I'm only half-joking about the second part). In this episode, Ozzie, Harriet and the parents of David's girlfriend all assume the two are about to get engaged. Cast includes: Ozzie Nelson, Harriet Nelson, David Nelson, Ricky Nelson, John Hubbard, Lucy Prentis, Skip Young, Judi Sherven, and Lyle Talbot.",
+      "year": "1960",
+      "creator": "",
+      "subject": "Classic TV; TV Television; Classic Television; Sitcom; Comedy; Family TV; Family Television; Actor Playing Himself; Based on Radio Show; Ozzie Nelson; 1960s; 1960's; 60s; 60's; Sixties;",
+      "collection": "classic_tv_1960s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "detailsUrl": "https://archive.org/details/OzzieNelsonInLaws",
+      "thumbnail": "https://archive.org/services/img/OzzieNelsonInLaws",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "AlmostInLawsDavidNelson.ia.mp4",
+          "format": "h.264 IA",
+          "size": 161305505,
+          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ia.mp4"
+        },
+        {
+          "name": "AlmostInLawsDavidNelson.mp4",
+          "format": "MPEG4",
+          "size": 126077402,
+          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.mp4"
+        },
+        {
+          "name": "AlmostInLawsDavidNelson_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 126016922,
+          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson_512kb.mp4"
+        },
+        {
+          "name": "AlmostInLawsDavidNelson.ogv",
+          "format": "Ogg Video",
+          "size": 142025898,
+          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ia.mp4",
+      "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+      "validatedAt": "2026-10-21T19:39:24.301955+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -29760,6 +29889,32 @@
       "playbackUrl": "https://archive.org/download/pool_sharks/pool_sharks.mp4",
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-21T19:41:14.078900+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "popcorn-and-ice-cream-popcorn-und-himbeereis-1978-benny-schnier-olivia-pascal-za",
+      "title": "Popcorn And Ice Cream, Popcorn Und Himbeereis 1978",
+      "description": "<div>On the way to cash a check for her boss, Vivi run into her friend Bea who has two dates at the same time. Asked to take over one of the dates Vivi accepts, but it means a great deal of complications.</div><div><br /></div><div>German language but with several different audio options including English<br /></div>",
+      "year": "1978",
+      "creator": "Franz Josef Gottlieb",
+      "subject": "1978, Comedy, Benny Schnier, Olivia Pascal, Zachi Noy, Gesa Thomas, Bea Fiedler, Margarethe Kuske, Ursula Buchfellner, Dolly Dollar, Walter Kraus, Franz Josef Gottlieb",
+      "collection": "Comedy_Films, feature_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/popcorn-and-ice-cream-popcorn-und-himbeereis-1978-benny-schnier-olivia-pascal-za",
+      "thumbnail": "https://archive.org/services/img/popcorn-and-ice-cream-popcorn-und-himbeereis-1978-benny-schnier-olivia-pascal-za",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Popcorn and Ice Cream, Popcorn und Himbeereis - 1978 -  Benny Schnier, Olivia Pascal, Zachi Noy, Gesa Thomas, Bea Fiedler, Margarethe Kuske, Ursula Buchfellner, Dolly Dollar, Walter Kraus  + Franz Josef Gottlieb.mp4",
+          "format": "h.264",
+          "size": 547373466,
+          "url": "https://archive.org/download/popcorn-and-ice-cream-popcorn-und-himbeereis-1978-benny-schnier-olivia-pascal-za/Popcorn%20and%20Ice%20Cream%2C%20Popcorn%20und%20Himbeereis%20-%201978%20-%20%20Benny%20Schnier%2C%20Olivia%20Pascal%2C%20Zachi%20Noy%2C%20Gesa%20Thomas%2C%20Bea%20Fiedler%2C%20Margarethe%20Kuske%2C%20Ursula%20Buchfellner%2C%20Dolly%20Dollar%2C%20Walter%20Kraus%20%20%2B%20Franz%20Josef%20Gottlieb.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/popcorn-and-ice-cream-popcorn-und-himbeereis-1978-benny-schnier-olivia-pascal-za/Popcorn%20and%20Ice%20Cream%2C%20Popcorn%20und%20Himbeereis%20-%201978%20-%20%20Benny%20Schnier%2C%20Olivia%20Pascal%2C%20Zachi%20Noy%2C%20Gesa%20Thomas%2C%20Bea%20Fiedler%2C%20Margarethe%20Kuske%2C%20Ursula%20Buchfellner%2C%20Dolly%20Dollar%2C%20Walter%20Kraus%20%20%2B%20Franz%20Josef%20Gottlieb.mp4",
+      "validatedAt": "2026-12-03T07:26:27.933485+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -41321,6 +41476,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505",
+      "title": "Cartoon Network Toonami Full Cycle Marathon ( CN, 2000)",
+      "description": "<div>Found DEEP and dark part of my collections from Windsinger 4 years ago! Thank You! One more block later!</div><div><br /></div><div>-ThunderCats - \"Dream Master\"<br />-ThunderCats - \"Time Switch\"<br />-Sailor Moon - \"Rubeus Evens the Score\"<br />-Sailor Moon - \"Rubeus Strikes Out\"<br />-Powerpuff OCWOC 081 - Toonami Full Cycle Marathon (CN, 2000):<br />Girls - \"Mime For a Change\"<br />-Powerpuff Girls - \"The Rowdyruff Boys\"<br />-Powerpuff Girls - \"Boogie Frights\"<br />-Powerpuff Girls - \"Just Another Manic Mojo\"<br />-Dragon Ball Z Movie 1 - Dead Zone<br />-Dragon Ball Z - \"The Heavens Tremble\"<br />-Gundam Wing - \"The Shooting Star She Saw\"<br />-Gundam Wing - \"The Gundam Death Scythe\"<br />-Ronin Warriors - \"Shadowland\"<br /><br /></div>",
+      "year": "2000",
+      "creator": "",
+      "subject": "80s, 90s, 2000s, action, woc, saturday morning cartoons",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505",
+      "thumbnail": "https://archive.org/services/img/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "OCWOC 081 - Toonami Full Cycle Marathon (CN, 2000).ia.mp4",
+          "format": "h.264 IA",
+          "size": 3755491138,
+          "url": "https://archive.org/download/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505/OCWOC%20081%20-%20Toonami%20Full%20Cycle%20Marathon%20%28CN%2C%202000%29.ia.mp4"
+        },
+        {
+          "name": "OCWOC 081 - Toonami Full Cycle Marathon (CN, 2000).mp4",
+          "format": "MPEG4",
+          "size": 3755491138,
+          "url": "https://archive.org/download/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505/OCWOC%20081%20-%20Toonami%20Full%20Cycle%20Marathon%20%28CN%2C%202000%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505/OCWOC%20081%20-%20Toonami%20Full%20Cycle%20Marathon%20%28CN%2C%202000%29.ia.mp4",
+      "validatedAt": "2026-12-03T07:26:08.759720+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "CartoonNetworkUSATapesCompilation",
       "title": "Cartoon Network USA Tapes Compilation",
       "description": "VHS compilation of early Cartoon Network bumpers, promos, shorts and commercials.<br />",
@@ -43303,6 +43490,74 @@
       ],
       "playbackUrl": "https://archive.org/download/death-note-complete-2006-2007/E25%20-%20Silence.mp4",
       "validatedAt": "2026-10-16T03:52:24.247292+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "defenders-of-the-earth-s-01-e-01-escape-from-mongo",
+      "title": "Defenders Of The Earth",
+      "description": "Another mix hero join together in cartoon series like Justice League<br />",
+      "year": "",
+      "creator": "",
+      "subject": "retro cartoons. 80s cartoons, 80s tv show, old school",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/defenders-of-the-earth-s-01-e-01-escape-from-mongo",
+      "thumbnail": "https://archive.org/services/img/defenders-of-the-earth-s-01-e-01-escape-from-mongo",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Defenders of the Earth S01E09 The Revenge of Astra.mp4",
+          "format": "h.264",
+          "size": 121475155,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E09%20The%20Revenge%20of%20Astra.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E05 Bits 'n' Chips.mp4",
+          "format": "h.264",
+          "size": 121224070,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E05%20Bits%20%27n%27%20Chips.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E12 The Mind Warriors (2).mp4",
+          "format": "h.264",
+          "size": 120843964,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E12%20The%20Mind%20Warriors%20%282%29.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E01 Escape from Mongo.mp4",
+          "format": "h.264",
+          "size": 120813448,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E01%20Escape%20from%20Mongo.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E06 Root of Evil.mp4",
+          "format": "h.264",
+          "size": 120704224,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E06%20Root%20of%20Evil.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E07 Cold War.mp4",
+          "format": "h.264",
+          "size": 120621807,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E07%20Cold%20War.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E10 Hall of Wisdom.mp4",
+          "format": "h.264",
+          "size": 120377702,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E10%20Hall%20of%20Wisdom.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E04 A House Divided.mp4",
+          "format": "h.264",
+          "size": 120324322,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E04%20A%20House%20Divided.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E09%20The%20Revenge%20of%20Astra.mp4",
+      "validatedAt": "2026-12-03T07:26:08.155068+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -45822,6 +46077,38 @@
       ],
       "playbackUrl": "https://archive.org/download/fox-kids-saturday-morning-cartoons2000full-episodes-with-commercials/Fox%20Kids%20Saturday%20Morning%20Cartoons-2000-Full%20Episodes%20with%20Commercials%20Part%202.ia.mp4",
       "validatedAt": "2026-10-21T19:38:24.012347+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "fox-kids-power-rangers-and-others",
+      "title": "Fox Kids TV Power Rangers WOC",
+      "description": "and some other stuff too.",
+      "year": "",
+      "creator": "",
+      "subject": "power rangers, fox kids, pdx, portland, kptv, 1996, 90s, vintage cartoons, cartoons, saturday morning cartoons, tv, woc, vhs",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/fox-kids-power-rangers-and-others",
+      "thumbnail": "https://archive.org/services/img/fox-kids-power-rangers-and-others",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Fox Kids Power Rangers and Others.ia.mp4",
+          "format": "h.264 IA",
+          "size": 6442453858,
+          "url": "https://archive.org/download/fox-kids-power-rangers-and-others/Fox%20Kids%20Power%20Rangers%20and%20Others.ia.mp4"
+        },
+        {
+          "name": "Fox Kids Power Rangers and Others.mp4",
+          "format": "MPEG4",
+          "size": 6442453858,
+          "url": "https://archive.org/download/fox-kids-power-rangers-and-others/Fox%20Kids%20Power%20Rangers%20and%20Others.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/fox-kids-power-rangers-and-others/Fox%20Kids%20Power%20Rangers%20and%20Others.ia.mp4",
+      "validatedAt": "2026-12-03T07:26:10.218832+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -96135,6 +96422,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "tek-war-complete-series-1994",
+      "title": "Tek War - Complete Series 1994",
+      "description": "<p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><i><b>TekWar</b></i> is a television series, based on the <a href=\"https://en.wikipedia.org/wiki/TekWar\" title=\"TekWar\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\"><i>TekWar</i> novels</a> <a href=\"https://en.wikipedia.org/wiki/Ghostwriter\" title=\"Ghostwriter\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">ghost-written</a> by <a href=\"https://en.wikipedia.org/wiki/Ron_Goulart\" title=\"Ron Goulart\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Ron Goulart</a> from outlines by <a href=\"https://en.wikipedia.org/wiki/William_Shatner\" title=\"William Shatner\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">William Shatner</a> and developed for television by Stephen Roloff. The series follows Jake Cardigan (played by <a href=\"https://en.wikipedia.org/wiki/Greg_Evigan\" title=\"Greg Evigan\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Greg Evigan</a>), a former police officer turned private investigator working for Cosmos, a <a href=\"https://en.wikipedia.org/wiki/Security_company\" title=\"Security company\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">private security firm</a> owned and operated by Walter Bascom.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">The series was broadcast in Canada on <a href=\"https://en.wikipedia.org/wiki/CTV_Television_Network\" title=\"CTV Television Network\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">CTV</a> and in the United States on <a href=\"https://en.wikipedia.org/wiki/USA_Network\" title=\"USA Network\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">USA Network</a> and the <a href=\"https://en.wikipedia.org/wiki/SyFy\" class=\"mw-redirect\" title=\"SyFy\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Sci Fi Channel</a>. The series, which was a co-production between <a href=\"https://en.wikipedia.org/wiki/Alliance_Atlantis\" title=\"Alliance Atlantis\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Atlantis Films</a> and <a href=\"https://en.wikipedia.org/wiki/Universal_Television\" title=\"Universal Television\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Universal Television</a> premiered on January 17, 1994 and ended on February 9, 1996.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Set in the year 2044, the series follows Jake Cardigan, a former <a href=\"https://en.wikipedia.org/wiki/Police_officer\" title=\"Police officer\" style=\"color:rgb(51,102,204);background-image:none;\" rel=\"ugc nofollow\">police officer</a> who lost his badge after being framed for dealing in <i>tek</i> (an illicit <a href=\"https://en.wikipedia.org/wiki/Narcotic\" title=\"Narcotic\" style=\"color:rgb(51,102,204);background-image:none;\" rel=\"ugc nofollow\">narcotic</a>-like substance) and murdering his fellow officers on a bust. Sentenced to fifteen years in cryo-detainment, Jake is released after four years, three months, and twenty-seven days. Shortly after his release, Jake is contacted by Sid Gomez, his former partner. Sid is now in the private sector, working as an investigator for the large security firm Cosmos. After Sid reveals that it was Cosmos's CEO, Walter Bascom, who arranged to have him released early, Jake agrees to meet him. At the meeting, Jake agrees to work for Bascom as a private investigator going after Tek Lords, in return for Bascom's help in clearing his name.</p>",
+      "year": "1994",
+      "creator": "William Shatner",
+      "subject": "Sci-Fi, Detective, Crime, Action, Adventure, USA TV, 1990s TV",
+      "collection": "classic_tv_1990s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/tek-war-complete-series-1994",
+      "thumbnail": "https://archive.org/services/img/tek-war-complete-series-1994",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "TekWar S00E01 - TekWar 1994.mp4",
+          "format": "h.264",
+          "size": 530172055,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E01%20-%20TekWar%201994.mp4"
+        },
+        {
+          "name": "TekWar S00E02 - TekJustice 1994.mp4",
+          "format": "h.264",
+          "size": 519177165,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E02%20-%20TekJustice%201994.mp4"
+        },
+        {
+          "name": "TekWar S00E04 - TekLords 1994.mp4",
+          "format": "h.264",
+          "size": 518796001,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E04%20-%20TekLords%201994.mp4"
+        },
+        {
+          "name": "TekWar S00E03 - TekLab 1994.mp4",
+          "format": "h.264",
+          "size": 512348105,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E03%20-%20TekLab%201994.mp4"
+        },
+        {
+          "name": "TekWar S01E03 Tek Posse.mp4",
+          "format": "h.264",
+          "size": 266558330,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E03%20Tek%20Posse.mp4"
+        },
+        {
+          "name": "TekWar S01E13 Zero Tolerance.mp4",
+          "format": "h.264",
+          "size": 266000002,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E13%20Zero%20Tolerance.mp4"
+        },
+        {
+          "name": "TekWar S01E04 Promises to Keep.mp4",
+          "format": "h.264",
+          "size": 265741398,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E04%20Promises%20to%20Keep.mp4"
+        },
+        {
+          "name": "TekWar S01E08 Chill Factor.mp4",
+          "format": "h.264",
+          "size": 265726357,
+          "url": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S01E08%20Chill%20Factor.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/tek-war-complete-series-1994/TekWar%20S00E01%20-%20TekWar%201994.mp4",
+      "validatedAt": "2026-12-03T07:26:07.513846+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "TheAdventuresOfTheSpeckledBand",
       "title": "The Adventure of the Speckled Band",
       "description": "Originally created as a pilot for a series of Holmes films this became a one off episode for the Lucky Strike sponsored \"Your Show Time\" series. It was originally aired on 25 March 1949 (Season 1 Episode 10)",
@@ -111443,6 +111798,34 @@
       "playbackUrl": "https://archive.org/download/medievalsocietythevillagers/medievalsocietythevillagers.mp4",
       "validatedAt": "2026-10-20T16:33:46.368952+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:53835",
+      "source": "pixabay",
+      "source_id": "53835",
+      "title": "medieval, fortress, history, village, tuscany, the ghibellines, borgo, architecture, middle ages, italy, walls",
+      "description": "",
+      "creator": "Stagati",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-53835/",
+      "sourceUrl": "https://pixabay.com/videos/id-53835/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:52.876987+00:00",
+      "files": [
+        {
+          "name": "medieval, fortress, history, village, tuscany, the ghibellines, borgo, architecture, middle ages, italy, walls",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/10/30/53835-475881681_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/10/30/53835-475881681_large.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054962+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -138484,51 +138867,6 @@
       "moderationPolicy": "paused"
     },
     {
-      "identifier": "OzzieNelsonInLaws",
-      "title": "''Ozzie and Harriet'' - David's Almost In-Laws (Aired 23 November 1960)",
-      "description": "An episode of the ABC-TV sitcom \"The Adventures of Ozzie and Harriet\". This episode contains  some original commercials and a rebuttle to \"Rockchester - City of Quality\" (I'm only half-joking about the second part). In this episode, Ozzie, Harriet and the parents of David's girlfriend all assume the two are about to get engaged. Cast includes: Ozzie Nelson, Harriet Nelson, David Nelson, Ricky Nelson, John Hubbard, Lucy Prentis, Skip Young, Judi Sherven, and Lyle Talbot.",
-      "year": "1960",
-      "creator": "",
-      "subject": "Classic TV; TV Television; Classic Television; Sitcom; Comedy; Family TV; Family Television; Actor Playing Himself; Based on Radio Show; Ozzie Nelson; 1960s; 1960's; 60s; 60's; Sixties;",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/licenses/publicdomain/",
-      "detailsUrl": "https://archive.org/details/OzzieNelsonInLaws",
-      "thumbnail": "https://archive.org/services/img/OzzieNelsonInLaws",
-      "category": "series",
-      "files": [
-        {
-          "name": "AlmostInLawsDavidNelson.ia.mp4",
-          "format": "h.264 IA",
-          "size": 161305505,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ia.mp4"
-        },
-        {
-          "name": "AlmostInLawsDavidNelson.mp4",
-          "format": "MPEG4",
-          "size": 126077402,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.mp4"
-        },
-        {
-          "name": "AlmostInLawsDavidNelson_512kb.mp4",
-          "format": "512Kb MPEG4",
-          "size": 126016922,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson_512kb.mp4"
-        },
-        {
-          "name": "AlmostInLawsDavidNelson.ogv",
-          "format": "Ogg Video",
-          "size": 142025898,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ogv"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ia.mp4",
-      "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
-      "validatedAt": "2026-10-21T19:39:24.301955+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
       "identifier": "1ManWithTheSteelWhipChapter1",
       "title": "1 Man With The Steel Whip Chapters 1-12",
       "description": "<div>1954 directed by Franklin Adreon starring Dick Simmons, Barbara Bestar, Dale Van Sickel, Mauritz Hugo, Lane Bradford, Pat Hogan, Roy Barcroft.  Seedy saloon owner Barnet can smell the gold buried beneath the nearby Indian reservation and he organizes a gang of likewise seedy villains to fake raids against the settlers, hoping to stir them up enough that they'll drive off the Indians.  Enter El Latigo, the Man with the Steel Whip. </div>",
@@ -152393,6 +152731,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "saturday-morning-serials-snap-yt.-app",
+      "title": "Saturday Morning Serials",
+      "description": "<div>Dick tracy</div><div>Littles</div><div>Widget</div><div>Camp Candy</div><div>Capt N</div><div>Stingray</div><div>Conan</div><div>Sam and max returning cartoon</div><div>Real Ghostbusters</div><div>Blackstar</div><div>HeMan</div><div>Shera</div><div>Spider-man</div><div>Afternoon Line up</div><div>Ultra Q</div><div>Sendai wrestling</div><div>Rollerjams</div><div>Monster Squad</div>",
+      "year": "",
+      "creator": "",
+      "subject": "Saturday Morning Serials, Cartoons, TV",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/saturday-morning-serials-snap-yt.-app",
+      "thumbnail": "https://archive.org/services/img/saturday-morning-serials-snap-yt.-app",
+      "category": "series",
+      "files": [
+        {
+          "name": "Saturday-Morning-Serials-SnapYT.App.mp4",
+          "format": "MPEG4",
+          "size": 1742313579,
+          "url": "https://archive.org/download/saturday-morning-serials-snap-yt.-app/Saturday-Morning-Serials-SnapYT.App.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/saturday-morning-serials-snap-yt.-app/Saturday-Morning-Serials-SnapYT.App.mp4",
+      "validatedAt": "2026-12-03T07:26:17.226718+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "savedbythebell_202507",
       "title": "Saved By The Bell complete series",
       "description": "<div>Saved by the Bell is an American television teen sitcom created by Sam Bobrick for NBC. The series premiered, in prime time, on August 20, 1989, a Sunday night. Targeted at kids and teens, Saved by the Bell was broadcast in the United States on Saturday mornings, later as the flagship series in NBC's TNBC lineup. A reboot of the Disney Channel series Good Morning, Miss Bliss, the show follows a group of high school friends and their principal at the fictional Bayside High School in Los Angeles. Primarily focusing on lighthearted comedic situations, it occasionally touches on serious social issues, such as drug use, driving under the influence, homelessness, remarriage, death, women's rights, and environmental issues. The series starred Mark-Paul Gosselaar, Dustin Diamond, Lark Voorhies, Dennis Haskins, Tiffani-Amber Thiessen, Elizabeth Berkley, and Mario Lopez. The series ran for four seasons, airing its final episode, again in prime time, on May 22, 1993, a Saturday night.</div><div><br /></div><div>The show spawned two spin-off series: Saved by the Bell: The College Years (1993–1994), a primetime series that follows several of the characters to college, and Saved by the Bell: The New Class (1993–2000), a Saturday morning series that follows a new group of students at Bayside High School. The series also spawned two TV movies, Saved by the Bell: Hawaiian Style in 1992 and Saved by the Bell: Wedding in Las Vegas in 1994.</div>",
@@ -159081,13 +159445,13 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 665,
+      "count": 666,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 532,
+      "count": 535,
       "path": "catalog/desenhos.json"
     },
     {
@@ -159105,19 +159469,19 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 377,
+      "count": 379,
       "path": "catalog/comedia.json"
     },
     {
       "key": "historia",
       "title": "História",
-      "count": 423,
+      "count": 424,
       "path": "catalog/historia.json"
     },
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 469,
+      "count": 472,
       "path": "catalog/ciencia.json"
     },
     {

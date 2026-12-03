@@ -1,7 +1,7 @@
 {
   "category": "series",
   "title": "Séries",
-  "updatedAt": "2026-12-02T02:41:59.569584+00:00",
+  "updatedAt": "2026-12-03T07:31:12.058057+00:00",
   "count": 470,
   "items": [
     {
@@ -84,51 +84,6 @@
       "playbackUrl": "https://archive.org/download/Mama1950/Mama-MamasBadDay1950.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:39:23.119712+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
-      "identifier": "OzzieNelsonInLaws",
-      "title": "''Ozzie and Harriet'' - David's Almost In-Laws (Aired 23 November 1960)",
-      "description": "An episode of the ABC-TV sitcom \"The Adventures of Ozzie and Harriet\". This episode contains  some original commercials and a rebuttle to \"Rockchester - City of Quality\" (I'm only half-joking about the second part). In this episode, Ozzie, Harriet and the parents of David's girlfriend all assume the two are about to get engaged. Cast includes: Ozzie Nelson, Harriet Nelson, David Nelson, Ricky Nelson, John Hubbard, Lucy Prentis, Skip Young, Judi Sherven, and Lyle Talbot.",
-      "year": "1960",
-      "creator": "",
-      "subject": "Classic TV; TV Television; Classic Television; Sitcom; Comedy; Family TV; Family Television; Actor Playing Himself; Based on Radio Show; Ozzie Nelson; 1960s; 1960's; 60s; 60's; Sixties;",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/licenses/publicdomain/",
-      "detailsUrl": "https://archive.org/details/OzzieNelsonInLaws",
-      "thumbnail": "https://archive.org/services/img/OzzieNelsonInLaws",
-      "category": "series",
-      "files": [
-        {
-          "name": "AlmostInLawsDavidNelson.ia.mp4",
-          "format": "h.264 IA",
-          "size": 161305505,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ia.mp4"
-        },
-        {
-          "name": "AlmostInLawsDavidNelson.mp4",
-          "format": "MPEG4",
-          "size": 126077402,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.mp4"
-        },
-        {
-          "name": "AlmostInLawsDavidNelson_512kb.mp4",
-          "format": "512Kb MPEG4",
-          "size": 126016922,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson_512kb.mp4"
-        },
-        {
-          "name": "AlmostInLawsDavidNelson.ogv",
-          "format": "Ogg Video",
-          "size": 142025898,
-          "url": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ogv"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/OzzieNelsonInLaws/AlmostInLawsDavidNelson.ia.mp4",
-      "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
-      "validatedAt": "2026-10-21T19:39:24.301955+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -13993,6 +13948,32 @@
       ],
       "playbackUrl": "https://archive.org/download/saturdaymatineeatthebijoukiddiematinee/SATURDAY%20MATINEE%20AT%20THE%20BIJOU%20%28kiddie%20matinee%29.mp4",
       "validatedAt": "2026-10-20T16:21:25.051527+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "saturday-morning-serials-snap-yt.-app",
+      "title": "Saturday Morning Serials",
+      "description": "<div>Dick tracy</div><div>Littles</div><div>Widget</div><div>Camp Candy</div><div>Capt N</div><div>Stingray</div><div>Conan</div><div>Sam and max returning cartoon</div><div>Real Ghostbusters</div><div>Blackstar</div><div>HeMan</div><div>Shera</div><div>Spider-man</div><div>Afternoon Line up</div><div>Ultra Q</div><div>Sendai wrestling</div><div>Rollerjams</div><div>Monster Squad</div>",
+      "year": "",
+      "creator": "",
+      "subject": "Saturday Morning Serials, Cartoons, TV",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/saturday-morning-serials-snap-yt.-app",
+      "thumbnail": "https://archive.org/services/img/saturday-morning-serials-snap-yt.-app",
+      "category": "series",
+      "files": [
+        {
+          "name": "Saturday-Morning-Serials-SnapYT.App.mp4",
+          "format": "MPEG4",
+          "size": 1742313579,
+          "url": "https://archive.org/download/saturday-morning-serials-snap-yt.-app/Saturday-Morning-Serials-SnapYT.App.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/saturday-morning-serials-snap-yt.-app/Saturday-Morning-Serials-SnapYT.App.mp4",
+      "validatedAt": "2026-12-03T07:26:17.226718+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

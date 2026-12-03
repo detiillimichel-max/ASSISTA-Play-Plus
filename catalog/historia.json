@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-02T02:41:59.569584+00:00",
-  "count": 423,
+  "updatedAt": "2026-12-03T07:31:12.058057+00:00",
+  "count": 424,
   "items": [
     {
       "identifier": "32892WingsToGuatemala",
@@ -8451,6 +8451,34 @@
       "playbackUrl": "https://archive.org/download/medievalsocietythevillagers/medievalsocietythevillagers.mp4",
       "validatedAt": "2026-10-20T16:33:46.368952+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:53835",
+      "source": "pixabay",
+      "source_id": "53835",
+      "title": "medieval, fortress, history, village, tuscany, the ghibellines, borgo, architecture, middle ages, italy, walls",
+      "description": "",
+      "creator": "Stagati",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-53835/",
+      "sourceUrl": "https://pixabay.com/videos/id-53835/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:52.876987+00:00",
+      "files": [
+        {
+          "name": "medieval, fortress, history, village, tuscany, the ghibellines, borgo, architecture, middle ages, italy, walls",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/10/30/53835-475881681_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/10/30/53835-475881681_large.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054962+00:00",
       "moderationPolicy": "paused"
     },
     {

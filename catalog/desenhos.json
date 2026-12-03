@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-02T02:41:59.569584+00:00",
-  "count": 532,
+  "updatedAt": "2026-12-03T07:31:12.058057+00:00",
+  "count": 535,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -5130,6 +5130,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505",
+      "title": "Cartoon Network Toonami Full Cycle Marathon ( CN, 2000)",
+      "description": "<div>Found DEEP and dark part of my collections from Windsinger 4 years ago! Thank You! One more block later!</div><div><br /></div><div>-ThunderCats - \"Dream Master\"<br />-ThunderCats - \"Time Switch\"<br />-Sailor Moon - \"Rubeus Evens the Score\"<br />-Sailor Moon - \"Rubeus Strikes Out\"<br />-Powerpuff OCWOC 081 - Toonami Full Cycle Marathon (CN, 2000):<br />Girls - \"Mime For a Change\"<br />-Powerpuff Girls - \"The Rowdyruff Boys\"<br />-Powerpuff Girls - \"Boogie Frights\"<br />-Powerpuff Girls - \"Just Another Manic Mojo\"<br />-Dragon Ball Z Movie 1 - Dead Zone<br />-Dragon Ball Z - \"The Heavens Tremble\"<br />-Gundam Wing - \"The Shooting Star She Saw\"<br />-Gundam Wing - \"The Gundam Death Scythe\"<br />-Ronin Warriors - \"Shadowland\"<br /><br /></div>",
+      "year": "2000",
+      "creator": "",
+      "subject": "80s, 90s, 2000s, action, woc, saturday morning cartoons",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505",
+      "thumbnail": "https://archive.org/services/img/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "OCWOC 081 - Toonami Full Cycle Marathon (CN, 2000).ia.mp4",
+          "format": "h.264 IA",
+          "size": 3755491138,
+          "url": "https://archive.org/download/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505/OCWOC%20081%20-%20Toonami%20Full%20Cycle%20Marathon%20%28CN%2C%202000%29.ia.mp4"
+        },
+        {
+          "name": "OCWOC 081 - Toonami Full Cycle Marathon (CN, 2000).mp4",
+          "format": "MPEG4",
+          "size": 3755491138,
+          "url": "https://archive.org/download/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505/OCWOC%20081%20-%20Toonami%20Full%20Cycle%20Marathon%20%28CN%2C%202000%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/ocwoc-081-toonami-full-cycle-marathon-cn-2000_202505/OCWOC%20081%20-%20Toonami%20Full%20Cycle%20Marathon%20%28CN%2C%202000%29.ia.mp4",
+      "validatedAt": "2026-12-03T07:26:08.759720+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "CartoonNetworkUSATapesCompilation",
       "title": "Cartoon Network USA Tapes Compilation",
       "description": "VHS compilation of early Cartoon Network bumpers, promos, shorts and commercials.<br />",
@@ -7112,6 +7144,74 @@
       ],
       "playbackUrl": "https://archive.org/download/death-note-complete-2006-2007/E25%20-%20Silence.mp4",
       "validatedAt": "2026-10-16T03:52:24.247292+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "defenders-of-the-earth-s-01-e-01-escape-from-mongo",
+      "title": "Defenders Of The Earth",
+      "description": "Another mix hero join together in cartoon series like Justice League<br />",
+      "year": "",
+      "creator": "",
+      "subject": "retro cartoons. 80s cartoons, 80s tv show, old school",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/defenders-of-the-earth-s-01-e-01-escape-from-mongo",
+      "thumbnail": "https://archive.org/services/img/defenders-of-the-earth-s-01-e-01-escape-from-mongo",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Defenders of the Earth S01E09 The Revenge of Astra.mp4",
+          "format": "h.264",
+          "size": 121475155,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E09%20The%20Revenge%20of%20Astra.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E05 Bits 'n' Chips.mp4",
+          "format": "h.264",
+          "size": 121224070,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E05%20Bits%20%27n%27%20Chips.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E12 The Mind Warriors (2).mp4",
+          "format": "h.264",
+          "size": 120843964,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E12%20The%20Mind%20Warriors%20%282%29.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E01 Escape from Mongo.mp4",
+          "format": "h.264",
+          "size": 120813448,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E01%20Escape%20from%20Mongo.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E06 Root of Evil.mp4",
+          "format": "h.264",
+          "size": 120704224,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E06%20Root%20of%20Evil.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E07 Cold War.mp4",
+          "format": "h.264",
+          "size": 120621807,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E07%20Cold%20War.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E10 Hall of Wisdom.mp4",
+          "format": "h.264",
+          "size": 120377702,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E10%20Hall%20of%20Wisdom.mp4"
+        },
+        {
+          "name": "Defenders of the Earth S01E04 A House Divided.mp4",
+          "format": "h.264",
+          "size": 120324322,
+          "url": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E04%20A%20House%20Divided.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/defenders-of-the-earth-s-01-e-01-escape-from-mongo/Defenders%20of%20the%20Earth%20S01E09%20The%20Revenge%20of%20Astra.mp4",
+      "validatedAt": "2026-12-03T07:26:08.155068+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -9631,6 +9731,38 @@
       ],
       "playbackUrl": "https://archive.org/download/fox-kids-saturday-morning-cartoons2000full-episodes-with-commercials/Fox%20Kids%20Saturday%20Morning%20Cartoons-2000-Full%20Episodes%20with%20Commercials%20Part%202.ia.mp4",
       "validatedAt": "2026-10-21T19:38:24.012347+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "fox-kids-power-rangers-and-others",
+      "title": "Fox Kids TV Power Rangers WOC",
+      "description": "and some other stuff too.",
+      "year": "",
+      "creator": "",
+      "subject": "power rangers, fox kids, pdx, portland, kptv, 1996, 90s, vintage cartoons, cartoons, saturday morning cartoons, tv, woc, vhs",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/fox-kids-power-rangers-and-others",
+      "thumbnail": "https://archive.org/services/img/fox-kids-power-rangers-and-others",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Fox Kids Power Rangers and Others.ia.mp4",
+          "format": "h.264 IA",
+          "size": 6442453858,
+          "url": "https://archive.org/download/fox-kids-power-rangers-and-others/Fox%20Kids%20Power%20Rangers%20and%20Others.ia.mp4"
+        },
+        {
+          "name": "Fox Kids Power Rangers and Others.mp4",
+          "format": "MPEG4",
+          "size": 6442453858,
+          "url": "https://archive.org/download/fox-kids-power-rangers-and-others/Fox%20Kids%20Power%20Rangers%20and%20Others.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/fox-kids-power-rangers-and-others/Fox%20Kids%20Power%20Rangers%20and%20Others.ia.mp4",
+      "validatedAt": "2026-12-03T07:26:10.218832+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

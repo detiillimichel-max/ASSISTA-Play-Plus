@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-02T02:41:59.569584+00:00",
-  "count": 469,
+  "updatedAt": "2026-12-03T07:31:12.058057+00:00",
+  "count": 472,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -7319,6 +7319,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:9430414",
+      "source": "pexels",
+      "source_id": "9430414",
+      "title": "Mikhail Nilov — vídeo 9430414",
+      "description": "",
+      "creator": "Mikhail Nilov",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/9430414/pexels-photo-9430414.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/close-up-video-of-a-microscope-9430414/",
+      "sourceUrl": "https://www.pexels.com/video/close-up-video-of-a-microscope-9430414/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:45.123456+00:00",
+      "files": [
+        {
+          "name": "Mikhail Nilov — vídeo 9430414",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/9430414/9430414-hd_1920_1080_25fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/9430414/9430414-hd_1920_1080_25fps.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054796+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:10339",
       "source": "pixabay",
       "source_id": "10339",
@@ -7403,6 +7431,34 @@
       "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
       "validatedAt": "2026-10-21T19:44:12.049923+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:40122919",
+      "source": "pexels",
+      "source_id": "40122919",
+      "title": "Muslim Abbas — vídeo 40122919",
+      "description": "",
+      "creator": "Muslim Abbas",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/40122919/pexels-photo-40122919.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/thoughtful-teacher-marking-papers-in-classroom-40122919/",
+      "sourceUrl": "https://www.pexels.com/video/thoughtful-teacher-marking-papers-in-classroom-40122919/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:47.324610+00:00",
+      "files": [
+        {
+          "name": "Muslim Abbas — vídeo 40122919",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/40122919/17132276_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/40122919/17132276_640_360_30fps.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054850+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -15724,6 +15780,34 @@
       "playbackUrl": "https://archive.org/download/revelation-de-stanley-kubrick-sur-lalunissage-vf/R%C3%A9v%C3%A9lation%20de%20Stanley%20Kubrick%20sur%20l%27alunissage%20VO.mp4",
       "validatedAt": "2026-10-20T16:35:33.888425+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:31362161",
+      "source": "pexels",
+      "source_id": "31362161",
+      "title": "sagar tiwari — vídeo 31362161",
+      "description": "",
+      "creator": "sagar tiwari",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/31362161/pexels-photo-31362161.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+      "detailsUrl": "https://www.pexels.com/video/interactive-classroom-learning-session-31362161/",
+      "sourceUrl": "https://www.pexels.com/video/interactive-classroom-learning-session-31362161/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-03T07:27:47.324637+00:00",
+      "files": [
+        {
+          "name": "sagar tiwari — vídeo 31362161",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/31362161/13383198_720_1280_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/31362161/13383198_720_1280_30fps.mp4",
+      "validatedAt": "2026-12-03T07:31:12.054860+00:00",
       "moderationPolicy": "paused"
     },
     {
