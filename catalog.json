@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-03T07:31:12.058057+00:00",
+  "updatedAt": "2026-12-04T14:58:58.634417+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 119,
-  "multiSourceAcceptedThisRun": 4,
+  "metadataChecksThisRun": 116,
+  "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 3
+      "requestErrors": 5
     },
     "prelinger": {
       "requests": 1,
@@ -191,20 +191,14 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 3,
-      "cacheMisses": 246,
+      "cacheHits": 224,
+      "cacheMisses": 25,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
-        "pexels": 8,
-        "pixabay": 8,
-        "nasa": 134,
-        "wikimedia_commons": 7,
-        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 3,
-        "internet_archive": 1
+        "library_of_congress": 5
       },
       "apiBudgets": {
         "pexels": 60,
@@ -314,6 +308,14 @@
           {
             "type": "request",
             "error": "The read operation timed out"
+          },
+          {
+            "type": "request",
+            "error": "The read operation timed out"
+          },
+          {
+            "type": "request",
+            "error": "The read operation timed out"
           }
         ],
         "other": [
@@ -329,7 +331,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3787,
+  "count": 3790,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -43429,6 +43431,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "David_The_Gnome",
+      "title": "David the Gnome (Complete)",
+      "description": "<div><div>The World of David the Gnome, originally titled David, el gnomo and also known as David, the Gnome, is a Spanish animated television series based on The Secret Book of Gnomes, a series of children's books by Dutch author Wil Huygen and illustrator Rien Poortvliet. The series was originally created by Spanish studio BRB Internacional in collaboration with Televisión Española. Twenty-six episodes were produced. The series spawned two spin-off series.</div><div><br /></div><div>The English-language dub, The World of David the Gnome, was produced by Canadian studio CINAR Films in association with Miramax Films. Christopher Plummer was narrator, with Tom Bosley voicing David. David the Gnome aired weekdays on Nickelodeon's Nick Jr. block from 1988 until 1995 in the United States.</div></div><div><br /></div><div>The series follows the gnomes, a kind species who are 15 centimetres (5.9 in) tall and weigh 250–300 grams (8.8–10.6 oz). There are several types of gnomes. With few exceptions, a gnome's lifespan is exactly 400 years, though one couple in the Balkans lived for 550 years. When they reach the end of their lifespan, they transform into large trees; though they seem to have some control over when and where this happens, they cannot avoid it.</div><div><br /></div><div>Unable to prevent their transformation into trees, the gnomes are dedicated to protecting forests and the environment, as trees are their ancestors. Gnomes such as the main characters live in pairs in caves or holes under trees, and have a mainly vegetarian diet. They are often aided by forest animals when traveling long distances or needing to reach a specific location quickly. They also have the powers of telepathy and mind control. Their main enemies are the trolls, malevolent and clumsy creatures who cause trouble, as well as gnome poachers.</div><div>Wikipedia: <a href=\"https://en.wikipedia.org/wiki/The_World_of_David_the_Gnome\" rel=\"ugc nofollow\">https://en.wikipedia.org/wiki/The_World_of_David_the_Gnome</a></div><div>IMDB: <a href=\"https://www.imdb.com/title/tt0283721/\" rel=\"ugc nofollow\">https://www.imdb.com/title/tt0283721/</a></div><div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><i><b style=\"font-weight:bold;\"><br /></b></i></span></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><i><b style=\"font-weight:bold;\">Codec:</b> MP4, </i></span><font color=\"#202122\" face=\"sans-serif\"><i>H264 (x264), 23.976 FPS CFR</i></font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><font color=\"#202122\" face=\"sans-serif\"><i><b style=\"font-weight:bold;\">Audio: </b>MPEG AAC (mp4a), Stereo, English</i></font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><i><b style=\"font-weight:bold;\">Resolution: </b>720p, 984x7</i></span><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><i>20, 16:9, </i></span><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"> </span><span style=\"color:rgb(32,33,34);font-family:sans-serif;\">No AI Upscaling</span></div></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><i><br /></i></span></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><i></i></span><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-style:normal;\"><i></i><div><i><i style=\"color:rgb(32,33,34);font-family:sans-serif;\">---------------------------------------------------------</i></i></div></div><i></i><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-style:normal;\"><i><font color=\"#202122\" face=\"sans-serif\"><span><i><b style=\"font-weight:bold;\">JOIN OUR DISCORD!</b></i></span></font></i></div><i></i><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-style:normal;\"><i><font color=\"#202122\" face=\"sans-serif\"><i><b style=\"font-weight:bold;\">✶ OASIS ARCADE ✶</b></i></font></i></div><i></i><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-style:normal;\"><i><span><font color=\"#202122\" face=\"sans-serif\"><i></i></font></span></i><div><i><i>80s/90s/Retro Pop Culture!</i></i></div><i><i></i></i><div><i><i>Commercials, gaming, movies, more!</i></i></div><i><i></i></i><div><i><i>Modern Movies, Music, Gaming, User Interests!</i></i></div><i><i></i></i><div><i><i>Community Game &amp; Movie Nights!</i></i></div><i><i></i></i><div><i><i>Friendly &amp; Inclusive!</i></i></div><i><i></i></i><div><i><i>Contests, Giveaways, &amp; Events!</i></i></div><i><i></i></i><div><i><i><a href=\"https://discord.gg/23Yf3Tme\" style=\"background:transparent;color:rgb(75,100,255);text-decoration:none;\" rel=\"ugc nofollow\"><b>https://discord.gg/23Yf3Tme</b></a></i></i></div><i></i><div><i><i style=\"color:rgb(32,33,34);font-family:sans-serif;\">---------------------------------------------------------</i></i></div><i></i></div><i></i></div><div><br /></div>",
+      "year": "1985",
+      "creator": "BRB Internacional",
+      "subject": "cartoons, David the Gnome, Saturday Morning Cartoons, 80s cartoons, cartoons, fantasy cartoons",
+      "collection": "opensource",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/David_The_Gnome",
+      "thumbnail": "https://archive.org/services/img/David_The_Gnome",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "G:/David the Gnome - S01E26 - The Mountains of Beyond.mp4",
+          "format": "MPEG4",
+          "size": 500244092,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E26%20-%20The%20Mountains%20of%20Beyond.mp4"
+        },
+        {
+          "name": "G:/David the Gnome - S01E22 - The Party in the Windmill.mp4",
+          "format": "MPEG4",
+          "size": 497542165,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E22%20-%20The%20Party%20in%20the%20Windmill.mp4"
+        },
+        {
+          "name": "G:/David the Gnome - S01E06 - The Wedding.mp4",
+          "format": "MPEG4",
+          "size": 490336788,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E06%20-%20The%20Wedding.mp4"
+        },
+        {
+          "name": "G:/David the Gnome - S01E25 - The Old Doctor.mp4",
+          "format": "MPEG4",
+          "size": 485846113,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E25%20-%20The%20Old%20Doctor.mp4"
+        },
+        {
+          "name": "G:/David the Gnome - S01E23 - A Trip to Australia.mp4",
+          "format": "MPEG4",
+          "size": 479788088,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E23%20-%20A%20Trip%20to%20Australia.mp4"
+        },
+        {
+          "name": "G:/David the Gnome - S01E24 - The Poisoned Wolf.mp4",
+          "format": "MPEG4",
+          "size": 474385948,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E24%20-%20The%20Poisoned%20Wolf.mp4"
+        },
+        {
+          "name": "G:/David the Gnome - S01E21 - The Sleeping Bats.mp4",
+          "format": "MPEG4",
+          "size": 470151712,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E21%20-%20The%20Sleeping%20Bats.mp4"
+        },
+        {
+          "name": "G:/David the Gnome - S01E20 - The Flycatchers.mp4",
+          "format": "MPEG4",
+          "size": 464280799,
+          "url": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E20%20-%20The%20Flycatchers.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/David_The_Gnome/G%3A/David%20the%20Gnome%20-%20S01E26%20-%20The%20Mountains%20of%20Beyond.mp4",
+      "validatedAt": "2026-12-04T14:54:38.794353+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "death-note-complete-2006-2007",
       "title": "Death Note Complete (2006 - 2007)",
       "description": "Plot: An intelligent high school student goes on a secret crusade to eliminate criminals from the world after discovering a notebook capable of killing anyone whose name is written into it. No of Seasons: 1,  No of episodes: 37 Click here to know more about the list of episodes. Audio Language - English",
@@ -44066,6 +44136,38 @@
       ],
       "playbackUrl": "https://archive.org/download/disneyanimatedshorts/Disney%20Animated%20Shorts%20-%201983x02%20-%20Mickey%27s%20Christmas%20Carol.mp4",
       "validatedAt": "2026-10-16T11:38:28.896812+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "disney-channel-halloween-block",
+      "title": "Disney Channel Halloween Block",
+      "description": "80's Disney Channel Halloween Block",
+      "year": "",
+      "creator": "",
+      "subject": "halloween, disney, vintage tv, vhs, halloween specials, halloweenie, 80s, 1988, 1985, 1987, 90s, cartoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/disney-channel-halloween-block",
+      "thumbnail": "https://archive.org/services/img/disney-channel-halloween-block",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Disney Channel Halloween Block.ia.mp4",
+          "format": "h.264 IA",
+          "size": 9722495082,
+          "url": "https://archive.org/download/disney-channel-halloween-block/Disney%20Channel%20Halloween%20Block.ia.mp4"
+        },
+        {
+          "name": "Disney Channel Halloween Block.mp4",
+          "format": "MPEG4",
+          "size": 9722495082,
+          "url": "https://archive.org/download/disney-channel-halloween-block/Disney%20Channel%20Halloween%20Block.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/disney-channel-halloween-block/Disney%20Channel%20Halloween%20Block.ia.mp4",
+      "validatedAt": "2026-12-04T14:54:40.249567+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -55718,6 +55820,74 @@
       ],
       "playbackUrl": "https://archive.org/download/space-goofs-the-complete-series_202401/S02E13%20-%20%40spacegoofs.com%20-%20Journey%20to%20the%20Center%20of%20the%20Earth.ia.mp4",
       "validatedAt": "2026-10-20T16:20:26.661108+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "Speed_Racer",
+      "title": "Speed Racer (Complete)",
+      "description": "<div style=\"background-color:rgb(255,255,255);\"><div><span><span><font color=\"#202122\" face=\"sans-serif\"><span style=\"font-size:14px;\"><b>Speed Racer</b>, also known as Mach GoGoGo In Japan, is a Japanese anime television series produced by Tatsunoko Production, that aired on Fuji Television from April 1967 to March 1968. In the United States, the show aired in syndication at approximately the same time. </span></font></span></span></div><div><span><span><font color=\"#202122\" face=\"sans-serif\"><span style=\"font-size:14px;\"><br /></span></font></span></span></div><div><span><span><font color=\"#202122\" face=\"sans-serif\"><span style=\"font-size:14px;\">Teenager Gô (Speed) Mifune aspires to be the world's best race-car champion with the help of his friends, family and his father's high-tech race-car, the Mach 5.</span></font></span></span></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><b style=\"font-weight:bold;\"><br /></b></span></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><b style=\"font-weight:bold;\">Wikipedia:</b> </span><font color=\"#202122\" face=\"sans-serif\"><a href=\"https://en.wikipedia.org/wiki/Speed_Racer\" style=\"background:transparent;color:rgb(75,100,255);text-decoration:none;\" rel=\"ugc nofollow\">https://en.wikipedia.org/wiki/Speed_Racer</a></font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><b style=\"font-weight:bold;\">IMDB:</b> </span><font color=\"#202122\" face=\"sans-serif\"><a href=\"https://www.imdb.com/title/tt0061300/\" style=\"background:transparent;color:rgb(75,100,255);text-decoration:none;\" rel=\"ugc nofollow\">https://www.imdb.com/title/tt0061300/</a></font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><br /></span></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><b style=\"font-weight:bold;\">Codec:</b> MP4, </span><font color=\"#202122\" face=\"sans-serif\">H264 (x264), 23.976 FPS CFR</font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><font color=\"#202122\" face=\"sans-serif\"><b style=\"font-weight:bold;\">Audio: </b>MPEG AAC (mp4a), Stereo</font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"><b style=\"font-weight:bold;\">Resolution: </b><span>720</span>p NTSC SD, 1280x720</span><span style=\"color:rgb(32,33,34);font-family:sans-serif;\">, 16:9, </span><span style=\"color:rgb(32,33,34);font-family:sans-serif;\"> </span><span style=\"color:rgb(32,33,34);font-family:sans-serif;\">No AI Upscaling</span></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><br /></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\"><span style=\"color:rgb(32,33,34);font-family:sans-serif;\">---------------------------------------------------------</span></div></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><font color=\"#202122\" face=\"sans-serif\"><span><b style=\"font-weight:bold;\">JOIN OUR DISCORD!</b></span></font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><font color=\"#202122\" face=\"sans-serif\"><b style=\"font-weight:bold;\">✶ OASIS ARCADE ✶</b></font></div><div style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span><font color=\"#202122\" face=\"sans-serif\"></font></span><div>80s/90s/Retro Pop Culture!</div><div>Commercials, gaming, movies, more!</div><div>Modern Movies, Music, Gaming, User Interests!</div><div>Community Game &amp; Movie Nights!</div><div>Friendly &amp; Inclusive!</div><div>Contests, Giveaways, &amp; Events!</div><div><a href=\"https://discord.gg/23Yf3Tme\" style=\"background:transparent;color:rgb(75,100,255);text-decoration:none;\" rel=\"ugc nofollow\"><b style=\"font-weight:bold;\">https://discord.gg/23Yf3Tme</b></a></div><div><span style=\"color:rgb(32,33,34);font-family:sans-serif;\">---------------------------------------------------------</span></div></div>",
+      "year": "1967",
+      "creator": "Tatsunoko Production",
+      "subject": "cartoons, retro cartoons, Saturday Morning Cartoons, 60s cartoons, cartoons, scifi cartoons",
+      "collection": "opensource",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/Speed_Racer",
+      "thumbnail": "https://archive.org/services/img/Speed_Racer",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E06 - The Secret Engine (Pt. 2).mp4",
+          "format": "MPEG4",
+          "size": 479464306,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E06%20-%20The%20Secret%20Engine%20%28Pt.%202%29.mp4"
+        },
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E14 - The Desperate Desert Race (Pt. 1).mp4",
+          "format": "MPEG4",
+          "size": 474840068,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E14%20-%20The%20Desperate%20Desert%20Race%20%28Pt.%201%29.mp4"
+        },
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E15 - The Desperate Desert Race (Pt. 2).mp4",
+          "format": "MPEG4",
+          "size": 469735765,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E15%20-%20The%20Desperate%20Desert%20Race%20%28Pt.%202%29.mp4"
+        },
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E16 - The Fire Race (Pt. 1).mp4",
+          "format": "MPEG4",
+          "size": 469619450,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E16%20-%20The%20Fire%20Race%20%28Pt.%201%29.mp4"
+        },
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E12 - Race for Revenge (Pt. 1).mp4",
+          "format": "MPEG4",
+          "size": 468884169,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E12%20-%20Race%20for%20Revenge%20%28Pt.%201%29.mp4"
+        },
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E01 - The Great Plan (Pt. 1).mp4",
+          "format": "MPEG4",
+          "size": 465184905,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E01%20-%20The%20Great%20Plan%20%28Pt.%201%29.mp4"
+        },
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E40 - The Man Behind the Mask.mp4",
+          "format": "MPEG4",
+          "size": 465060400,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E40%20-%20The%20Man%20Behind%20the%20Mask.mp4"
+        },
+        {
+          "name": "G:/Videos/Downloads/Speed Racer/Speed Racer - S01E34 - The Supersonic Car.mp4",
+          "format": "MPEG4",
+          "size": 457001433,
+          "url": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E34%20-%20The%20Supersonic%20Car.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/Speed_Racer/G%3A/Videos/Downloads/Speed%20Racer/Speed%20Racer%20-%20S01E06%20-%20The%20Secret%20Engine%20%28Pt.%202%29.mp4",
+      "validatedAt": "2026-12-04T14:54:39.338843+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -159451,7 +159621,7 @@
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 535,
+      "count": 538,
       "path": "catalog/desenhos.json"
     },
     {
