@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-04T14:58:58.634417+00:00",
-  "count": 666,
+  "updatedAt": "2026-12-05T15:48:20.306310+00:00",
+  "count": 667,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -1469,6 +1469,74 @@
       ],
       "playbackUrl": "https://archive.org/download/barbarella_202110/Barbarella.mp4",
       "validatedAt": "2026-10-20T16:18:05.605995+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "barbary-coast-complete-series-1975",
+      "title": "Barbary Coast - Complete Series 1975",
+      "description": "<i style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><b>Barbary Coast</b></i><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> is an American television series that aired on </span><a href=\"https://en.wikipedia.org/wiki/American_Broadcasting_Company\" title=\"American Broadcasting Company\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">ABC</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. The </span><a href=\"https://en.wikipedia.org/wiki/Television_film\" title=\"Television film\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">pilot film</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> first aired on May 4, 1975, and the series itself premiered September 8, 1975; the last episode aired January 9, 1976.</span><div><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><br /></span></div><div><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">With an 1870s setting, <i>Barbary Coast</i> features the adventures of government agent Jeff Cable (played by <a href=\"https://en.wikipedia.org/wiki/William_Shatner\" title=\"William Shatner\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">William Shatner</a>), and his pal, conman and gambler Cash (\"Cash makes no enemies\") Conover (<a href=\"https://en.wikipedia.org/wiki/Doug_McClure\" title=\"Doug McClure\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Doug McClure</a>; played by <a href=\"https://en.wikipedia.org/wiki/Dennis_Cole\" title=\"Dennis Cole\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Dennis Cole</a> in the pilot) who is the owner of the Golden Gate Casino. The title was taken from the setting, \"a square-mile section of San Francisco called the Barbary Coast, a wide-open, rip-roaring district whose inhabitants ranged from flashy ladies to sourdoughs.\"</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">This was Shatner's first live-action series since <i><a href=\"https://en.wikipedia.org/wiki/Star_Trek:_The_Original_Series\" title=\"Star Trek: The Original Series\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Star Trek</a></i> (also produced by <a href=\"https://en.wikipedia.org/wiki/Paramount_Television\" title=\"Paramount Television\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Paramount Television</a>).</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Cable and Conover battled against various criminals, and Cable frequently donned disguises in the course of his investigations.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><br /></p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><br /></p></div>",
+      "year": "1975",
+      "creator": "Douglas Heyes",
+      "subject": "Western, Action, Adventure, USA TV, 1970s TV, Crime, Spy",
+      "collection": "classic_tv_1970s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/barbary-coast-complete-series-1975",
+      "thumbnail": "https://archive.org/services/img/barbary-coast-complete-series-1975",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Barbary Coast S01E00 - Pilot.mp4",
+          "format": "h.264",
+          "size": 553948724,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E00%20-%20Pilot.mp4"
+        },
+        {
+          "name": "Barbary Coast S01E12 - Mary Had More Than a Little.mp4",
+          "format": "h.264",
+          "size": 288902745,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E12%20-%20Mary%20Had%20More%20Than%20a%20Little.mp4"
+        },
+        {
+          "name": "Barbary Coast S01E13 - The Dawson Marker.mp4",
+          "format": "h.264",
+          "size": 287452830,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E13%20-%20The%20Dawson%20Marker.mp4"
+        },
+        {
+          "name": "Barbary Coast S01E07 - Sauce for the Goose.mp4",
+          "format": "h.264",
+          "size": 287313287,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E07%20-%20Sauce%20for%20the%20Goose.mp4"
+        },
+        {
+          "name": "Barbary Coast S01E03 - Jesse Who.mp4",
+          "format": "h.264",
+          "size": 287085057,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E03%20-%20Jesse%20Who.mp4"
+        },
+        {
+          "name": "Barbary Coast S01E04 - The Ballad of Redwing Jail.mp4",
+          "format": "h.264",
+          "size": 287073883,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E04%20-%20The%20Ballad%20of%20Redwing%20Jail.mp4"
+        },
+        {
+          "name": "Barbary Coast S01E08 - An Iron-Clad Plan.mp4",
+          "format": "h.264",
+          "size": 286989416,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E08%20-%20An%20Iron-Clad%20Plan.mp4"
+        },
+        {
+          "name": "Barbary Coast S01E06 - Irish Luck.mp4",
+          "format": "h.264",
+          "size": 286401960,
+          "url": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E06%20-%20Irish%20Luck.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/barbary-coast-complete-series-1975/Barbary%20Coast%20S01E00%20-%20Pilot.mp4",
+      "validatedAt": "2026-12-05T15:41:18.888847+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
