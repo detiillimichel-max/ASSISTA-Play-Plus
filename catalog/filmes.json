@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-05T15:48:20.306310+00:00",
-  "count": 667,
+  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
+  "count": 669,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -8111,6 +8111,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "youtube-f6YhSjRiVio",
+      "title": "Flash Gordon The Greatest Adventure of All (1979)",
+      "description": "The ultra rare Filmation's animated Flash Gordon movie. Laserdisc rip, clearer than that VHS rip that's been circulating around for years. :) <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=f6YhSjRiVio\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=f6YhSjRiVio</a><br />Uploader: <a href=\"http://www.youtube.com/user/Grimbot2\" rel=\"ugc nofollow\">Grimbot2</a><br />Upload date: 2014-08-18",
+      "year": "2014",
+      "creator": "Grimbot2",
+      "subject": "Youtube;video;Film & Animation;flash gordon;greatest adventure of all;filmation;",
+      "collection": "video_blender",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/youtube-f6YhSjRiVio",
+      "thumbnail": "https://archive.org/services/img/youtube-f6YhSjRiVio",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.mp4",
+          "format": "h.264",
+          "size": 596583900,
+          "url": "https://archive.org/download/youtube-f6YhSjRiVio/Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.mp4"
+        },
+        {
+          "name": "Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.ogv",
+          "format": "Ogg Video",
+          "size": 441423874,
+          "url": "https://archive.org/download/youtube-f6YhSjRiVio/Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/youtube-f6YhSjRiVio/Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.mp4",
+      "validatedAt": "2026-12-06T15:42:16.831392+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "flash-gordon-the-greatest-adventure-of-all-1979",
       "title": "Flash Gordon: The Greatest Adventure Of All (1982)",
       "description": "I had discovered this neat little movie a few years ago on the Archive, but the visual quality wasn't great, and while the audio was in English, it had Chinese subtitles. Despite this being the only version I could find, I was always on the lookout for better versions. Then a few months ago, I discovered a VHS copy of this movie that had very good visual quality, but had French audio. So I took it upon myself to sort of combine the two sources to make this. It required a bit of editing, and playing with framerates, but I'd say it worked pretty well. Until whoever owns the Filmation archives decides to release a remastered version of this movie, I guess this is about as good as it's going to get. Hope you enjoy it!<div><br /></div><div><b>UPDATE:</b> Thanks to user<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"> </span><a href=\"https://archive.org/details/%40rodrigo_gonz_lez145\" rel=\"ugc nofollow\">Rodrigo González145</a> for supplying me with Spanish subtitles! You can download his srt file under SUBRIP. And be sure to tell him thanks!</div>",
@@ -12820,6 +12852,74 @@
       "playbackUrl": "https://archive.org/download/Manfish_/Manfish.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-20T16:18:10.241671+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "manimal-complete-series-1983",
+      "title": "Manimal - Complete Series 1983",
+      "description": "<p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><i><b>Manimal</b></i> is an American <a href=\"https://en.wikipedia.org/wiki/Superhero_fiction\" title=\"Superhero fiction\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">superhero</a> television series created by <a href=\"https://en.wikipedia.org/wiki/Glen_A._Larson\" title=\"Glen A. Larson\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Glen A. Larson</a> and Donald R. Boyle which aired on <a href=\"https://en.wikipedia.org/wiki/Friday_night_death_slot\" title=\"Friday night death slot\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Fridays</a> at 9:00 pm <a href=\"https://en.wikipedia.org/wiki/Eastern_Time_Zone\" title=\"Eastern Time Zone\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">ET</a> on <a href=\"https://en.wikipedia.org/wiki/NBC\" title=\"NBC\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">NBC</a> from September 30 to December 17, 1983.<sup class=\"reference\" style=\"line-height:1;font-size:12.8px;\"><a href=\"https://en.wikipedia.org/wiki/Manimal#cite_note-3\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\"><span class=\"cite-bracket\">[</span>3<span class=\"cite-bracket\">]</span></a></sup> The show centers on the character Jonathan Chase (<a href=\"https://en.wikipedia.org/wiki/Simon_MacCorkindale\" title=\"Simon MacCorkindale\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Simon MacCorkindale</a>), a <a href=\"https://en.wikipedia.org/wiki/Shapeshifting\" title=\"Shapeshifting\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">shape-shifting</a> man who can turn himself into any animal he chooses. He uses this ability to help the police solve crimes.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">The series ended after an eight-episode run.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">For every episode except the pilot, actor <a href=\"https://en.wikipedia.org/wiki/William_Conrad\" title=\"William Conrad\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">William Conrad</a> recites the opening narration that tells of Chase's wealthy present life and his early days in <a href=\"https://en.wikipedia.org/wiki/Africa\" title=\"Africa\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Africa</a> with his missionary father:</p><blockquote class=\"templatequote\" style=\"margin:1em 0px;padding:0px 32px;border-left:none;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><p style=\"margin:0px;\">Dr Jonathan Chase... wealthy, young, handsome. A man with the brightest of futures. A man with the darkest of pasts. From Africa's deepest recesses, to the rarefied peaks of <a href=\"https://en.wikipedia.org/wiki/Tibet\" title=\"Tibet\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Tibet</a>, heir to his father's legacy and the world's darkest mysteries. Jonathan Chase, master of the secrets that divide man from animal, animal from man. Partnered with a young police detective and the former army corporal from the <a href=\"https://en.wikipedia.org/wiki/Vietnam_War\" title=\"Vietnam War\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">fields of Vietnam</a>, a trio that stands against the crime that breeds in the concrete jungles and stretches its deadly tentacles to the fascinating but dangerous world beyond... the world of Manimal!</p></blockquote>",
+      "year": "1983",
+      "creator": "Glen A. Larson, Donald R. Boyle",
+      "subject": "Superhero, Fantasy, Mystery, Action, Adventure, Crime, USA TV, 1980s TV",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/manimal-complete-series-1983",
+      "thumbnail": "https://archive.org/services/img/manimal-complete-series-1983",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Manimal S01E01 - Manimal.mp4",
+          "format": "h.264",
+          "size": 412613421,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E01%20-%20Manimal.mp4"
+        },
+        {
+          "name": "Manimal S01E04 - Female of the Species.mp4",
+          "format": "h.264",
+          "size": 279855051,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E04%20-%20Female%20of%20the%20Species.mp4"
+        },
+        {
+          "name": "Manimal S01E08 - Night of the Beast.mp4",
+          "format": "h.264",
+          "size": 279520741,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E08%20-%20Night%20of%20the%20Beast.mp4"
+        },
+        {
+          "name": "Manimal S01E07 - Breath of the Dragon.mp4",
+          "format": "h.264",
+          "size": 279442005,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E07%20-%20Breath%20of%20the%20Dragon.mp4"
+        },
+        {
+          "name": "Manimal S01E03 - Night of the Scorpion.mp4",
+          "format": "h.264",
+          "size": 279430504,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E03%20-%20Night%20of%20the%20Scorpion.mp4"
+        },
+        {
+          "name": "Manimal S01E05 - High Stakes.mp4",
+          "format": "h.264",
+          "size": 274376819,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E05%20-%20High%20Stakes.mp4"
+        },
+        {
+          "name": "Manimal S01E02 - Illusion.mp4",
+          "format": "h.264",
+          "size": 274101126,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E02%20-%20Illusion.mp4"
+        },
+        {
+          "name": "Manimal S01E06 - Scrimshaw.mp4",
+          "format": "h.264",
+          "size": 272797020,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E06%20-%20Scrimshaw.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E01%20-%20Manimal.mp4",
+      "validatedAt": "2026-12-06T15:42:16.164425+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

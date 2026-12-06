@@ -1,8 +1,8 @@
 {
   "category": "documentarios",
   "title": "Documentários",
-  "updatedAt": "2026-12-05T15:48:20.306310+00:00",
-  "count": 389,
+  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
+  "count": 391,
   "items": [
     {
       "identifier": "silverlake-life-ovid-on-vimeo",
@@ -2116,6 +2116,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "BMHSStudentDocACloserLookIntoCollegeAthletics",
+      "title": "BMHS Student Documentaries",
+      "description": "Documentaries produced by students at Billerica Memorial High School.",
+      "year": "",
+      "creator": "Shawn Landry",
+      "subject": "billerica, bmhs, billerica memorial high school, student documentaries, education, billerica access television, batv",
+      "collection": "batvinc, broadcast_ready, community_media, newsandpublicaffairs",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/BMHSStudentDocACloserLookIntoCollegeAthletics",
+      "thumbnail": "https://archive.org/services/img/BMHSStudentDocACloserLookIntoCollegeAthletics",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "BMHSStudentDoc_A Closer Look into College Athletics.mp4",
+          "format": "MPEG4",
+          "size": 800152983,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_A%20Closer%20Look%20into%20College%20Athletics.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Mind Over Matter.mp4",
+          "format": "MPEG4",
+          "size": 759628385,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Mind%20Over%20Matter.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Dress Code Dilemma.mp4",
+          "format": "MPEG4",
+          "size": 758965774,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Dress%20Code%20Dilemma.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Stunt Double Audition Tape.mp4",
+          "format": "MPEG4",
+          "size": 724442168,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Stunt%20Double%20Audition%20Tape.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Pastafarianism.mp4",
+          "format": "MPEG4",
+          "size": 722240606,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Pastafarianism.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Matt Ternullo- the Life of a Backup Goalie.mp4",
+          "format": "MPEG4",
+          "size": 717783771,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Matt%20Ternullo-%20the%20Life%20of%20a%20Backup%20Goalie.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Mouse Busters.mp4",
+          "format": "MPEG4",
+          "size": 717508477,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Mouse%20Busters.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Dream Big.mp4",
+          "format": "MPEG4",
+          "size": 711773481,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Dream%20Big.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_A%20Closer%20Look%20into%20College%20Athletics.mp4",
+      "validatedAt": "2026-12-06T15:42:43.338591+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "mcaetca-Bohemian_Soul_-_A_Colony_Awakens",
       "title": "Bohemian Soul: A Colony Awakens",
       "description": "Bohemian Soul: A Colony Awakens is a short documentary that narrates the life of early bohemians in the Carmel-by-the-Sea art colony. Narrated by John Blyth Barrymore, the documentary describes the journey of the founding artists and their passion for creating original works in some of the world's most beautiful and natural settings. Special thanks to the many artists who contributed to this historical documentary and continue to dedicate their lives to bringing awareness and artistic expression to our community.<br /><br />#Documentary #Carmel #History",
@@ -3171,6 +3239,32 @@
       ],
       "playbackUrl": "https://archive.org/download/youtube-rVH9J9uuySc/rVH9J9uuySc.webm",
       "validatedAt": "2026-10-20T16:26:54.522088+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "2022-09-28-03-31-45",
+      "title": "Documentaries and news. 6 hours of NHK tv broadcasts #9. Recorded on vhs",
+      "description": "6 hours of mostly boring nhk stuff :/<br />Recorded on VHS<br /><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\">Patreon link to help me buy more Japanese tapes https://www.patreon.com/CheeseArchive <br /></span><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\">Current patrons: Snail, N sanity, Aev</span><br />",
+      "year": "",
+      "creator": "",
+      "subject": "NHK, Documentary, Japanese, Vhs, news, educational",
+      "collection": "vhsnews, vhsvault, whisper_test",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/2022-09-28-03-31-45",
+      "thumbnail": "https://archive.org/services/img/2022-09-28-03-31-45",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "2022-09-28_03-31-45.mp4",
+          "format": "h.264",
+          "size": 2171228684,
+          "url": "https://archive.org/download/2022-09-28-03-31-45/2022-09-28_03-31-45.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/2022-09-28-03-31-45/2022-09-28_03-31-45.mp4",
+      "validatedAt": "2026-12-06T15:42:42.690516+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

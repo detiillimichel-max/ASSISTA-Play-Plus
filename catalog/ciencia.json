@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-05T15:48:20.306310+00:00",
-  "count": 472,
+  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
+  "count": 473,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -1736,6 +1736,51 @@
       ],
       "playbackUrl": "https://archive.org/download/AresQuarterlyReport1/QPR1.m4v",
       "validatedAt": "2026-10-20T16:37:25.446273+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "AresQuarterlyReport13",
+      "title": "Ares Quarterly Report 13",
+      "description": "This Ares Quarterly Progress Report, originally released to the public September 30, 2009, includes progress updates on:\n-Development Motor 1 test firing\n-J-2X component manufacturing\n-Upper stage manufacturing facilities and tooling\n-Ares I-X vehicle stacking\n\nFor a closed-captioned version of the video, please visit us on the Web at http://www.nasa.gov/ares.\n... (more info)  \n(less info)",
+      "year": "",
+      "creator": "Marshall Space Flight Center",
+      "subject": "NASA; Ares; Space",
+      "collection": "nasa, marshallspaceflightcenteraresvideo",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/licenses/by/3.0/us/",
+      "detailsUrl": "https://archive.org/details/AresQuarterlyReport13",
+      "thumbnail": "https://archive.org/services/img/AresQuarterlyReport13",
+      "category": "ciencia",
+      "files": [
+        {
+          "name": "QPR13.m4v",
+          "format": "MPEG4",
+          "size": 237117256,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13.m4v"
+        },
+        {
+          "name": "QPR13.mp4",
+          "format": "h.264",
+          "size": 36140878,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13.mp4"
+        },
+        {
+          "name": "QPR13_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 30109219,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13_512kb.mp4"
+        },
+        {
+          "name": "QPR13.ogv",
+          "format": "Ogg Video",
+          "size": 32020406,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/AresQuarterlyReport13/QPR13.m4v",
+      "licenseurl": "http://creativecommons.org/licenses/by/3.0/us/",
+      "validatedAt": "2026-12-06T15:43:36.805458+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

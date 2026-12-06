@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-05T15:48:20.306310+00:00",
+  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 125,
+  "metadataChecksThisRun": 128,
   "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
@@ -331,7 +331,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3802,
+  "count": 3818,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -2065,6 +2065,51 @@
       ],
       "playbackUrl": "https://archive.org/download/AresQuarterlyReport1/QPR1.m4v",
       "validatedAt": "2026-10-20T16:37:25.446273+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "AresQuarterlyReport13",
+      "title": "Ares Quarterly Report 13",
+      "description": "This Ares Quarterly Progress Report, originally released to the public September 30, 2009, includes progress updates on:\n-Development Motor 1 test firing\n-J-2X component manufacturing\n-Upper stage manufacturing facilities and tooling\n-Ares I-X vehicle stacking\n\nFor a closed-captioned version of the video, please visit us on the Web at http://www.nasa.gov/ares.\n... (more info)  \n(less info)",
+      "year": "",
+      "creator": "Marshall Space Flight Center",
+      "subject": "NASA; Ares; Space",
+      "collection": "nasa, marshallspaceflightcenteraresvideo",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/licenses/by/3.0/us/",
+      "detailsUrl": "https://archive.org/details/AresQuarterlyReport13",
+      "thumbnail": "https://archive.org/services/img/AresQuarterlyReport13",
+      "category": "ciencia",
+      "files": [
+        {
+          "name": "QPR13.m4v",
+          "format": "MPEG4",
+          "size": 237117256,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13.m4v"
+        },
+        {
+          "name": "QPR13.mp4",
+          "format": "h.264",
+          "size": 36140878,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13.mp4"
+        },
+        {
+          "name": "QPR13_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 30109219,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13_512kb.mp4"
+        },
+        {
+          "name": "QPR13.ogv",
+          "format": "Ogg Video",
+          "size": 32020406,
+          "url": "https://archive.org/download/AresQuarterlyReport13/QPR13.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/AresQuarterlyReport13/QPR13.m4v",
+      "licenseurl": "http://creativecommons.org/licenses/by/3.0/us/",
+      "validatedAt": "2026-12-06T15:43:36.805458+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -36660,6 +36705,120 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "1933FleischerScreenSongPopularMelodies",
+      "title": "1933 Fleischer Screen Song \"Popular Melodies\"",
+      "description": "<p class=\"MsoNormal\"><b><i><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">Screen Songs</span></i></b><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> are </span><a href=\"https://en.wikipedia.org/wiki/Animation\" title=\"Animation\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">animated\ncartoons</span></a> <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">featuring the famous “</span><a href=\"https://en.wikipedia.org/wiki/Bouncing_ball_(music)\" title=\"Bouncing ball (music)\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">bouncing ball</span></a>” <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">produced\nby Max </span><a href=\"https://en.wikipedia.org/wiki/Fleischer_Studios\" title=\"Fleischer Studios\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Fleischer</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> and\ndistributed by </span><a href=\"https://en.wikipedia.org/wiki/Paramount_Pictures\" title=\"Paramount Pictures\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Paramount Pictures</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> between\n1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the\nday along with the ethnic stereotypes and humor typical of the era in which\nthey were produced. In the 1930s, the series began to\nfeature current popular musical guest stars such as Cab Calloway, Rudy\nVallee and Ethel Merman. In the 1950s, the series was syndicated to television\nby UM&M/National Telefilm Associates.</span></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Max Fleischer, Bouncing Ball, Animated Cartoons, Screen Songs, Popular Songs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1933FleischerScreenSongPopularMelodies",
+      "thumbnail": "https://archive.org/services/img/1933FleischerScreenSongPopularMelodies",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1933 Fleischer Screen Song-Popular Melodies.mp4",
+          "format": "h.264",
+          "size": 52048640,
+          "url": "https://archive.org/download/1933FleischerScreenSongPopularMelodies/1933%20Fleischer%20Screen%20Song-Popular%20Melodies.mp4"
+        },
+        {
+          "name": "1933 Fleischer Screen Song-Popular Melodies.mpg",
+          "format": "MPEG2",
+          "size": 451923968,
+          "url": "https://archive.org/download/1933FleischerScreenSongPopularMelodies/1933%20Fleischer%20Screen%20Song-Popular%20Melodies.mpg"
+        },
+        {
+          "name": "1933 Fleischer Screen Song-Popular Melodies.ogv",
+          "format": "Ogg Video",
+          "size": 38129246,
+          "url": "https://archive.org/download/1933FleischerScreenSongPopularMelodies/1933%20Fleischer%20Screen%20Song-Popular%20Melodies.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1933FleischerScreenSongPopularMelodies/1933%20Fleischer%20Screen%20Song-Popular%20Melodies.mp4",
+      "validatedAt": "2026-12-06T15:42:25.701877+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1934FleischerScreenSongLetsAllSingLikeTheBirdiesSing",
+      "title": "1934 Fleischer Screen Song \"Let's All Sing Like the Birdies Sing\"",
+      "description": "<p class=\"MsoNormal\"><b><i><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">Screen Songs</span></i></b><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> are </span><a href=\"https://en.wikipedia.org/wiki/Animation\" title=\"Animation\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">animated\ncartoons</span></a> <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">featuring the famous “</span><a href=\"https://en.wikipedia.org/wiki/Bouncing_ball_(music)\" title=\"Bouncing ball (music)\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">bouncing ball</span></a>” <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">produced\nby Max </span><a href=\"https://en.wikipedia.org/wiki/Fleischer_Studios\" title=\"Fleischer Studios\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Fleischer</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> and\ndistributed by </span><a href=\"https://en.wikipedia.org/wiki/Paramount_Pictures\" title=\"Paramount Pictures\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Paramount Pictures</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> between\n1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the\nday along with the ethnic stereotypes and humor typical of the era in which\nthey were produced. In the 1930s, the series began to\nfeature current popular musical guest stars such as Cab Calloway, Rudy\nVallee and Ethel Merman. In the 1950s, the series was syndicated to television\nby UM&M/National Telefilm Associates.</span></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Max Fleischer, Bouncing Ball, Animated Cartoons, Screen Songs, Popular Songs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1934FleischerScreenSongLetsAllSingLikeTheBirdiesSing",
+      "thumbnail": "https://archive.org/services/img/1934FleischerScreenSongLetsAllSingLikeTheBirdiesSing",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1934 Fleischer Screen Song-Let's All Sing Like the Birdies Sing.mp4",
+          "format": "h.264",
+          "size": 47263504,
+          "url": "https://archive.org/download/1934FleischerScreenSongLetsAllSingLikeTheBirdiesSing/1934%20Fleischer%20Screen%20Song-Let%27s%20All%20Sing%20Like%20the%20Birdies%20Sing.mp4"
+        },
+        {
+          "name": "1934 Fleischer Screen Song-Let's All Sing Like the Birdies Sing.mpg",
+          "format": "MPEG2",
+          "size": 411887616,
+          "url": "https://archive.org/download/1934FleischerScreenSongLetsAllSingLikeTheBirdiesSing/1934%20Fleischer%20Screen%20Song-Let%27s%20All%20Sing%20Like%20the%20Birdies%20Sing.mpg"
+        },
+        {
+          "name": "1934 Fleischer Screen Song-Let's All Sing Like the Birdies Sing.ogv",
+          "format": "Ogg Video",
+          "size": 34022763,
+          "url": "https://archive.org/download/1934FleischerScreenSongLetsAllSingLikeTheBirdiesSing/1934%20Fleischer%20Screen%20Song-Let%27s%20All%20Sing%20Like%20the%20Birdies%20Sing.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1934FleischerScreenSongLetsAllSingLikeTheBirdiesSing/1934%20Fleischer%20Screen%20Song-Let%27s%20All%20Sing%20Like%20the%20Birdies%20Sing.mp4",
+      "validatedAt": "2026-12-06T15:42:27.262561+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1934FleischerScreenSongThisLittlePiggyWentToMarket",
+      "title": "1934 Fleischer Screen Song \"This Little Piggy Went to Market\"",
+      "description": "<div>Screen Songs are animated cartoons featuring the famous “bouncing ball” produced by Max Fleischer and distributed by Paramount Pictures between 1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the day along with the ethnic stereotypes and humor typical of the era in which they were produced. In the 1930s, the series began to feature current popular musical guest stars such as the Mills Brothers, Rudy Vallee and Ethel Merman. In the 1950s, the series was syndicated to television by UM&amp;M/National Telefilm Associates.</div>",
+      "year": "",
+      "creator": "",
+      "subject": "Max Fleischer, Bouncing Ball, Animated Cartoons, Screen Songs, Popular Songs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1934FleischerScreenSongThisLittlePiggyWentToMarket",
+      "thumbnail": "https://archive.org/services/img/1934FleischerScreenSongThisLittlePiggyWentToMarket",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1934 Fleischer Screen Song-This Little Piggy Went to Market.mp4",
+          "format": "h.264",
+          "size": 51372222,
+          "url": "https://archive.org/download/1934FleischerScreenSongThisLittlePiggyWentToMarket/1934%20Fleischer%20Screen%20Song-This%20Little%20Piggy%20Went%20to%20Market.mp4"
+        },
+        {
+          "name": "1934 Fleischer Screen Song-This Little Piggy Went to Market.mpg",
+          "format": "MPEG2",
+          "size": 468946944,
+          "url": "https://archive.org/download/1934FleischerScreenSongThisLittlePiggyWentToMarket/1934%20Fleischer%20Screen%20Song-This%20Little%20Piggy%20Went%20to%20Market.mpg"
+        },
+        {
+          "name": "1934 Fleischer Screen Song-This Little Piggy Went to Market.ogv",
+          "format": "Ogg Video",
+          "size": 38051677,
+          "url": "https://archive.org/download/1934FleischerScreenSongThisLittlePiggyWentToMarket/1934%20Fleischer%20Screen%20Song-This%20Little%20Piggy%20Went%20to%20Market.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1934FleischerScreenSongThisLittlePiggyWentToMarket/1934%20Fleischer%20Screen%20Song-This%20Little%20Piggy%20Went%20to%20Market.mp4",
+      "validatedAt": "2026-12-06T15:42:27.569257+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "1936FleischerScreenSongNoOtherOne",
       "title": "1936 Fleischer Screen Song \"No Other One\"",
       "description": "<div>Screen Songs are animated cartoons featuring the famous “bouncing ball” produced by Max Fleischer and distributed by Paramount Pictures between 1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the day along with the ethnic stereotypes and humor typical of the era in which they were produced. In the 1930s, the series began to feature current popular musical guest stars such as the Mills Brothers, Rudy Vallee and Ethel Merman. In the 1950s, the series was syndicated to television by UM&amp;M/National Telefilm Associates.</div>",
@@ -37001,6 +37160,39 @@
       ],
       "playbackUrl": "https://archive.org/download/2023-07-24-02-25-51/2023-07-24%2002-25-51.mp4",
       "validatedAt": "2026-11-28T15:34:12.753752+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion",
+      "title": "[10-13-03] Premiere of Jimmy Neutron Rescue: Jet Fusion VHS rip",
+      "description": "The October 13th, 2003 Premiere of Jimmy Neutron Rescue: Jet Fusion With most of the introduction sequence as well as credits, Nick at Night intro and an extra bonus of the weird baby show I taped over as a kid. <br />",
+      "year": "2003",
+      "creator": "",
+      "subject": "Nick, Nickelodeon, Jimmy Neutron, Cartoons, Cartoon, Animation, 3D Animation, TV History, Television, VHS, Home VHS, VHS TV Recording",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "detailsUrl": "https://archive.org/details/10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion",
+      "thumbnail": "https://archive.org/services/img/10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Video Ts-2.m4v",
+          "format": "MPEG4",
+          "size": 1169727257,
+          "url": "https://archive.org/download/10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion/Video%20Ts-2.m4v"
+        },
+        {
+          "name": "Video Ts-2.mp4",
+          "format": "h.264",
+          "size": 373512886,
+          "url": "https://archive.org/download/10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion/Video%20Ts-2.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/10-13-03-premiere-airing-jimmy-neutron-operation-rescue-jet-fusion/Video%20Ts-2.m4v",
+      "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "validatedAt": "2026-12-06T15:42:24.481696+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -39747,6 +39939,120 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "BettyBoopInAHuntingWeWillGo",
+      "title": "Betty Boop in A Hunting We Will Go",
+      "description": "Checking all the Betty Boop on this site it was found that this one was absent.",
+      "year": "",
+      "creator": "Fleischer Studios",
+      "subject": "Betty Boop; Classic Cartoons; Vintage Cartoons",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/BettyBoopInAHuntingWeWillGo",
+      "thumbnail": "https://archive.org/services/img/BettyBoopInAHuntingWeWillGo",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "BettyBoop-1932-AHuntingWeWillGo.mp4",
+          "format": "h.264",
+          "size": 42891498,
+          "url": "https://archive.org/download/BettyBoopInAHuntingWeWillGo/BettyBoop-1932-AHuntingWeWillGo.mp4"
+        },
+        {
+          "name": "BettyBoop-1932-AHuntingWeWillGo.avi",
+          "format": "Cinepack",
+          "size": 36881564,
+          "url": "https://archive.org/download/BettyBoopInAHuntingWeWillGo/BettyBoop-1932-AHuntingWeWillGo.avi"
+        },
+        {
+          "name": "BettyBoop-1932-AHuntingWeWillGo.ogv",
+          "format": "Ogg Video",
+          "size": 31532889,
+          "url": "https://archive.org/download/BettyBoopInAHuntingWeWillGo/BettyBoop-1932-AHuntingWeWillGo.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/BettyBoopInAHuntingWeWillGo/BettyBoop-1932-AHuntingWeWillGo.mp4",
+      "validatedAt": "2026-12-06T15:42:25.069890+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "BettyBoopInAdmissionFree",
+      "title": "Betty Boop in Admission Free",
+      "description": "When checking this site I found that this little Goody was missing. Enjoy.",
+      "year": "",
+      "creator": "Fleischer Studios",
+      "subject": "Betty Boop; Classic Cartoons; Vintage Cartoons",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/BettyBoopInAdmissionFree",
+      "thumbnail": "https://archive.org/services/img/BettyBoopInAdmissionFree",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "BettyBoop-1932-AdmissionFree.mp4",
+          "format": "h.264",
+          "size": 40303444,
+          "url": "https://archive.org/download/BettyBoopInAdmissionFree/BettyBoop-1932-AdmissionFree.mp4"
+        },
+        {
+          "name": "BettyBoop-1932-AdmissionFree.avi",
+          "format": "Cinepack",
+          "size": 34598558,
+          "url": "https://archive.org/download/BettyBoopInAdmissionFree/BettyBoop-1932-AdmissionFree.avi"
+        },
+        {
+          "name": "BettyBoop-1932-AdmissionFree.ogv",
+          "format": "Ogg Video",
+          "size": 29250781,
+          "url": "https://archive.org/download/BettyBoopInAdmissionFree/BettyBoop-1932-AdmissionFree.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/BettyBoopInAdmissionFree/BettyBoop-1932-AdmissionFree.mp4",
+      "validatedAt": "2026-12-06T15:42:26.009133+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "BettyBoopInKittyFromKansasCity",
+      "title": "Betty Boop in Kitty From Kansas City",
+      "description": "This is a singalong cartoon.",
+      "year": "",
+      "creator": "Fleischer, Max",
+      "subject": "Betty Boop; Max Fleischer; Classic Cartoons; Vintage Cartoons",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/BettyBoopInKittyFromKansasCity",
+      "thumbnail": "https://archive.org/services/img/BettyBoopInKittyFromKansasCity",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "MaxFleischer-1931-BettyBoop-KittyFromKansasCity.mp4",
+          "format": "h.264",
+          "size": 42319227,
+          "url": "https://archive.org/download/BettyBoopInKittyFromKansasCity/MaxFleischer-1931-BettyBoop-KittyFromKansasCity.mp4"
+        },
+        {
+          "name": "MaxFleischer-1931-BettyBoop-KittyFromKansasCity.avi",
+          "format": "Cinepack",
+          "size": 54882304,
+          "url": "https://archive.org/download/BettyBoopInKittyFromKansasCity/MaxFleischer-1931-BettyBoop-KittyFromKansasCity.avi"
+        },
+        {
+          "name": "MaxFleischer-1931-BettyBoop-KittyFromKansasCity.ogv",
+          "format": "Ogg Video",
+          "size": 30785598,
+          "url": "https://archive.org/download/BettyBoopInKittyFromKansasCity/MaxFleischer-1931-BettyBoop-KittyFromKansasCity.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/BettyBoopInKittyFromKansasCity/MaxFleischer-1931-BettyBoop-KittyFromKansasCity.mp4",
+      "validatedAt": "2026-12-06T15:42:26.950829+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "BettyBoopInPoorCinderella",
       "title": "Betty Boop in Poor Cinderella",
       "description": "This is the best copy available. Thanks Dave from San Francisco for the video. I know that this one is available on this site so, don't tell me about it. This one had been restored. In the forum it was mentioned that my little group would look for the best possible quality of videos. The soundtrack on The Friendly Ghost the new one hgoodall uploaded stinks, but it is a restored version.",
@@ -41149,6 +41455,75 @@
       ],
       "playbackUrl": "https://archive.org/download/bulleteers/bulleteers_512kb.mp4",
       "validatedAt": "2026-10-16T11:38:38.535501+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "Camerons-VHS-Tape-Collection",
+      "title": "Cameron's VHS Tape Collection",
+      "description": "A collection of personal RIPs of TV Shows, promos etc from Cameron Hons' VHS Tape Collection that date from during 1990's and early 2000's<span style=\"white-space:pre;\">\t(ONGOING)</span>",
+      "year": "",
+      "creator": "",
+      "subject": "ABC, ABC KIDS, ABC TV, Channel 7, Channel 10, 90s Cartoons",
+      "collection": "vhsmisc, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/Camerons-VHS-Tape-Collection",
+      "thumbnail": "https://archive.org/services/img/Camerons-VHS-Tape-Collection",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "BANGERS & MASH.mp4",
+          "format": "MPEG4",
+          "size": 768411345,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/BANGERS%20%26%20MASH.mp4"
+        },
+        {
+          "name": "PLAYSCHOOL with Benita John and Warren.m4v",
+          "format": "MPEG4",
+          "size": 321102448,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/PLAYSCHOOL%20with%20Benita%20John%20and%20Warren.m4v"
+        },
+        {
+          "name": "PlaySchool with Monica and Jamie.m4v",
+          "format": "MPEG4",
+          "size": 297957303,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/PlaySchool%20with%20Monica%20and%20Jamie.m4v"
+        },
+        {
+          "name": "THE AFTERNOON SHOW AND ALVIN 1993.m4v",
+          "format": "MPEG4",
+          "size": 293685678,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/THE%20AFTERNOON%20SHOW%20AND%20ALVIN%201993.m4v"
+        },
+        {
+          "name": "Madeline and the Missing Clown.m4v",
+          "format": "MPEG4",
+          "size": 272875794,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/Madeline%20and%20the%20Missing%20Clown.m4v"
+        },
+        {
+          "name": "art attack season 5 episode 3.m4v",
+          "format": "MPEG4",
+          "size": 182477498,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/art%20attack%20season%205%20episode%203.m4v"
+        },
+        {
+          "name": "ART ATTACK Season 5 Episode 1.m4v",
+          "format": "MPEG4",
+          "size": 181805898,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/ART%20ATTACK%20Season%205%20Episode%201.m4v"
+        },
+        {
+          "name": "the brolly jack frost.m4v",
+          "format": "MPEG4",
+          "size": 181462395,
+          "url": "https://archive.org/download/Camerons-VHS-Tape-Collection/the%20brolly%20jack%20frost.m4v"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/Camerons-VHS-Tape-Collection/BANGERS%20%26%20MASH.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-06T15:42:23.807281+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -44279,6 +44654,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "20250602_20250602_1112",
+      "title": "Disney Channel 1987 DTV, Halloween Is Grinch Night, Rogers And Hammerstein's Cinderella, The Scheme Of Things",
+      "description": "I have some Disney for you fans! I've been neglecting the past few months!  I know that it's not Halloween, but the rest is non-seasonal!",
+      "year": "1987",
+      "creator": "",
+      "subject": "60s, 70s, 80s, cartoon, kids, tv, cartoons, music videos, woc",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/20250602_20250602_1112",
+      "thumbnail": "https://archive.org/services/img/20250602_20250602_1112",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Disney Channel 1987 - DTV, Halloween is Grinch Night, Rogers and Hammerstein's Cinderella, The Scheme of Things.mp4",
+          "format": "MPEG4",
+          "size": 2311179582,
+          "url": "https://archive.org/download/20250602_20250602_1112/Disney%20Channel%201987%20-%20DTV%2C%20Halloween%20is%20Grinch%20Night%2C%20Rogers%20and%20Hammerstein%27s%20Cinderella%2C%20The%20Scheme%20of%20Things.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/20250602_20250602_1112/Disney%20Channel%201987%20-%20DTV%2C%20Halloween%20is%20Grinch%20Night%2C%20Rogers%20and%20Hammerstein%27s%20Cinderella%2C%20The%20Scheme%20of%20Things.mp4",
+      "validatedAt": "2026-12-06T15:42:17.244622+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "disney-channel-halloween-block",
       "title": "Disney Channel Halloween Block",
       "description": "80's Disney Channel Halloween Block",
@@ -45078,6 +45479,74 @@
       ],
       "playbackUrl": "https://archive.org/download/vts-01-1_20220914_0945/VTS_01_3.mp4",
       "validatedAt": "2026-10-21T19:38:26.761547+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "Dungeons.and.Dragons",
+      "title": "Dungeons & Dragons Cartoon Series",
+      "description": "A group of friends aged between 9 and 15 who are transported to the realm of Dungeons &amp; Dragons by taking a magical dark ride on an amusement park roller coaster.\n Upon arriving in the realm they meet Dungeon Master (named for the \nreferee in the tabletop role-playing game) who gives each child a \nmagical item.\n<p>The children's main goal is to find a way home, but they often \ntake detours to help people or find that their fates are intertwined \nwith that of others. The group comes across many different enemies, but \ntheir primary antagonist is Venger. He is a powerful wizard who wishes \nto rule the realm and believes the power from the children's weapons \nwill help him to do so. Another recurring villain is Tiamat, who is a \nfive-headed dragon and the only creature that Venger fears.\n</p>",
+      "year": "1983",
+      "creator": "Marvel Productions",
+      "subject": "Dungeons, Dragons, cartoon, cartoons, childrens, series",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/Dungeons.and.Dragons",
+      "thumbnail": "https://archive.org/services/img/Dungeons.and.Dragons",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Dungeons & Dragons - S01E06 - Beauty and the Bogbeast.ia.mp4",
+          "format": "h.264 IA",
+          "size": 164551253,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S01E06%20-%20Beauty%20and%20the%20Bogbeast.ia.mp4"
+        },
+        {
+          "name": "Dungeons & Dragons - S01E06 - Beauty and the Bogbeast.mp4",
+          "format": "MPEG4",
+          "size": 164551253,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S01E06%20-%20Beauty%20and%20the%20Bogbeast.mp4"
+        },
+        {
+          "name": "Dungeons & Dragons - S02E01 - The Girl Who Dreamed Tomorrow.ia.mp4",
+          "format": "h.264 IA",
+          "size": 164030035,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S02E01%20-%20The%20Girl%20Who%20Dreamed%20Tomorrow.ia.mp4"
+        },
+        {
+          "name": "Dungeons & Dragons - S02E01 - The Girl Who Dreamed Tomorrow.mp4",
+          "format": "MPEG4",
+          "size": 164030035,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S02E01%20-%20The%20Girl%20Who%20Dreamed%20Tomorrow.mp4"
+        },
+        {
+          "name": "Dungeons & Dragons - S01E05 - In Search of the Dungeon Master.ia.mp4",
+          "format": "h.264 IA",
+          "size": 163865634,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S01E05%20-%20In%20Search%20of%20the%20Dungeon%20Master.ia.mp4"
+        },
+        {
+          "name": "Dungeons & Dragons - S01E05 - In Search of the Dungeon Master.mp4",
+          "format": "MPEG4",
+          "size": 163865634,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S01E05%20-%20In%20Search%20of%20the%20Dungeon%20Master.mp4"
+        },
+        {
+          "name": "Dungeons & Dragons - S02E06 - The Last Illusion.ia.mp4",
+          "format": "h.264 IA",
+          "size": 163759555,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S02E06%20-%20The%20Last%20Illusion.ia.mp4"
+        },
+        {
+          "name": "Dungeons & Dragons - S02E06 - The Last Illusion.mp4",
+          "format": "MPEG4",
+          "size": 163759555,
+          "url": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S02E06%20-%20The%20Last%20Illusion.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/Dungeons.and.Dragons/Dungeons%20%26%20Dragons%20-%20S01E06%20-%20Beauty%20and%20the%20Bogbeast.ia.mp4",
+      "validatedAt": "2026-12-06T15:42:26.640522+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -47145,6 +47614,44 @@
       ],
       "playbackUrl": "https://archive.org/download/h_r_pufnstuf/pufnstuf_movie.mp4",
       "validatedAt": "2026-10-20T16:20:15.459743+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "HaHaHaBettyBoop",
+      "title": "Ha Ha Ha Betty Boop",
+      "description": "This one had been banned for years for drug use. Betty in this one was playing dentist and both got high from Laughing gas. The sound is like that of a victrola and somewhat scratchy.",
+      "year": "",
+      "creator": "Flescher, Max and Dave",
+      "subject": "Betty Boop Cartoons; Vintage cartoons",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/HaHaHaBettyBoop",
+      "thumbnail": "https://archive.org/services/img/HaHaHaBettyBoop",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "BettyBoopCartoonBannedForDrugUse1934_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 28600989,
+          "url": "https://archive.org/download/HaHaHaBettyBoop/BettyBoopCartoonBannedForDrugUse1934_512kb.mp4"
+        },
+        {
+          "name": "BettyBoopCartoonBannedForDrugUse1934.ogv",
+          "format": "Ogg Video",
+          "size": 27781462,
+          "url": "https://archive.org/download/HaHaHaBettyBoop/BettyBoopCartoonBannedForDrugUse1934.ogv"
+        },
+        {
+          "name": "BettyBoopCartoonBannedForDrugUse1934.avi",
+          "format": "Cinepack",
+          "size": 22126384,
+          "url": "https://archive.org/download/HaHaHaBettyBoop/BettyBoopCartoonBannedForDrugUse1934.avi"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/HaHaHaBettyBoop/BettyBoopCartoonBannedForDrugUse1934_512kb.mp4",
+      "validatedAt": "2026-12-06T15:42:25.382830+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -64679,6 +65186,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "BMHSStudentDocACloserLookIntoCollegeAthletics",
+      "title": "BMHS Student Documentaries",
+      "description": "Documentaries produced by students at Billerica Memorial High School.",
+      "year": "",
+      "creator": "Shawn Landry",
+      "subject": "billerica, bmhs, billerica memorial high school, student documentaries, education, billerica access television, batv",
+      "collection": "batvinc, broadcast_ready, community_media, newsandpublicaffairs",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/BMHSStudentDocACloserLookIntoCollegeAthletics",
+      "thumbnail": "https://archive.org/services/img/BMHSStudentDocACloserLookIntoCollegeAthletics",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "BMHSStudentDoc_A Closer Look into College Athletics.mp4",
+          "format": "MPEG4",
+          "size": 800152983,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_A%20Closer%20Look%20into%20College%20Athletics.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Mind Over Matter.mp4",
+          "format": "MPEG4",
+          "size": 759628385,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Mind%20Over%20Matter.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Dress Code Dilemma.mp4",
+          "format": "MPEG4",
+          "size": 758965774,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Dress%20Code%20Dilemma.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Stunt Double Audition Tape.mp4",
+          "format": "MPEG4",
+          "size": 724442168,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Stunt%20Double%20Audition%20Tape.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Pastafarianism.mp4",
+          "format": "MPEG4",
+          "size": 722240606,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Pastafarianism.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Matt Ternullo- the Life of a Backup Goalie.mp4",
+          "format": "MPEG4",
+          "size": 717783771,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Matt%20Ternullo-%20the%20Life%20of%20a%20Backup%20Goalie.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Mouse Busters.mp4",
+          "format": "MPEG4",
+          "size": 717508477,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Mouse%20Busters.mp4"
+        },
+        {
+          "name": "BMHSStudentDoc_Dream Big.mp4",
+          "format": "MPEG4",
+          "size": 711773481,
+          "url": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_Dream%20Big.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/BMHSStudentDocACloserLookIntoCollegeAthletics/BMHSStudentDoc_A%20Closer%20Look%20into%20College%20Athletics.mp4",
+      "validatedAt": "2026-12-06T15:42:43.338591+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "mcaetca-Bohemian_Soul_-_A_Colony_Awakens",
       "title": "Bohemian Soul: A Colony Awakens",
       "description": "Bohemian Soul: A Colony Awakens is a short documentary that narrates the life of early bohemians in the Carmel-by-the-Sea art colony. Narrated by John Blyth Barrymore, the documentary describes the journey of the founding artists and their passion for creating original works in some of the world's most beautiful and natural settings. Special thanks to the many artists who contributed to this historical documentary and continue to dedicate their lives to bringing awareness and artistic expression to our community.<br /><br />#Documentary #Carmel #History",
@@ -65734,6 +66309,32 @@
       ],
       "playbackUrl": "https://archive.org/download/youtube-rVH9J9uuySc/rVH9J9uuySc.webm",
       "validatedAt": "2026-10-20T16:26:54.522088+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "2022-09-28-03-31-45",
+      "title": "Documentaries and news. 6 hours of NHK tv broadcasts #9. Recorded on vhs",
+      "description": "6 hours of mostly boring nhk stuff :/<br />Recorded on VHS<br /><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\">Patreon link to help me buy more Japanese tapes https://www.patreon.com/CheeseArchive <br /></span><span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;\">Current patrons: Snail, N sanity, Aev</span><br />",
+      "year": "",
+      "creator": "",
+      "subject": "NHK, Documentary, Japanese, Vhs, news, educational",
+      "collection": "vhsnews, vhsvault, whisper_test",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/2022-09-28-03-31-45",
+      "thumbnail": "https://archive.org/services/img/2022-09-28-03-31-45",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "2022-09-28_03-31-45.mp4",
+          "format": "h.264",
+          "size": 2171228684,
+          "url": "https://archive.org/download/2022-09-28-03-31-45/2022-09-28_03-31-45.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/2022-09-28-03-31-45/2022-09-28_03-31-45.mp4",
+      "validatedAt": "2026-12-06T15:42:42.690516+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -86576,6 +87177,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "youtube-f6YhSjRiVio",
+      "title": "Flash Gordon The Greatest Adventure of All (1979)",
+      "description": "The ultra rare Filmation's animated Flash Gordon movie. Laserdisc rip, clearer than that VHS rip that's been circulating around for years. :) <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=f6YhSjRiVio\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=f6YhSjRiVio</a><br />Uploader: <a href=\"http://www.youtube.com/user/Grimbot2\" rel=\"ugc nofollow\">Grimbot2</a><br />Upload date: 2014-08-18",
+      "year": "2014",
+      "creator": "Grimbot2",
+      "subject": "Youtube;video;Film & Animation;flash gordon;greatest adventure of all;filmation;",
+      "collection": "video_blender",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/youtube-f6YhSjRiVio",
+      "thumbnail": "https://archive.org/services/img/youtube-f6YhSjRiVio",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.mp4",
+          "format": "h.264",
+          "size": 596583900,
+          "url": "https://archive.org/download/youtube-f6YhSjRiVio/Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.mp4"
+        },
+        {
+          "name": "Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.ogv",
+          "format": "Ogg Video",
+          "size": 441423874,
+          "url": "https://archive.org/download/youtube-f6YhSjRiVio/Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/youtube-f6YhSjRiVio/Flash_Gordon_The_Greatest_Adventure_of_All_1979-f6YhSjRiVio.mp4",
+      "validatedAt": "2026-12-06T15:42:16.831392+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "flash-gordon-the-greatest-adventure-of-all-1979",
       "title": "Flash Gordon: The Greatest Adventure Of All (1982)",
       "description": "I had discovered this neat little movie a few years ago on the Archive, but the visual quality wasn't great, and while the audio was in English, it had Chinese subtitles. Despite this being the only version I could find, I was always on the lookout for better versions. Then a few months ago, I discovered a VHS copy of this movie that had very good visual quality, but had French audio. So I took it upon myself to sort of combine the two sources to make this. It required a bit of editing, and playing with framerates, but I'd say it worked pretty well. Until whoever owns the Filmation archives decides to release a remastered version of this movie, I guess this is about as good as it's going to get. Hope you enjoy it!<div><br /></div><div><b>UPDATE:</b> Thanks to user<span style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"> </span><a href=\"https://archive.org/details/%40rodrigo_gonz_lez145\" rel=\"ugc nofollow\">Rodrigo González145</a> for supplying me with Spanish subtitles! You can download his srt file under SUBRIP. And be sure to tell him thanks!</div>",
@@ -91285,6 +91918,74 @@
       "playbackUrl": "https://archive.org/download/Manfish_/Manfish.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-20T16:18:10.241671+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "manimal-complete-series-1983",
+      "title": "Manimal - Complete Series 1983",
+      "description": "<p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><i><b>Manimal</b></i> is an American <a href=\"https://en.wikipedia.org/wiki/Superhero_fiction\" title=\"Superhero fiction\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">superhero</a> television series created by <a href=\"https://en.wikipedia.org/wiki/Glen_A._Larson\" title=\"Glen A. Larson\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Glen A. Larson</a> and Donald R. Boyle which aired on <a href=\"https://en.wikipedia.org/wiki/Friday_night_death_slot\" title=\"Friday night death slot\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Fridays</a> at 9:00 pm <a href=\"https://en.wikipedia.org/wiki/Eastern_Time_Zone\" title=\"Eastern Time Zone\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">ET</a> on <a href=\"https://en.wikipedia.org/wiki/NBC\" title=\"NBC\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">NBC</a> from September 30 to December 17, 1983.<sup class=\"reference\" style=\"line-height:1;font-size:12.8px;\"><a href=\"https://en.wikipedia.org/wiki/Manimal#cite_note-3\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\"><span class=\"cite-bracket\">[</span>3<span class=\"cite-bracket\">]</span></a></sup> The show centers on the character Jonathan Chase (<a href=\"https://en.wikipedia.org/wiki/Simon_MacCorkindale\" title=\"Simon MacCorkindale\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Simon MacCorkindale</a>), a <a href=\"https://en.wikipedia.org/wiki/Shapeshifting\" title=\"Shapeshifting\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">shape-shifting</a> man who can turn himself into any animal he chooses. He uses this ability to help the police solve crimes.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">The series ended after an eight-episode run.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">For every episode except the pilot, actor <a href=\"https://en.wikipedia.org/wiki/William_Conrad\" title=\"William Conrad\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">William Conrad</a> recites the opening narration that tells of Chase's wealthy present life and his early days in <a href=\"https://en.wikipedia.org/wiki/Africa\" title=\"Africa\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Africa</a> with his missionary father:</p><blockquote class=\"templatequote\" style=\"margin:1em 0px;padding:0px 32px;border-left:none;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><p style=\"margin:0px;\">Dr Jonathan Chase... wealthy, young, handsome. A man with the brightest of futures. A man with the darkest of pasts. From Africa's deepest recesses, to the rarefied peaks of <a href=\"https://en.wikipedia.org/wiki/Tibet\" title=\"Tibet\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Tibet</a>, heir to his father's legacy and the world's darkest mysteries. Jonathan Chase, master of the secrets that divide man from animal, animal from man. Partnered with a young police detective and the former army corporal from the <a href=\"https://en.wikipedia.org/wiki/Vietnam_War\" title=\"Vietnam War\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">fields of Vietnam</a>, a trio that stands against the crime that breeds in the concrete jungles and stretches its deadly tentacles to the fascinating but dangerous world beyond... the world of Manimal!</p></blockquote>",
+      "year": "1983",
+      "creator": "Glen A. Larson, Donald R. Boyle",
+      "subject": "Superhero, Fantasy, Mystery, Action, Adventure, Crime, USA TV, 1980s TV",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/manimal-complete-series-1983",
+      "thumbnail": "https://archive.org/services/img/manimal-complete-series-1983",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Manimal S01E01 - Manimal.mp4",
+          "format": "h.264",
+          "size": 412613421,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E01%20-%20Manimal.mp4"
+        },
+        {
+          "name": "Manimal S01E04 - Female of the Species.mp4",
+          "format": "h.264",
+          "size": 279855051,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E04%20-%20Female%20of%20the%20Species.mp4"
+        },
+        {
+          "name": "Manimal S01E08 - Night of the Beast.mp4",
+          "format": "h.264",
+          "size": 279520741,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E08%20-%20Night%20of%20the%20Beast.mp4"
+        },
+        {
+          "name": "Manimal S01E07 - Breath of the Dragon.mp4",
+          "format": "h.264",
+          "size": 279442005,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E07%20-%20Breath%20of%20the%20Dragon.mp4"
+        },
+        {
+          "name": "Manimal S01E03 - Night of the Scorpion.mp4",
+          "format": "h.264",
+          "size": 279430504,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E03%20-%20Night%20of%20the%20Scorpion.mp4"
+        },
+        {
+          "name": "Manimal S01E05 - High Stakes.mp4",
+          "format": "h.264",
+          "size": 274376819,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E05%20-%20High%20Stakes.mp4"
+        },
+        {
+          "name": "Manimal S01E02 - Illusion.mp4",
+          "format": "h.264",
+          "size": 274101126,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E02%20-%20Illusion.mp4"
+        },
+        {
+          "name": "Manimal S01E06 - Scrimshaw.mp4",
+          "format": "h.264",
+          "size": 272797020,
+          "url": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E06%20-%20Scrimshaw.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/manimal-complete-series-1983/Manimal%20S01E01%20-%20Manimal.mp4",
+      "validatedAt": "2026-12-06T15:42:16.164425+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -160348,13 +161049,13 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 667,
+      "count": 669,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 547,
+      "count": 558,
       "path": "catalog/desenhos.json"
     },
     {
@@ -160366,7 +161067,7 @@
     {
       "key": "documentarios",
       "title": "Documentários",
-      "count": 389,
+      "count": 391,
       "path": "catalog/documentarios.json"
     },
     {
@@ -160384,7 +161085,7 @@
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 472,
+      "count": 473,
       "path": "catalog/ciencia.json"
     },
     {
