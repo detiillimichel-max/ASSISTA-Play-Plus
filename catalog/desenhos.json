@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
-  "count": 558,
+  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
+  "count": 562,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -521,6 +521,39 @@
       ],
       "playbackUrl": "https://archive.org/download/cartoonsoscarsvhs/DisAtTheMovies%20VHS%2002.mp4",
       "validatedAt": "2026-10-21T19:38:18.151245+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1986-09-13-abc-saturday-morning-popples-care-bears-flintstone-kids-real-ghostbus",
+      "title": "1986-09-13 ABC Saturday Morning - Popples, Care Bears, Flintstone Kids, Real Ghostbusters, Pound Pupies, Bugs & Tweety, Ewoks, NBC Saturday Morning - Kidd Video, Voltron, My Little Pony WOC",
+      "description": "<div>abc saturday morning:</div><div>popples - s1e11 (a) \"popples' alley\" / (b) \"where the pop flies\"</div>the care bears family - s1e1 - \"care-a-lot's birthday\"<br />the flintstone kids - s1e1 (a) - \"the great freddini\" / captain caveman and son - e2 (c) \"freezy does it\" / dino's dilemmas - 12 (b) \"fred's mechanical dog\" / flintstone funnies - 12 (a) - \"bedrock p.i.s<br />the real ghostbusters - s1e1 (a) \"ghosts r us\"<br />pound puppies - s1e1 - \"bright eyes, come home\"<br />the bugs bunny &amp; tweety show - \"knighty knight bugs\" / \"sandy claws\" / \"hare-less wolf\" / \"hyde and go tweet\"<br />the all-new Ewoks - s2e1 - (a) \"the crystal cloak\" / (b) \"the wish plant\"<br /><div>abc weekend specials (intro)</div><div>nbs saturday morning:</div>kidd video - s2e13 - \"who's in the kitchen with Dinah?\"<br />Voltron<br />my little pony n' friends - s1e38 (a) \"fugitive flowers (part 1)\" / potato head kids - s1e15 - \"puff's new job\" / (b) \"fugitive flowers (part 2)\" / the glo friends - s1e11 - \"baby glo worm goes bye-bye\" / s1e31 (a) \"the magic coins (part 1)\" / potato head kids - s1e2 - \"the case of the fouled up pharaoh\" / (b) \"the magic coins (part 2)\" / the glo friends - s1e16 - \"front page\" / (c) \"the magic coins (part 3)\"",
+      "year": "2025",
+      "creator": "",
+      "subject": "ABC, NBC, Saturday Morning Cartoons, Popples, The Care Bears Family, The Flintstone Kids, The Real Ghostbusters, Pound Puppies, The Bugs Bunny & Tweety Show, Ewoks, Kidd Video, Voltron, My Little Pony, WOC, TAPE",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "detailsUrl": "https://archive.org/details/1986-09-13-abc-saturday-morning-popples-care-bears-flintstone-kids-real-ghostbus",
+      "thumbnail": "https://archive.org/services/img/1986-09-13-abc-saturday-morning-popples-care-bears-flintstone-kids-real-ghostbus",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1986-09-13 - ABC Saturday Morning - Popples, Care Bears, Flintstone Kids, Real Ghostbusters, Pound Pupies, Bugs & Tweety, Ewoks, Kidd Video, Voltron, My Little Pony_TE_NOS.mp4",
+          "format": "MPEG4",
+          "size": 4178472868,
+          "url": "https://archive.org/download/1986-09-13-abc-saturday-morning-popples-care-bears-flintstone-kids-real-ghostbus/1986-09-13%20-%20ABC%20Saturday%20Morning%20-%20Popples%2C%20Care%20Bears%2C%20Flintstone%20Kids%2C%20Real%20Ghostbusters%2C%20Pound%20Pupies%2C%20Bugs%20%26%20Tweety%2C%20Ewoks%2C%20Kidd%20Video%2C%20Voltron%2C%20My%20Little%20Pony_TE_NOS.mp4"
+        },
+        {
+          "name": "1986-09-13 - ABC Saturday Morning - Popples, Care Bears, Flintstone Kids, Real Ghostbusters, Pound Pupies, Bugs & Tweety, Ewoks, Kidd Video, Voltron, My Little Pony_TE_NOS.ia.mp4",
+          "format": "h.264 IA",
+          "size": 3948226652,
+          "url": "https://archive.org/download/1986-09-13-abc-saturday-morning-popples-care-bears-flintstone-kids-real-ghostbus/1986-09-13%20-%20ABC%20Saturday%20Morning%20-%20Popples%2C%20Care%20Bears%2C%20Flintstone%20Kids%2C%20Real%20Ghostbusters%2C%20Pound%20Pupies%2C%20Bugs%20%26%20Tweety%2C%20Ewoks%2C%20Kidd%20Video%2C%20Voltron%2C%20My%20Little%20Pony_TE_NOS.ia.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1986-09-13-abc-saturday-morning-popples-care-bears-flintstone-kids-real-ghostbus/1986-09-13%20-%20ABC%20Saturday%20Morning%20-%20Popples%2C%20Care%20Bears%2C%20Flintstone%20Kids%2C%20Real%20Ghostbusters%2C%20Pound%20Pupies%2C%20Bugs%20%26%20Tweety%2C%20Ewoks%2C%20Kidd%20Video%2C%20Voltron%2C%20My%20Little%20Pony_TE_NOS.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "validatedAt": "2026-12-07T19:39:09.854615+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -1142,6 +1175,124 @@
       ],
       "playbackUrl": "https://archive.org/download/vts-01-2_20200824/ABC%20Saturday%20Morning%20Cartoons%20%208-21-93%20WOC/VIDEO_TS/VTS_01_4.mp4",
       "validatedAt": "2026-10-16T11:38:40.983457+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "vts-01-1_20221001_1207",
+      "title": "ABC,CBS,NBC Saturday Morning Cartoons (Febuary 28, 1987) Disk 1/2",
+      "description": "<div>As promised last Sunday when I just dropped the ball on my newest \nstuff!! What's in this package? Make a wish, blow out your candles \ndownload and get ready for a Saturday morning party of surprises!</div><div><br /></div><div>Instead\n of blowing ALL of your money on bets/fantasy, how about helping our \nfellow human and furry friends down in Florida or anywhere Ian destroyed\n (yea, I know they are crazy down there but at least help the innocent \nfurry friends bot get eaten by alligators which you just know has \nalready happened. It will come back to you at least double! You can't expect it, it will just happen!<br /></div><div><br /></div><div>https://www.humanesociety.org/ <br /></div><div><br /></div><div>THANK\n YOU AND ENJOY THESE MANY HOURS OF SATURDAY MORNING MEMORIES! SO GO GRAB\n THAT BOWL OF YOUR KIDS CEREAL (or at least that toast and WAY too much \njelly!</div><div><br /></div><div>Read about me, Cosmicwheelz! If I can give, you ca</div>",
+      "year": "1987",
+      "creator": "",
+      "subject": "70s, 80s, 90s, cartoons, abc, cbs, nbc, fox, disney, cartoon network, woc",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/vts-01-1_20221001_1207",
+      "thumbnail": "https://archive.org/services/img/vts-01-1_20221001_1207",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VTS_01_1.mp4",
+          "format": "h.264",
+          "size": 177766250,
+          "url": "https://archive.org/download/vts-01-1_20221001_1207/VTS_01_1.mp4"
+        },
+        {
+          "name": "VTS_01_3.mp4",
+          "format": "h.264",
+          "size": 177697941,
+          "url": "https://archive.org/download/vts-01-1_20221001_1207/VTS_01_3.mp4"
+        },
+        {
+          "name": "VTS_01_2.mp4",
+          "format": "h.264",
+          "size": 177547546,
+          "url": "https://archive.org/download/vts-01-1_20221001_1207/VTS_01_2.mp4"
+        },
+        {
+          "name": "VTS_01_4.mp4",
+          "format": "h.264",
+          "size": 172997241,
+          "url": "https://archive.org/download/vts-01-1_20221001_1207/VTS_01_4.mp4"
+        },
+        {
+          "name": "VIDEO_TS.mp4",
+          "format": "h.264",
+          "size": 7092,
+          "url": "https://archive.org/download/vts-01-1_20221001_1207/VIDEO_TS.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/vts-01-1_20221001_1207/VTS_01_1.mp4",
+      "validatedAt": "2026-12-07T19:39:09.352376+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "action-force-episode-collection",
+      "title": "Action Force episode collection",
+      "description": "FULL FORCE!!<div><br /></div><div>Every known episode of Action Force, the UK dub of G.I. Joe, is here!</div><div>Recorded from the VHS tapes released by Tempo Video (and a couple from St. Michael Video and Collins Video).</div><div><br /></div><div>Uploaded here to preserve this unique dub.<br /></div>",
+      "year": "",
+      "creator": "",
+      "subject": "Action Force, UK dub, GI Joe, 80s cartoons, Full Force, toys, Cobra, VHS",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/action-force-episode-collection",
+      "thumbnail": "https://archive.org/services/img/action-force-episode-collection",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Action Force - Pyramids of Darkness.mp4",
+          "format": "MPEG4",
+          "size": 2341142146,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20Pyramids%20of%20Darkness.mp4"
+        },
+        {
+          "name": "Action Force - Arise Serpentor Arise.mp4",
+          "format": "MPEG4",
+          "size": 2313267895,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20Arise%20Serpentor%20Arise.mp4"
+        },
+        {
+          "name": "Action Force - The Movie.mp4",
+          "format": "MPEG4",
+          "size": 2198077081,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20The%20Movie.mp4"
+        },
+        {
+          "name": "Action Force - Worlds Without End.mp4",
+          "format": "MPEG4",
+          "size": 976091836,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20Worlds%20Without%20End.mp4"
+        },
+        {
+          "name": "Action Force - Captives of Cobra.mp4",
+          "format": "MPEG4",
+          "size": 967623335,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20Captives%20of%20Cobra.mp4"
+        },
+        {
+          "name": "Action Force - Synthoid Conspiracy.mp4",
+          "format": "MPEG4",
+          "size": 942049879,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20Synthoid%20Conspiracy.mp4"
+        },
+        {
+          "name": "Action Force - There's No Place Like Springfield.mp4",
+          "format": "MPEG4",
+          "size": 927268845,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20There%27s%20No%20Place%20Like%20Springfield.mp4"
+        },
+        {
+          "name": "Action Force - Sink The Montana.mp4",
+          "format": "MPEG4",
+          "size": 517587803,
+          "url": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20Sink%20The%20Montana.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/action-force-episode-collection/Action%20Force%20-%20Pyramids%20of%20Darkness.mp4",
+      "validatedAt": "2026-12-07T19:39:11.001133+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -13862,6 +14013,38 @@
       "playbackUrl": "https://archive.org/download/krishna-balram-in-kalvakra-2009/Krishna%20Balram%20in%20Kalvakra%20%282009%29.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
       "validatedAt": "2026-10-20T16:19:14.160243+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "LandOfTheMidnightFunCartoon",
+      "title": "LAND OF THE MIDNIGHT FUN cartoon",
+      "description": "A Merry Melodies comic travelog.",
+      "year": "",
+      "creator": "",
+      "subject": "cartoons; Merry Melodies; comic travelogs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/LandOfTheMidnightFunCartoon",
+      "thumbnail": "https://archive.org/services/img/LandOfTheMidnightFunCartoon",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "LandOfTheMidnightFunCartoon.mp4",
+          "format": "MPEG4",
+          "size": 85011416,
+          "url": "https://archive.org/download/LandOfTheMidnightFunCartoon/LandOfTheMidnightFunCartoon.mp4"
+        },
+        {
+          "name": "LandOfTheMidnightFunCartoon.ogv",
+          "format": "Ogg Video",
+          "size": 36038697,
+          "url": "https://archive.org/download/LandOfTheMidnightFunCartoon/LandOfTheMidnightFunCartoon.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/LandOfTheMidnightFunCartoon/LandOfTheMidnightFunCartoon.mp4",
+      "validatedAt": "2026-12-07T19:39:11.718404+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

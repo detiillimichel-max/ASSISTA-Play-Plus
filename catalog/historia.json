@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
-  "count": 425,
+  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
+  "count": 426,
   "items": [
     {
       "identifier": "32892WingsToGuatemala",
@@ -1941,6 +1941,74 @@
       ],
       "playbackUrl": "https://archive.org/download/aoe2civilizationoverviews/15.JapaneseOverviewAoe2.ia.mp4",
       "validatedAt": "2026-10-21T19:42:09.350760+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "aoe2civilizationoverviews-spiritofthelaw",
+      "title": "AoE2 Civilization Overviews - Spirit Of The Law (Duplicate)",
+      "description": "<div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><span style=\"font-family:Roboto, arial, sans-serif;font-size:16px;\">Link to YouTube playlist: <a href=\"https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V\" style=\"color:rgb(66,139,202);\" rel=\"ugc nofollow\">https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V</a></span><br /></div><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><br /></div><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><div><span style=\"font-family:Roboto, arial, sans-serif;font-size:16px;\">Videos created by Spirit Of The Law</span><span style=\"font-family:Roboto, arial, sans-serif;font-size:16px;\">. </span><font color=\"#333333\" face=\"Roboto, arial, sans-serif\" style=\"font-family:Roboto, arial, sans-serif;\"><span style=\"font-size:16px;\">Rights to the gameplay footage belongs to Microsoft Studios.</span></font><span style=\"font-family:Roboto, arial, sans-serif;font-size:16px;\"> </span></div></div>",
+      "year": "",
+      "creator": "Spirit Of The Law",
+      "subject": "Age of Empires 2, AoE2, Civilization Overviews, Gaming, YouTube",
+      "collection": "game_replays, gamevideos",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/aoe2civilizationoverviews-spiritofthelaw",
+      "thumbnail": "https://archive.org/services/img/aoe2civilizationoverviews-spiritofthelaw",
+      "category": "historia",
+      "files": [
+        {
+          "name": "15.JapaneseOverviewAoe2.mp4",
+          "format": "MPEG4",
+          "size": 526901637,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/15.JapaneseOverviewAoe2.mp4"
+        },
+        {
+          "name": "09. Goths Overview AoE2.mp4",
+          "format": "MPEG4",
+          "size": 511925760,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/09.%20Goths%20Overview%20AoE2.mp4"
+        },
+        {
+          "name": "MalayOverviewAoe2.mp4",
+          "format": "MPEG4",
+          "size": 480658713,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/MalayOverviewAoe2.mp4"
+        },
+        {
+          "name": "MaliansOverviewAoe2.mp4",
+          "format": "MPEG4",
+          "size": 460490419,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/MaliansOverviewAoe2.mp4"
+        },
+        {
+          "name": "22.PortugueseOverviewAoe2.mp4",
+          "format": "MPEG4",
+          "size": 441256153,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/22.PortugueseOverviewAoe2.mp4"
+        },
+        {
+          "name": "08. Franks Overview AoE2.mp4",
+          "format": "MPEG4",
+          "size": 436335290,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/08.%20Franks%20Overview%20AoE2.mp4"
+        },
+        {
+          "name": "10.HunsBeginnerOverviewAoe2.mp4",
+          "format": "MPEG4",
+          "size": 427777755,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/10.HunsBeginnerOverviewAoe2.mp4"
+        },
+        {
+          "name": "16.KoreansOverviewAoe2.mp4",
+          "format": "MPEG4",
+          "size": 424693674,
+          "url": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/16.KoreansOverviewAoe2.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/aoe2civilizationoverviews-spiritofthelaw/15.JapaneseOverviewAoe2.mp4",
+      "validatedAt": "2026-12-07T19:39:36.351396+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

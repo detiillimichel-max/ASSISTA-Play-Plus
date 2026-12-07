@@ -1,8 +1,8 @@
 {
   "category": "documentarios",
   "title": "Documentários",
-  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
-  "count": 391,
+  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
+  "count": 392,
   "items": [
     {
       "identifier": "silverlake-life-ovid-on-vimeo",
@@ -583,6 +583,32 @@
       ],
       "playbackUrl": "https://archive.org/download/a_girls_guide_to_21st_century_sex/A%20Girls%20Guide%20To%2021st%20Century%20Sex%202%20of%208.mp4",
       "validatedAt": "2026-10-20T16:26:17.148933+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "a-star-to-call-home",
+      "title": "A Star to Call Home (1995, VHS Documentary, Narrated by Leonard Nimoy)",
+      "description": "<em>A Star to Call Home</em> is a short-format documentary narrated by <strong>Leonard Nimoy</strong>, likely exploring themes of astronomy or cosmology. It was issued on VHS—often packaged alongside <em>Mysteries Beyond Our Reach</em>—suggesting it belongs to a series of speculative, space-related educational films narrated by Nimoy during the 1990s. This recording is a piece of analogue media heritage, representative of early efforts to bring science and wonder into living rooms.",
+      "year": "1995",
+      "creator": "Questar Video",
+      "subject": "a star to call home, leonard nimoy narration, 1995 documentary, vhs educational film, astronomy documentary, space science vhs, analog science video, speculative documentary, early internet era, star documentary, cosmos on tape, nostalgic educational video, nimoy narrated, questar video, space wonder film, star-themed film, retro documentary, analog space exploration, vhs collectible, vintage sci-fi non-fiction, 90s educational release, documentary series, science outreach, star travel film",
+      "collection": "vhsinstructionals, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/a-star-to-call-home",
+      "thumbnail": "https://archive.org/services/img/a-star-to-call-home",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "A Star to Call Home.mp4",
+          "format": "MPEG4",
+          "size": 4573619561,
+          "url": "https://archive.org/download/a-star-to-call-home/A%20Star%20to%20Call%20Home.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/a-star-to-call-home/A%20Star%20to%20Call%20Home.mp4",
+      "validatedAt": "2026-12-07T19:39:26.233402+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

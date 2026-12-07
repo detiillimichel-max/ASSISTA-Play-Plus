@@ -1,8 +1,8 @@
 {
   "category": "comedia",
   "title": "Comédia",
-  "updatedAt": "2026-12-06T15:45:48.975899+00:00",
-  "count": 379,
+  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
+  "count": 380,
   "items": [
     {
       "identifier": "2A.M.InTheSubway1905",
@@ -16107,6 +16107,74 @@
       ],
       "playbackUrl": "https://archive.org/download/WildGalsOfTheNakedWest/Wild%20Gals%20of%20the%20Naked%20West.mp4",
       "validatedAt": "2026-10-20T16:28:48.061133+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "Wildboyz",
+      "title": "Wildboyz DVD RIP (season 1, 2, 3 and 4)",
+      "description": "<div><span>\"Jackass\" alumni Steve-O and Chris Pontius travel to exotic \nlocations to interact with wild animals. The guys also try to learn \nabout the culture of the natives in each locale they visit. While you \nwouldn't expect it based on the premise, the show is educational at \ntimes while talking about the animals and cultures featured.</span></div><div><span><br /></span></div><div><span>DVD rip made with MakeMKV<br /></span></div>",
+      "year": "",
+      "creator": "",
+      "subject": "Wildboyz, DVD, MTV, TV, Jackass, Chris Pontius, Jeff Tremaine, Steve-O, Nature, Animals, Comedy, TV Show, Johnny Knoxville",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/Wildboyz",
+      "thumbnail": "https://archive.org/services/img/Wildboyz",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "WildBoyz Season 2 disc 1/A1_t08.mp4",
+          "format": "h.264",
+          "size": 1029033211,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%202%20disc%201/A1_t08.mp4"
+        },
+        {
+          "name": "WildBoyz Season 1 Disc 1/B1_t00.mp4",
+          "format": "h.264",
+          "size": 1024085475,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%201%20Disc%201/B1_t00.mp4"
+        },
+        {
+          "name": "WildBoyz Season 3 & 4 disc 1/A1_t08.mp4",
+          "format": "h.264",
+          "size": 1002659784,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%203%20%26%204%20disc%201/A1_t08.mp4"
+        },
+        {
+          "name": "WildBoyz Season 3 & 4 disc 2/A1_t08.mp4",
+          "format": "h.264",
+          "size": 1001104828,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%203%20%26%204%20disc%202/A1_t08.mp4"
+        },
+        {
+          "name": "WildBoyz Season 2 disc 2/title_t05.mp4",
+          "format": "h.264",
+          "size": 234879889,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%202%20disc%202/title_t05.mp4"
+        },
+        {
+          "name": "WildBoyz Season 3 & 4 disc 3/title_t00.mp4",
+          "format": "h.264",
+          "size": 217060845,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%203%20%26%204%20disc%203/title_t00.mp4"
+        },
+        {
+          "name": "WildBoyz Season 1 Disc 2/D7_t11.mp4",
+          "format": "h.264",
+          "size": 203256177,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%201%20Disc%202/D7_t11.mp4"
+        },
+        {
+          "name": "WildBoyz Season 3 & 4 disc 3/title_t01.mp4",
+          "format": "h.264",
+          "size": 151935560,
+          "url": "https://archive.org/download/Wildboyz/WildBoyz%20Season%203%20%26%204%20disc%203/title_t01.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/Wildboyz/WildBoyz%20Season%202%20disc%201/A1_t08.mp4",
+      "validatedAt": "2026-12-07T19:39:27.192530+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
