@@ -1,8 +1,8 @@
 {
   "category": "comedia",
   "title": "Comédia",
-  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
-  "count": 380,
+  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
+  "count": 381,
   "items": [
     {
       "identifier": "2A.M.InTheSubway1905",
@@ -12158,6 +12158,74 @@
       ],
       "playbackUrl": "https://archive.org/download/sykes/Sykes%20-%20S03E06%20-%20A%20Bandage.mp4",
       "validatedAt": "2026-10-21T19:40:47.099240+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs",
+      "title": "Takashi Miike's Visitor Q - ビジターＱ (2001) HD AI Upscale",
+      "description": "The final entry in the six-part shot on digital video \"Love Cinema\" series distributed by Japan Trustech and Cinerocket, unpredictable Japanese auteur Takashi Miike took the absolute creative freedom afforded by his limited budget to create a shocking, twisted, and surprisingly uplifting tale of a wayward traditional family that's all fallen prey to the worst versions of themselves; a father ignoring his family for his floundering career, a drug addicted mother concerned only with keeping up appearances, a bullied son who takes his anger out on his home, and a daughter who quit school to pursue less reputable career options. The film sees the father at his lowest point yet, at which point a stranger clobbers him in the head with a brick... so, naturally, he invites the unknown stranger to dinner, and nothing in the Yamazaki household is quite the same after.<div><br /></div><div>While the film is anything but a typical romance film, its unfiltered and  subversively satirical nature and jaw dropping display of bodily fluids is pure turn-of-the-century Takashi Miike, pushing the boundaries of good taste the very same year he released what's often seen as his most shocking film, even now over twenty years later: Ichi the Killer. Per Japanese law to avoid being labeled obscene, some scenes of frontal nudity in Visitor Q have been \"blurred\" to prevent showing public hair and genitalia, though odds are without this blur the actors would still be wearing a flesh colored modesty patch anyway.<div><div><br /></div><div>The somewhat garish and limited \"DV\" origins of the straight-to-DVD project have not aged gracefully so the best efforts have been made to use a commercial source to remove the heavy digital noise and smooth over the heavy aliasing, while still keeping that raw, bright, 2001-period take on cinéma vérité as intact as possible. The goal here was to present the original 29.97p cinematography in the cleanest and most appropriate way possible on modern devices that no longer had to deal with the low bitrates or interlaced encoding of DVD. No additional clean-up or modifications have been made, as whether by happy accident or not, the \"look\" of Visitor Q is just as important to its impact as the performances.</div><div><br /></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;\">It's highly recommended to download the file as an MKV and watch with the included English subtitles.<br /></span></font></div></div></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;\"><br /></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;\">For those who would prefer to see the raw commercial source, a 1:1 copy of the Tokyo Shock DVD ISO is also available.</span></font></div>",
+      "year": "2001",
+      "creator": "Japan Trustech",
+      "subject": "Japanese Movie, Takashi Miike, Kenichi Endo, Exploitation, Black Comedy, Psycho Drama",
+      "collection": "dvdtray_inbox, dvdtray",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs",
+      "thumbnail": "https://archive.org/services/img/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "VISITOR_Q.mp4",
+          "format": "h.264",
+          "size": 520392493,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q.mp4"
+        },
+        {
+          "name": "DVD/VISITOR_Q.mp4",
+          "format": "h.264",
+          "size": 520390674,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/DVD/VISITOR_Q.mp4"
+        },
+        {
+          "name": "[AS3 Archive] Visitor Q HD Remaster [1440x1080p, Stereo AC3, JP Audio, EN Subs].mp4",
+          "format": "h.264",
+          "size": 519675826,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/%5BAS3%20Archive%5D%20Visitor%20Q%20HD%20Remaster%20%5B1440x1080p%2C%20Stereo%20AC3%2C%20JP%20Audio%2C%20EN%20Subs%5D.mp4"
+        },
+        {
+          "name": "HD MKV/[AS3 Archive] Visitor Q HD Remaster [1440x1080p, Stereo AC3, JP Audio, EN Subs].mp4",
+          "format": "h.264",
+          "size": 519670422,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/HD%20MKV/%5BAS3%20Archive%5D%20Visitor%20Q%20HD%20Remaster%20%5B1440x1080p%2C%20Stereo%20AC3%2C%20JP%20Audio%2C%20EN%20Subs%5D.mp4"
+        },
+        {
+          "name": "DVD/VISITOR_Q1.mp4",
+          "format": "h.264",
+          "size": 45007974,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/DVD/VISITOR_Q1.mp4"
+        },
+        {
+          "name": "VISITOR_Q1.mp4",
+          "format": "h.264",
+          "size": 45007326,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q1.mp4"
+        },
+        {
+          "name": "DVD/VISITOR_Q3.mp4",
+          "format": "h.264",
+          "size": 11641721,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/DVD/VISITOR_Q3.mp4"
+        },
+        {
+          "name": "VISITOR_Q3.mp4",
+          "format": "h.264",
+          "size": 11640496,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q3.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q.mp4",
+      "validatedAt": "2026-12-08T18:31:52.707336+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

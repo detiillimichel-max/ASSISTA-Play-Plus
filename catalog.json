@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
+  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 118,
-  "multiSourceAcceptedThisRun": 0,
+  "metadataChecksThisRun": 117,
+  "multiSourceAcceptedThisRun": 19,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -18,7 +18,7 @@
     "pixabay": {
       "requests": 1,
       "found": 150,
-      "accepted": 149,
+      "accepted": 144,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 5
+      "requestErrors": 4
     },
     "prelinger": {
       "requests": 1,
@@ -129,7 +129,7 @@
     },
     "peertube:tv.terrapreta.org.br": {
       "requests": 6,
-      "found": 283,
+      "found": 284,
       "accepted": 0,
       "errors": 0,
       "status": "below_target_or_insufficient_results",
@@ -191,14 +191,20 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 224,
-      "cacheMisses": 26,
+      "cacheHits": 1,
+      "cacheMisses": 249,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
+        "pexels": 8,
+        "pixabay": 8,
+        "nasa": 134,
+        "wikimedia_commons": 7,
+        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 5
+        "library_of_congress": 5,
+        "internet_archive": 1
       },
       "apiBudgets": {
         "pexels": 60,
@@ -312,10 +318,6 @@
           {
             "type": "request",
             "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
           }
         ]
       }
@@ -325,7 +327,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3825,
+  "count": 3850,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -13103,6 +13105,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:41363005",
+      "source": "pexels",
+      "source_id": "41363005",
+      "title": "Nicola Narracci — vídeo 41363005",
+      "description": "",
+      "creator": "Nicola Narracci",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/41363005/pexels-photo-41363005.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/expansive-cosmic-galaxy-explosion-41363005/",
+      "sourceUrl": "https://www.pexels.com/video/expansive-cosmic-galaxy-explosion-41363005/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:18.729768+00:00",
+      "files": [
+        {
+          "name": "Nicola Narracci — vídeo 41363005",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41363005/17737089_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41363005/17737089_640_360_30fps.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063187+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Ocean-Moon-Glint-And-City-Night-Lights-In-4K-UHD",
       "title": "Ocean Moon Glint and City Night Lights in 4K UHD",
       "description": "<span style=\"font-size:11pt;font-family:Calibri, sans-serif;\">This\ntime-lapse imagery taken by NASA astronaut Jack Fischer from the International\nSpace Station in 4K Ultra High Definition takes us over the Pacific Ocean’s\nmoon glint and above the night lights of San Francisco, Calif. through Denver,\nColo.</span>",
@@ -16888,6 +16918,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:2619",
+      "source": "pixabay",
+      "source_id": "2619",
+      "title": "solar system, planet, sun, orbit, space, astronomy, galaxy, Milky Way, star, celestial body, planetary orbit, orbital motion, space animation, 3D animation, digital illustration, cosmic scene, ringed planet, moon, space object, deep space, universe",
+      "description": "",
+      "creator": "993199",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2619/",
+      "sourceUrl": "https://pixabay.com/videos/id-2619/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.331935+00:00",
+      "files": [
+        {
+          "name": "solar system, planet, sun, orbit, space, astronomy, galaxy, Milky Way, star, celestial body, planetary orbit, orbital motion, space animation, 3D animation, digital illustration, cosmic scene, ringed planet, moon, space object, deep space, ",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/03/31/2619-865412755_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/03/31/2619-865412755_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063299+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "SPACE_6",
       "title": "SPACE",
       "description": "A SHORT FILM OF THE UNIVERSE IN PICTURES AS SEEN THROUGH THE HUBBLE SPACE TELESCOPE.",
@@ -19731,6 +19789,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:44:08.229056+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:43459",
+      "source": "pixabay",
+      "source_id": "43459",
+      "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, window, curtain, daylight, home, education, learning, concentration, relaxation, indoor, natural-light",
+      "description": "",
+      "creator": "Nicolas_Garay",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-43459/",
+      "sourceUrl": "https://pixabay.com/videos/id-43459/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.411985+00:00",
+      "files": [
+        {
+          "name": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, window, curtain, daylight, home, education, learning, concentration, relaxation, indoor, natural-light",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063362+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -32115,6 +32201,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs",
+      "title": "Takashi Miike's Visitor Q - ビジターＱ (2001) HD AI Upscale",
+      "description": "The final entry in the six-part shot on digital video \"Love Cinema\" series distributed by Japan Trustech and Cinerocket, unpredictable Japanese auteur Takashi Miike took the absolute creative freedom afforded by his limited budget to create a shocking, twisted, and surprisingly uplifting tale of a wayward traditional family that's all fallen prey to the worst versions of themselves; a father ignoring his family for his floundering career, a drug addicted mother concerned only with keeping up appearances, a bullied son who takes his anger out on his home, and a daughter who quit school to pursue less reputable career options. The film sees the father at his lowest point yet, at which point a stranger clobbers him in the head with a brick... so, naturally, he invites the unknown stranger to dinner, and nothing in the Yamazaki household is quite the same after.<div><br /></div><div>While the film is anything but a typical romance film, its unfiltered and  subversively satirical nature and jaw dropping display of bodily fluids is pure turn-of-the-century Takashi Miike, pushing the boundaries of good taste the very same year he released what's often seen as his most shocking film, even now over twenty years later: Ichi the Killer. Per Japanese law to avoid being labeled obscene, some scenes of frontal nudity in Visitor Q have been \"blurred\" to prevent showing public hair and genitalia, though odds are without this blur the actors would still be wearing a flesh colored modesty patch anyway.<div><div><br /></div><div>The somewhat garish and limited \"DV\" origins of the straight-to-DVD project have not aged gracefully so the best efforts have been made to use a commercial source to remove the heavy digital noise and smooth over the heavy aliasing, while still keeping that raw, bright, 2001-period take on cinéma vérité as intact as possible. The goal here was to present the original 29.97p cinematography in the cleanest and most appropriate way possible on modern devices that no longer had to deal with the low bitrates or interlaced encoding of DVD. No additional clean-up or modifications have been made, as whether by happy accident or not, the \"look\" of Visitor Q is just as important to its impact as the performances.</div><div><br /></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;\">It's highly recommended to download the file as an MKV and watch with the included English subtitles.<br /></span></font></div></div></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;\"><br /></span></font></div><div><font color=\"#2c2c2c\" face=\"Helvetica Neue, Helvetica, Arial, sans-serif\"><span style=\"font-size:14px;\">For those who would prefer to see the raw commercial source, a 1:1 copy of the Tokyo Shock DVD ISO is also available.</span></font></div>",
+      "year": "2001",
+      "creator": "Japan Trustech",
+      "subject": "Japanese Movie, Takashi Miike, Kenichi Endo, Exploitation, Black Comedy, Psycho Drama",
+      "collection": "dvdtray_inbox, dvdtray",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs",
+      "thumbnail": "https://archive.org/services/img/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "VISITOR_Q.mp4",
+          "format": "h.264",
+          "size": 520392493,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q.mp4"
+        },
+        {
+          "name": "DVD/VISITOR_Q.mp4",
+          "format": "h.264",
+          "size": 520390674,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/DVD/VISITOR_Q.mp4"
+        },
+        {
+          "name": "[AS3 Archive] Visitor Q HD Remaster [1440x1080p, Stereo AC3, JP Audio, EN Subs].mp4",
+          "format": "h.264",
+          "size": 519675826,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/%5BAS3%20Archive%5D%20Visitor%20Q%20HD%20Remaster%20%5B1440x1080p%2C%20Stereo%20AC3%2C%20JP%20Audio%2C%20EN%20Subs%5D.mp4"
+        },
+        {
+          "name": "HD MKV/[AS3 Archive] Visitor Q HD Remaster [1440x1080p, Stereo AC3, JP Audio, EN Subs].mp4",
+          "format": "h.264",
+          "size": 519670422,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/HD%20MKV/%5BAS3%20Archive%5D%20Visitor%20Q%20HD%20Remaster%20%5B1440x1080p%2C%20Stereo%20AC3%2C%20JP%20Audio%2C%20EN%20Subs%5D.mp4"
+        },
+        {
+          "name": "DVD/VISITOR_Q1.mp4",
+          "format": "h.264",
+          "size": 45007974,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/DVD/VISITOR_Q1.mp4"
+        },
+        {
+          "name": "VISITOR_Q1.mp4",
+          "format": "h.264",
+          "size": 45007326,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q1.mp4"
+        },
+        {
+          "name": "DVD/VISITOR_Q3.mp4",
+          "format": "h.264",
+          "size": 11641721,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/DVD/VISITOR_Q3.mp4"
+        },
+        {
+          "name": "VISITOR_Q3.mp4",
+          "format": "h.264",
+          "size": 11640496,
+          "url": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q3.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/as-3-archive-visitor-q-hd-remaster-1440x-1080p-stereo-ac-3-jp-audio-en-subs/VISITOR_Q.mp4",
+      "validatedAt": "2026-12-08T18:31:52.707336+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "tampopo-1985",
       "title": "Tampopo (1985)",
       "description": "<div>The tale of an eccentric band of culinary ronin who guide the widow of a noodle-shop owner on her quest for the perfect recipe, this rapturous “ramen western” by Japanese director Juzo Itami is an entertaining, genre-bending adventure underpinned by a deft satire of the way social conventions distort the most natural of human urges—our appetites. Interspersing the efforts of Tampopo (Nobuko Miyamoto) and friends to make her café a success with the erotic exploits of a gastronome gangster and glimpses of food culture both high and low, the sweet, sexy, and surreal <i>Tampopo</i> is a lavishly inclusive paean to the sensual joys of nourishment, and one of the most mouthwatering examples of food on film ever made.</div><div><br /></div><div>Written and Directed by Juzo Itami</div><div>Produced by Seigo Hosogoe, Juzo Itami, and Yasushi Tamaoki</div><div>Cinematography by Masaki Tamura<br /></div><div>Music by Kunihiko Murai</div><div>Editing by Akira Suzuki</div><div>Art Direction by Takeo Kimura</div><div>Set Decoration by Toshiharu Ochi</div><div>Costume Design by Emiko Kogo</div><div>Makeup by Midori Konuma</div><div>Food Designer: Izumi Ishimori</div><div>Food Stylist: Seiko Ogawa</div><div>Starring Tsutomu Yamazaki, Nobuko Miyamoto, Kōji Yakusho, Ken Watanabe, Rikiya Yasuoka, Kinzō Sakura, Yoshi Katō, Hideji Ōtaki, Fukumi Kuroda, Setsuko Shinoi, Yoriko Dōguchi, Masahiko Tsugawa, and Mampei Ikeuchi </div>",
@@ -37655,6 +37809,90 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:7374",
+      "source": "pixabay",
+      "source_id": "7374",
+      "title": "abstract, 3D animation, motion graphics, rotation, metallic object, blue light, dark background, geometric shape, mechanical, technology, cinematic intro, countdown, timer, start sequence, glowing edge, reflection, dramatic lighting, digital animation, abstract structure, glowing, abstract animation",
+      "description": "",
+      "creator": "PIRO4D",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-7374/",
+      "sourceUrl": "https://pixabay.com/videos/id-7374/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834159+00:00",
+      "files": [
+        {
+          "name": "abstract, 3D animation, motion graphics, rotation, metallic object, blue light, dark background, geometric shape, mechanical, technology, cinematic intro, countdown, timer, start sequence, glowing edge, reflection, dramatic lighting, digita",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/01/15/7374-199627560_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/01/15/7374-199627560_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063467+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:5192",
+      "source": "pixabay",
+      "source_id": "5192",
+      "title": "abstract, bokeh, hexagon, beautiful wallpaper, light, particle, motion, background, orange, amber, golden, red, blur, glow, defocused, geometric, floating, animation, warm, dark, pattern",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5192/",
+      "sourceUrl": "https://pixabay.com/videos/id-5192/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834206+00:00",
+      "files": [
+        {
+          "name": "abstract, bokeh, hexagon, beautiful wallpaper, light, particle, motion, background, orange, amber, golden, red, blur, glow, defocused, geometric, floating, animation, warm, dark, pattern",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/13/5192-183786490_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/13/5192-183786490_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063486+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:1200",
+      "source": "pixabay",
+      "source_id": "1200",
+      "title": "abstract, square, rectangle, geometric, shape, pattern, background, animation, motion, floating, beautiful wallpaper, glowing, light, orange, purple, gold, mosaic, pixel, digital, gradient, texture",
+      "description": "",
+      "creator": "TBIT",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1200/",
+      "sourceUrl": "https://pixabay.com/videos/id-1200/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834251+00:00",
+      "files": [
+        {
+          "name": "abstract, square, rectangle, geometric, shape, pattern, background, animation, motion, floating, beautiful wallpaper, glowing, light, orange, purple, gold, mosaic, pixel, digital, gradient, texture",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/10/27/1200-143842692_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/10/27/1200-143842692_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063495+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "action-force-episode-collection",
       "title": "Action Force episode collection",
       "description": "FULL FORCE!!<div><br /></div><div>Every known episode of Action Force, the UK dub of G.I. Joe, is here!</div><div>Recorded from the VHS tapes released by Tempo Video (and a couple from St. Michael Video and Collins Video).</div><div><br /></div><div>Uploaded here to preserve this unique dub.<br /></div>",
@@ -41057,6 +41295,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "block-of-saturday-morning-cartoons-real-ghostbusters-premiere",
+      "title": "Block of Saturday Morning Cartoons - Real Ghostbusters Premiere",
+      "description": "A VHS recording of the Saturday morning cartoons and commercials from Sept. 13th 1986, including the world premiere of The Real Ghostbusters.",
+      "year": "1986",
+      "creator": "",
+      "subject": "The Real Ghostbusters, ghostbusters, VHS, commercials, 1986, Saturday Morning Cartoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/block-of-saturday-morning-cartoons-real-ghostbusters-premiere",
+      "thumbnail": "https://archive.org/services/img/block-of-saturday-morning-cartoons-real-ghostbusters-premiere",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VHS - Real Ghostbusters premiere - Cartoons - 1986.mp4",
+          "format": "MPEG4",
+          "size": 4461748437,
+          "url": "https://archive.org/download/block-of-saturday-morning-cartoons-real-ghostbusters-premiere/VHS%20-%20Real%20Ghostbusters%20premiere%20-%20Cartoons%20-%201986.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/block-of-saturday-morning-cartoons-real-ghostbusters-premiere/VHS%20-%20Real%20Ghostbusters%20premiere%20-%20Cartoons%20-%201986.mp4",
+      "validatedAt": "2026-12-08T18:31:26.323824+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Bloody.Cartoons-Legendado",
       "title": "Bloody Cartoons - Legendado",
       "description": "Charges Sagrentas",
@@ -43085,6 +43349,74 @@
       ],
       "playbackUrl": "https://archive.org/download/a-flintstone-christmas/A%20Flintstone%20Christmas.mp4",
       "validatedAt": "2026-10-20T16:20:06.236629+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "cartoon-classics-d-1",
+      "title": "Classic Cartoons (12 Episodes)",
+      "description": "<div>I didn't despawn, I'm still here.</div><div><br /></div><div>This is another early to mid-2000s public domain cartoon DVD compilation. The shorts present seem to be in black and white, according to the DVD box itself and comprises of old Paramount cartoons (Felix, Superman, Popeye, and the non-Paramount Betty Boop).</div><div><br /></div><div><br /></div><div><br /></div><div>EDIT: One short was in color. They just spread misinfo.</div>",
+      "year": "2004",
+      "creator": "Delta Entertainment; Paramount Pictures",
+      "subject": "DVD, Public domain cartoons, Black and White, Popeye, Betty Boop, Felix the Cat, SUperman, Paramount Pictures",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/cartoon-classics-d-1",
+      "thumbnail": "https://archive.org/services/img/cartoon-classics-d-1",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "CARTOON_CLASSICS_D1.mp4",
+          "format": "h.264",
+          "size": 70490779,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D1.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D15.mp4",
+          "format": "h.264",
+          "size": 68958058,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D15.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D19.mp4",
+          "format": "h.264",
+          "size": 65183542,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D19.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D111.mp4",
+          "format": "h.264",
+          "size": 58302448,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D111.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D113.mp4",
+          "format": "h.264",
+          "size": 56476952,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D113.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D110.mp4",
+          "format": "h.264",
+          "size": 55651297,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D110.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D17.mp4",
+          "format": "h.264",
+          "size": 46585919,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D17.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D18.mp4",
+          "format": "h.264",
+          "size": 41752869,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D18.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D1.mp4",
+      "validatedAt": "2026-12-08T18:31:30.101637+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -47300,6 +47632,75 @@
       ],
       "playbackUrl": "https://archive.org/download/warner-home-video-61169f/Titi%20%E2%80%A2%20Grosminet%20-%20Speedy%20Gonzales%20-%20Bugs%20Bunny%20Et%20Leurs%20Amis%20%5B1981%5D%20-%20WARNER%20HOME%20VIDEO%20%281986%29.ia.mp4",
       "validatedAt": "2026-10-21T19:37:54.819872+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "funhouse-video-the-funhouse-video-collection",
+      "title": "Funhouse Video - The Funhouse Video Collection",
+      "description": "Over 13 titles of laughter and fun galore with Bugs Bunny, Daffy Duck, Porky Pig, Heckle & Jeckle, and many more of your cartoon favourites!<div><br /></div><div>These tapes were released on VHS by Funhouse Video and distributed by Philip L'Oro International Pictures in 1990 in the United Kingdom.</div><div><br /></div><div>This is for MitchyBeausejour and m000 on Internet Archive.</div>",
+      "year": "1990",
+      "creator": "Philip L'Oro International Pictures",
+      "subject": "funhouse video, philip l'oro, public domain cartoons, vhs, public domain vhs, bugs bunny, daffy duck, warner bros. cartoons, terrytoons, looney tunes, merrie melodies, flip the frog, ub iwerks, willie whopper, mgm cartoons, happy harmonies, paramount cartoons, fleischer studios, famous studios, noveltoons, heckle & jeckle, gulliver's travels, soyuzmultfilm, fima noveck, herman the mouse, gabby, daffy duck, bugs bunny, porky pig, mickey mouse, van beuren cartoons, van beuren, disney",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/funhouse-video-the-funhouse-video-collection",
+      "thumbnail": "https://archive.org/services/img/funhouse-video-the-funhouse-video-collection",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Funhouse Video - Gulliver's Travels.mp4",
+          "format": "h.264",
+          "size": 385667754,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Gulliver%27s%20Travels.mp4"
+        },
+        {
+          "name": "Funhouse Video - Bugs Bunny & Co..mp4",
+          "format": "h.264",
+          "size": 176501313,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Bugs%20Bunny%20%26%20Co..mp4"
+        },
+        {
+          "name": "Funhouse Video - Daffy Duck & Co..mp4",
+          "format": "h.264",
+          "size": 173900429,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Daffy%20Duck%20%26%20Co..mp4"
+        },
+        {
+          "name": "Funhouse Video - Jack and the Beanstalk & Other Cartoon Fables.mp4",
+          "format": "h.264",
+          "size": 166930134,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Jack%20and%20the%20Beanstalk%20%26%20Other%20Cartoon%20Fables.mp4"
+        },
+        {
+          "name": "Funhouse Video - Tom Thumb & Other Cartoon Fables.mp4",
+          "format": "h.264",
+          "size": 157634160,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Tom%20Thumb%20%26%20Other%20Cartoon%20Fables.mp4"
+        },
+        {
+          "name": "Funhouse Video - Heckle & Jeckle & Friends.mp4",
+          "format": "h.264",
+          "size": 157355963,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Heckle%20%26%20Jeckle%20%26%20Friends.mp4"
+        },
+        {
+          "name": "Funhouse Video - Little Red Riding Hood & Other Cartoon Fables.mp4",
+          "format": "h.264",
+          "size": 152250592,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Little%20Red%20Riding%20Hood%20%26%20Other%20Cartoon%20Fables.mp4"
+        },
+        {
+          "name": "Funhouse Video - Gabby & Friends.mp4",
+          "format": "h.264",
+          "size": 149515238,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Gabby%20%26%20Friends.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Gulliver%27s%20Travels.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-08T18:31:28.229965+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -54872,6 +55273,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:21617",
+      "source": "pixabay",
+      "source_id": "21617",
+      "title": "red blood cell, bloodstream, artery, blood vessel, circulation, flow, human body, anatomy, biology, medicine, healthcare, cardiovascular, oxygen, hemoglobin, microscopic, 3D animation, medical animation, cell, red, science",
+      "description": "",
+      "creator": "allinonemovie",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-21617/",
+      "sourceUrl": "https://pixabay.com/videos/id-21617/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834176+00:00",
+      "files": [
+        {
+          "name": "red blood cell, bloodstream, artery, blood vessel, circulation, flow, human body, anatomy, biology, medicine, healthcare, cardiovascular, oxygen, hemoglobin, microscopic, 3D animation, medical animation, cell, red, science",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/02/23/21617-319452308_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/02/23/21617-319452308_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063476+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "reksio-studio-filmow-rysunkowych",
       "title": "Reksio the Dog - 8 Episodes in 1!",
       "description": "Over 1 hour of 8 episodes with Reksio the dog and his pals! Produced by the Bolek &amp; Lolek animation studio in Poland, Studio Filmow Rysunkowych.",
@@ -60591,6 +61020,44 @@
       ],
       "playbackUrl": "https://archive.org/download/Thundarr_the_Barbarian/G%3A/Videos/Downloads/Thundarr/Thundarr%20the%20Barbarian%20-%20S01E08%20-%20Challenge%20of%20the%20Wizards.mp4",
       "validatedAt": "2026-12-05T15:41:24.022242+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland",
+      "title": "Tiny Toon (August 1992)",
+      "description": "<div>A big jump from March 1991, but it's what I have!</div><div><br /></div><div>See ya next week!</div>",
+      "year": "1992",
+      "creator": "",
+      "subject": "80s, 90s, funny, kids, tv, Saturday Morning Cartoons, woc",
+      "collection": "saturdaymorningcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland",
+      "thumbnail": "https://archive.org/services/img/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1992-08-05 - Tiny Toons - The ACME Home Shopping Show (KTVU-TV FOX 2 Oakland).mp4",
+          "format": "h.264",
+          "size": 183238657,
+          "url": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-05%20-%20Tiny%20Toons%20-%20The%20ACME%20Home%20Shopping%20Show%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4"
+        },
+        {
+          "name": "1992-08-03 - Tiny Toons - Henny Youngman Day (KTVU-TV FOX 2 Oakland).mp4",
+          "format": "h.264",
+          "size": 182206609,
+          "url": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-03%20-%20Tiny%20Toons%20-%20Henny%20Youngman%20Day%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4"
+        },
+        {
+          "name": "1992-08-04 - Tiny Toons - The Weirdest Stories Ever Told (KTVU-TV FOX 2 Oakland).mp4",
+          "format": "h.264",
+          "size": 179830030,
+          "url": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-04%20-%20Tiny%20Toons%20-%20The%20Weirdest%20Stories%20Ever%20Told%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-05%20-%20Tiny%20Toons%20-%20The%20ACME%20Home%20Shopping%20Show%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4",
+      "validatedAt": "2026-12-08T18:31:29.319353+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -83328,6 +83795,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:65438",
+      "source": "pixabay",
+      "source_id": "65438",
+      "title": "cat, feline, animal, mammal, kitten, eyes, young, hairy, muzzle, pet, sitting, cute, live wallpaper",
+      "description": "",
+      "creator": "Kmeel_com",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-65438/",
+      "sourceUrl": "https://pixabay.com/videos/id-65438/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.853685+00:00",
+      "files": [
+        {
+          "name": "cat, feline, animal, mammal, kitten, eyes, young, hairy, muzzle, pet, sitting, cute, live wallpaper",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063346+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:233037",
       "source": "pixabay",
       "source_id": "233037",
@@ -87983,6 +88478,75 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "garfield-specials",
+      "title": "Garfield Specials (1982-1991)",
+      "description": "Our favourite fat cat, Garfield, and his co-stars Odie &amp; Jon often got special programmes in the past. the first was in 1982, with Here Comes Garfield, and the last one, 9 (joke may or may not be intended) years later in 1991, with Garfield gets a Life and a rerelease of A Garfield Christmas. The first two were produced by Lee Mendelson and Bill Melendez, and the rest by Phil Roman.",
+      "year": "",
+      "creator": "Mendelson/Melendez Productions Inc., Film Roman, United Media, Paws. Inc",
+      "subject": "Garfield, TV Specials, 1982, 1991, Film Roman, Here Comes Garfield, Garfield On The Town, Garfield in the Rough, Garfield's Halloween Adventure, Garfield In Paradise, Garfield Goes Hollywood, A Garfield Christmas, Garfield - His 9 Lives, Garfield's Babes And Bullets, Garfield's Thanksgiving, Garfield's Feline Fantasies, Garfield Gets A Life",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "detailsUrl": "https://archive.org/details/garfield-specials",
+      "thumbnail": "https://archive.org/services/img/garfield-specials",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "1988-Garfield - His 9 Lives.ia.mp4",
+          "format": "h.264 IA",
+          "size": 199067040,
+          "url": "https://archive.org/download/garfield-specials/1988-Garfield%20-%20His%209%20Lives.ia.mp4"
+        },
+        {
+          "name": "1988-Garfield - His 9 Lives.mp4",
+          "format": "MPEG4",
+          "size": 199067040,
+          "url": "https://archive.org/download/garfield-specials/1988-Garfield%20-%20His%209%20Lives.mp4"
+        },
+        {
+          "name": "1986-Garfield In Paradise.ia.mp4",
+          "format": "h.264 IA",
+          "size": 154235226,
+          "url": "https://archive.org/download/garfield-specials/1986-Garfield%20In%20Paradise.ia.mp4"
+        },
+        {
+          "name": "1986-Garfield In Paradise.mp4",
+          "format": "MPEG4",
+          "size": 154235226,
+          "url": "https://archive.org/download/garfield-specials/1986-Garfield%20In%20Paradise.mp4"
+        },
+        {
+          "name": "1987-Garfield Goes Hollywood.mp4",
+          "format": "MPEG4",
+          "size": 152246485,
+          "url": "https://archive.org/download/garfield-specials/1987-Garfield%20Goes%20Hollywood.mp4"
+        },
+        {
+          "name": "5-1987-Garfield Goes Hollywood.ia.mp4",
+          "format": "h.264 IA",
+          "size": 152246485,
+          "url": "https://archive.org/download/garfield-specials/5-1987-Garfield%20Goes%20Hollywood.ia.mp4"
+        },
+        {
+          "name": "1989-Garfield's Thanksgiving.ia.mp4",
+          "format": "h.264 IA",
+          "size": 145901629,
+          "url": "https://archive.org/download/garfield-specials/1989-Garfield%27s%20Thanksgiving.ia.mp4"
+        },
+        {
+          "name": "1989-Garfield's Thanksgiving.mp4",
+          "format": "MPEG4",
+          "size": 145901629,
+          "url": "https://archive.org/download/garfield-specials/1989-Garfield%27s%20Thanksgiving.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/garfield-specials/1988-Garfield%20-%20His%209%20Lives.ia.mp4",
+      "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "validatedAt": "2026-12-08T18:31:25.675896+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "halloween-cartoons-1985",
       "title": "Garfield's Halloween Adventure and It's the Great Pumpkin, Charlie Brown (CBS WOC)",
       "description": "VHS rip. CBS broadcast of Garfield's Halloween Adventure and It's the Great Pumpkin, Charlie Brown from 1985, with commercials.<br />",
@@ -88169,6 +88733,34 @@
       "playbackUrl": "https://archive.org/download/GMT137_08_26_Jack-Fischer_88789J_Nanoracks-137_DP014401.MXF/GMT137_08_26_Jack-Fischer_88789J_Nanoracks-137_DP014401.mp4",
       "validatedAt": "2026-10-20T16:17:33.489017+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:164517",
+      "source": "pixabay",
+      "source_id": "164517",
+      "title": "gorilla, ape, primate, monkey, animal, wild animals",
+      "description": "",
+      "creator": "Eaktas06",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-164517/",
+      "sourceUrl": "https://pixabay.com/videos/id-164517/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.853607+00:00",
+      "files": [
+        {
+          "name": "gorilla, ape, primate, monkey, animal, wild animals",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/05/25/164517-830865498_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/05/25/164517-830865498_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063324+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -90907,6 +91499,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:331030",
+      "source": "pixabay",
+      "source_id": "331030",
+      "title": "landscape, clouds, sea of fog, sunlight, tree, nature, light",
+      "description": "",
+      "creator": "adege",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-331030/",
+      "sourceUrl": "https://pixabay.com/videos/id-331030/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:23.389621+00:00",
+      "files": [
+        {
+          "name": "landscape, clouds, sea of fog, sunlight, tree, nature, light",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/01/28/331030_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/01/28/331030_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063268+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:2988361",
       "source": "pexels",
       "source_id": "2988361",
@@ -92342,6 +92962,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maria_Luisa_Bilbao_Plazakoetxeko_errefugioan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-21T19:48:33.485281+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:181314",
+      "source": "pixabay",
+      "source_id": "181314",
+      "title": "marsupials, mammal, wildlife, animal, mother, pouch, wild, cute, herbivore, australian, nature, kangaroo, kangaroos",
+      "description": "",
+      "creator": "TonyDias7",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-181314/",
+      "sourceUrl": "https://pixabay.com/videos/id-181314/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.853653+00:00",
+      "files": [
+        {
+          "name": "marsupials, mammal, wildlife, animal, mother, pouch, wild, cute, herbivore, australian, nature, kangaroo, kangaroos",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/09/19/181314-866094614_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/09/19/181314-866094614_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063336+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -106938,6 +107586,34 @@
       "playbackUrl": "https://archive.org/download/virtual-rome-a-digital-reconstruction-of-the-ancient-city/Virtual%20Rome-%20A%20digital%20reconstruction%20of%20the%20Ancient%20city.m4v",
       "validatedAt": "2026-10-20T16:31:45.922166+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:205637",
+      "source": "pixabay",
+      "source_id": "205637",
+      "title": "ancient, antique, cultures, drone, empire, history, historical, italy, monument, stone, travel, trip, skyline, panoramic",
+      "description": "",
+      "creator": "Oleh_1977",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-205637/",
+      "sourceUrl": "https://pixabay.com/videos/id-205637/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.397858+00:00",
+      "files": [
+        {
+          "name": "ancient, antique, cultures, drone, empire, history, historical, italy, monument, stone, travel, trip, skyline, panoramic",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/03/25/205637-927347915_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/03/25/205637-927347915_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063457+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -126742,6 +127418,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:33565",
+      "source": "pixabay",
+      "source_id": "33565",
+      "title": "double bass, musician, silhouette, sunset, playing, bow, music, string instrument, classical music, outdoor, landscape, sunlight, backlighting, golden hour, evening, horizon, performance, artistic, serene, countryside, road",
+      "description": "",
+      "creator": "yucelozel",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-33565/",
+      "sourceUrl": "https://pixabay.com/videos/id-33565/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932396+00:00",
+      "files": [
+        {
+          "name": "double bass, musician, silhouette, sunset, playing, bow, music, string instrument, classical music, outdoor, landscape, sunlight, backlighting, golden hour, evening, horizon, performance, artistic, serene, countryside, road",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/03/11/33565-397143924_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/03/11/33565-397143924_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063378+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Double.Indemnity.1944.720p.BrRip.x265.HEVCBay.com.mkv",
       "title": "Double. Indemnity. 1944.720p. Br Rip.x 265. HEVCBay.com.mkv",
       "description": "Double. Indemnity. 1944.720p",
@@ -127042,6 +127746,34 @@
       "licenseurl": "http://creativecommons.org/licenses/by-nc-nd/2.5/",
       "validatedAt": "2026-10-20T16:38:11.865662+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:156605",
+      "source": "pixabay",
+      "source_id": "156605",
+      "title": "earphone, microphone, equalizer, sound, audio, listen, music",
+      "description": "",
+      "creator": "olenchic",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-156605/",
+      "sourceUrl": "https://pixabay.com/videos/id-156605/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932612+00:00",
+      "files": [
+        {
+          "name": "earphone, microphone, equalizer, sound, audio, listen, music",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/03/29/156605-812856140_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/03/29/156605-812856140_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063438+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -129725,6 +130457,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:39:46.762462+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:387491",
+      "source": "pixabay",
+      "source_id": "387491",
+      "title": "india, shiva, varanasi, festival, music, nature, landscape",
+      "description": "",
+      "creator": "u_x477jyb5tc",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-387491/",
+      "sourceUrl": "https://pixabay.com/videos/id-387491/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932429+00:00",
+      "files": [
+        {
+          "name": "india, shiva, varanasi, festival, music, nature, landscape",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063389+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -132534,6 +133294,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:5094",
+      "source": "pixabay",
+      "source_id": "5094",
+      "title": "music, beautiful wallpaper, keyboard, animation, background",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5094/",
+      "sourceUrl": "https://pixabay.com/videos/id-5094/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932545+00:00",
+      "files": [
+        {
+          "name": "music, beautiful wallpaper, keyboard, animation, background",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/13/5094-182666940_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/13/5094-182666940_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063418+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:175995",
       "source": "pixabay",
       "source_id": "175995",
@@ -132559,6 +133347,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2023/08/14/175995-854496228_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484289+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:202858",
+      "source": "pixabay",
+      "source_id": "202858",
+      "title": "music, notes, melody, sound, earphone, listen, audio",
+      "description": "",
+      "creator": "olenchic",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-202858/",
+      "sourceUrl": "https://pixabay.com/videos/id-202858/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932562+00:00",
+      "files": [
+        {
+          "name": "music, notes, melody, sound, earphone, listen, audio",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/03/03/202858-919000259_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/03/03/202858-919000259_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063427+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -132615,6 +133431,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2017/12/03/13192-246454317_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484223+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:218905",
+      "source": "pixabay",
+      "source_id": "218905",
+      "title": "music, vinyl, sound, headphones, melody, turntable, musical",
+      "description": "",
+      "creator": "olenchic",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-218905/",
+      "sourceUrl": "https://pixabay.com/videos/id-218905/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932475+00:00",
+      "files": [
+        {
+          "name": "music, vinyl, sound, headphones, melody, turntable, musical",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/06/30/218905_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/06/30/218905_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063408+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -139610,6 +140454,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:38:46.639642+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:38388",
+      "source": "pixabay",
+      "source_id": "38388",
+      "title": "vinyl record, turntable, record player, stylus, tonearm, spinning, music, audio, vintage, retro, black, sunset, window, warm light, close-up, shallow focus, analog, sound, home, nostalgia",
+      "description": "",
+      "creator": "Matthias_Groeneveld",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-38388/",
+      "sourceUrl": "https://pixabay.com/videos/id-38388/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932445+00:00",
+      "files": [
+        {
+          "name": "vinyl record, turntable, record player, stylus, tonearm, spinning, music, audio, vintage, retro, black, sunset, window, warm light, close-up, shallow focus, analog, sound, home, nostalgia",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063398+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -161388,13 +162260,13 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 669,
+      "count": 674,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 562,
+      "count": 570,
       "path": "catalog/desenhos.json"
     },
     {
@@ -161412,25 +162284,25 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 380,
+      "count": 381,
       "path": "catalog/comedia.json"
     },
     {
       "key": "historia",
       "title": "História",
-      "count": 426,
+      "count": 427,
       "path": "catalog/historia.json"
     },
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 473,
+      "count": 476,
       "path": "catalog/ciencia.json"
     },
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 453,
+      "count": 460,
       "path": "catalog/musica.json"
     }
   ],

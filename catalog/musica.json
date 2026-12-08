@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
-  "count": 453,
+  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
+  "count": 460,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -5109,6 +5109,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:33565",
+      "source": "pixabay",
+      "source_id": "33565",
+      "title": "double bass, musician, silhouette, sunset, playing, bow, music, string instrument, classical music, outdoor, landscape, sunlight, backlighting, golden hour, evening, horizon, performance, artistic, serene, countryside, road",
+      "description": "",
+      "creator": "yucelozel",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-33565/",
+      "sourceUrl": "https://pixabay.com/videos/id-33565/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932396+00:00",
+      "files": [
+        {
+          "name": "double bass, musician, silhouette, sunset, playing, bow, music, string instrument, classical music, outdoor, landscape, sunlight, backlighting, golden hour, evening, horizon, performance, artistic, serene, countryside, road",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/03/11/33565-397143924_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/03/11/33565-397143924_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063378+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Double.Indemnity.1944.720p.BrRip.x265.HEVCBay.com.mkv",
       "title": "Double. Indemnity. 1944.720p. Br Rip.x 265. HEVCBay.com.mkv",
       "description": "Double. Indemnity. 1944.720p",
@@ -5409,6 +5437,34 @@
       "licenseurl": "http://creativecommons.org/licenses/by-nc-nd/2.5/",
       "validatedAt": "2026-10-20T16:38:11.865662+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:156605",
+      "source": "pixabay",
+      "source_id": "156605",
+      "title": "earphone, microphone, equalizer, sound, audio, listen, music",
+      "description": "",
+      "creator": "olenchic",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-156605/",
+      "sourceUrl": "https://pixabay.com/videos/id-156605/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932612+00:00",
+      "files": [
+        {
+          "name": "earphone, microphone, equalizer, sound, audio, listen, music",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/03/29/156605-812856140_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/03/29/156605-812856140_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063438+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -8092,6 +8148,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:39:46.762462+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:387491",
+      "source": "pixabay",
+      "source_id": "387491",
+      "title": "india, shiva, varanasi, festival, music, nature, landscape",
+      "description": "",
+      "creator": "u_x477jyb5tc",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-387491/",
+      "sourceUrl": "https://pixabay.com/videos/id-387491/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932429+00:00",
+      "files": [
+        {
+          "name": "india, shiva, varanasi, festival, music, nature, landscape",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/11/06/387491_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063389+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -10901,6 +10985,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:5094",
+      "source": "pixabay",
+      "source_id": "5094",
+      "title": "music, beautiful wallpaper, keyboard, animation, background",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5094/",
+      "sourceUrl": "https://pixabay.com/videos/id-5094/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932545+00:00",
+      "files": [
+        {
+          "name": "music, beautiful wallpaper, keyboard, animation, background",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/13/5094-182666940_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/13/5094-182666940_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063418+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:175995",
       "source": "pixabay",
       "source_id": "175995",
@@ -10926,6 +11038,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2023/08/14/175995-854496228_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484289+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:202858",
+      "source": "pixabay",
+      "source_id": "202858",
+      "title": "music, notes, melody, sound, earphone, listen, audio",
+      "description": "",
+      "creator": "olenchic",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-202858/",
+      "sourceUrl": "https://pixabay.com/videos/id-202858/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932562+00:00",
+      "files": [
+        {
+          "name": "music, notes, melody, sound, earphone, listen, audio",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/03/03/202858-919000259_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/03/03/202858-919000259_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063427+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -10982,6 +11122,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2017/12/03/13192-246454317_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484223+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:218905",
+      "source": "pixabay",
+      "source_id": "218905",
+      "title": "music, vinyl, sound, headphones, melody, turntable, musical",
+      "description": "",
+      "creator": "olenchic",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-218905/",
+      "sourceUrl": "https://pixabay.com/videos/id-218905/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932475+00:00",
+      "files": [
+        {
+          "name": "music, vinyl, sound, headphones, melody, turntable, musical",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/06/30/218905_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/06/30/218905_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063408+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -17977,6 +18145,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:38:46.639642+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:38388",
+      "source": "pixabay",
+      "source_id": "38388",
+      "title": "vinyl record, turntable, record player, stylus, tonearm, spinning, music, audio, vintage, retro, black, sunset, window, warm light, close-up, shallow focus, analog, sound, home, nostalgia",
+      "description": "",
+      "creator": "Matthias_Groeneveld",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-38388/",
+      "sourceUrl": "https://pixabay.com/videos/id-38388/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.932445+00:00",
+      "files": [
+        {
+          "name": "vinyl record, turntable, record player, stylus, tonearm, spinning, music, audio, vintage, retro, black, sunset, window, warm light, close-up, shallow focus, analog, sound, home, nostalgia",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063398+00:00",
       "moderationPolicy": "paused"
     },
     {

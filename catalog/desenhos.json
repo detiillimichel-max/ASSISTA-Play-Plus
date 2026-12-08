@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
-  "count": 562,
+  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
+  "count": 570,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -1226,6 +1226,90 @@
       "playbackUrl": "https://archive.org/download/vts-01-1_20221001_1207/VTS_01_1.mp4",
       "validatedAt": "2026-12-07T19:39:09.352376+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:7374",
+      "source": "pixabay",
+      "source_id": "7374",
+      "title": "abstract, 3D animation, motion graphics, rotation, metallic object, blue light, dark background, geometric shape, mechanical, technology, cinematic intro, countdown, timer, start sequence, glowing edge, reflection, dramatic lighting, digital animation, abstract structure, glowing, abstract animation",
+      "description": "",
+      "creator": "PIRO4D",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-7374/",
+      "sourceUrl": "https://pixabay.com/videos/id-7374/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834159+00:00",
+      "files": [
+        {
+          "name": "abstract, 3D animation, motion graphics, rotation, metallic object, blue light, dark background, geometric shape, mechanical, technology, cinematic intro, countdown, timer, start sequence, glowing edge, reflection, dramatic lighting, digita",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/01/15/7374-199627560_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/01/15/7374-199627560_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063467+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:5192",
+      "source": "pixabay",
+      "source_id": "5192",
+      "title": "abstract, bokeh, hexagon, beautiful wallpaper, light, particle, motion, background, orange, amber, golden, red, blur, glow, defocused, geometric, floating, animation, warm, dark, pattern",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5192/",
+      "sourceUrl": "https://pixabay.com/videos/id-5192/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834206+00:00",
+      "files": [
+        {
+          "name": "abstract, bokeh, hexagon, beautiful wallpaper, light, particle, motion, background, orange, amber, golden, red, blur, glow, defocused, geometric, floating, animation, warm, dark, pattern",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/13/5192-183786490_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/13/5192-183786490_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063486+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:1200",
+      "source": "pixabay",
+      "source_id": "1200",
+      "title": "abstract, square, rectangle, geometric, shape, pattern, background, animation, motion, floating, beautiful wallpaper, glowing, light, orange, purple, gold, mosaic, pixel, digital, gradient, texture",
+      "description": "",
+      "creator": "TBIT",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1200/",
+      "sourceUrl": "https://pixabay.com/videos/id-1200/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834251+00:00",
+      "files": [
+        {
+          "name": "abstract, square, rectangle, geometric, shape, pattern, background, animation, motion, floating, beautiful wallpaper, glowing, light, orange, purple, gold, mosaic, pixel, digital, gradient, texture",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/10/27/1200-143842692_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/10/27/1200-143842692_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063495+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -4631,6 +4715,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "block-of-saturday-morning-cartoons-real-ghostbusters-premiere",
+      "title": "Block of Saturday Morning Cartoons - Real Ghostbusters Premiere",
+      "description": "A VHS recording of the Saturday morning cartoons and commercials from Sept. 13th 1986, including the world premiere of The Real Ghostbusters.",
+      "year": "1986",
+      "creator": "",
+      "subject": "The Real Ghostbusters, ghostbusters, VHS, commercials, 1986, Saturday Morning Cartoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/block-of-saturday-morning-cartoons-real-ghostbusters-premiere",
+      "thumbnail": "https://archive.org/services/img/block-of-saturday-morning-cartoons-real-ghostbusters-premiere",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VHS - Real Ghostbusters premiere - Cartoons - 1986.mp4",
+          "format": "MPEG4",
+          "size": 4461748437,
+          "url": "https://archive.org/download/block-of-saturday-morning-cartoons-real-ghostbusters-premiere/VHS%20-%20Real%20Ghostbusters%20premiere%20-%20Cartoons%20-%201986.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/block-of-saturday-morning-cartoons-real-ghostbusters-premiere/VHS%20-%20Real%20Ghostbusters%20premiere%20-%20Cartoons%20-%201986.mp4",
+      "validatedAt": "2026-12-08T18:31:26.323824+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Bloody.Cartoons-Legendado",
       "title": "Bloody Cartoons - Legendado",
       "description": "Charges Sagrentas",
@@ -6659,6 +6769,74 @@
       ],
       "playbackUrl": "https://archive.org/download/a-flintstone-christmas/A%20Flintstone%20Christmas.mp4",
       "validatedAt": "2026-10-20T16:20:06.236629+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "cartoon-classics-d-1",
+      "title": "Classic Cartoons (12 Episodes)",
+      "description": "<div>I didn't despawn, I'm still here.</div><div><br /></div><div>This is another early to mid-2000s public domain cartoon DVD compilation. The shorts present seem to be in black and white, according to the DVD box itself and comprises of old Paramount cartoons (Felix, Superman, Popeye, and the non-Paramount Betty Boop).</div><div><br /></div><div><br /></div><div><br /></div><div>EDIT: One short was in color. They just spread misinfo.</div>",
+      "year": "2004",
+      "creator": "Delta Entertainment; Paramount Pictures",
+      "subject": "DVD, Public domain cartoons, Black and White, Popeye, Betty Boop, Felix the Cat, SUperman, Paramount Pictures",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/cartoon-classics-d-1",
+      "thumbnail": "https://archive.org/services/img/cartoon-classics-d-1",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "CARTOON_CLASSICS_D1.mp4",
+          "format": "h.264",
+          "size": 70490779,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D1.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D15.mp4",
+          "format": "h.264",
+          "size": 68958058,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D15.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D19.mp4",
+          "format": "h.264",
+          "size": 65183542,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D19.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D111.mp4",
+          "format": "h.264",
+          "size": 58302448,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D111.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D113.mp4",
+          "format": "h.264",
+          "size": 56476952,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D113.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D110.mp4",
+          "format": "h.264",
+          "size": 55651297,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D110.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D17.mp4",
+          "format": "h.264",
+          "size": 46585919,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D17.mp4"
+        },
+        {
+          "name": "CARTOON_CLASSICS_D18.mp4",
+          "format": "h.264",
+          "size": 41752869,
+          "url": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D18.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/cartoon-classics-d-1/CARTOON_CLASSICS_D1.mp4",
+      "validatedAt": "2026-12-08T18:31:30.101637+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -10874,6 +11052,75 @@
       ],
       "playbackUrl": "https://archive.org/download/warner-home-video-61169f/Titi%20%E2%80%A2%20Grosminet%20-%20Speedy%20Gonzales%20-%20Bugs%20Bunny%20Et%20Leurs%20Amis%20%5B1981%5D%20-%20WARNER%20HOME%20VIDEO%20%281986%29.ia.mp4",
       "validatedAt": "2026-10-21T19:37:54.819872+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "funhouse-video-the-funhouse-video-collection",
+      "title": "Funhouse Video - The Funhouse Video Collection",
+      "description": "Over 13 titles of laughter and fun galore with Bugs Bunny, Daffy Duck, Porky Pig, Heckle & Jeckle, and many more of your cartoon favourites!<div><br /></div><div>These tapes were released on VHS by Funhouse Video and distributed by Philip L'Oro International Pictures in 1990 in the United Kingdom.</div><div><br /></div><div>This is for MitchyBeausejour and m000 on Internet Archive.</div>",
+      "year": "1990",
+      "creator": "Philip L'Oro International Pictures",
+      "subject": "funhouse video, philip l'oro, public domain cartoons, vhs, public domain vhs, bugs bunny, daffy duck, warner bros. cartoons, terrytoons, looney tunes, merrie melodies, flip the frog, ub iwerks, willie whopper, mgm cartoons, happy harmonies, paramount cartoons, fleischer studios, famous studios, noveltoons, heckle & jeckle, gulliver's travels, soyuzmultfilm, fima noveck, herman the mouse, gabby, daffy duck, bugs bunny, porky pig, mickey mouse, van beuren cartoons, van beuren, disney",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/funhouse-video-the-funhouse-video-collection",
+      "thumbnail": "https://archive.org/services/img/funhouse-video-the-funhouse-video-collection",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Funhouse Video - Gulliver's Travels.mp4",
+          "format": "h.264",
+          "size": 385667754,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Gulliver%27s%20Travels.mp4"
+        },
+        {
+          "name": "Funhouse Video - Bugs Bunny & Co..mp4",
+          "format": "h.264",
+          "size": 176501313,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Bugs%20Bunny%20%26%20Co..mp4"
+        },
+        {
+          "name": "Funhouse Video - Daffy Duck & Co..mp4",
+          "format": "h.264",
+          "size": 173900429,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Daffy%20Duck%20%26%20Co..mp4"
+        },
+        {
+          "name": "Funhouse Video - Jack and the Beanstalk & Other Cartoon Fables.mp4",
+          "format": "h.264",
+          "size": 166930134,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Jack%20and%20the%20Beanstalk%20%26%20Other%20Cartoon%20Fables.mp4"
+        },
+        {
+          "name": "Funhouse Video - Tom Thumb & Other Cartoon Fables.mp4",
+          "format": "h.264",
+          "size": 157634160,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Tom%20Thumb%20%26%20Other%20Cartoon%20Fables.mp4"
+        },
+        {
+          "name": "Funhouse Video - Heckle & Jeckle & Friends.mp4",
+          "format": "h.264",
+          "size": 157355963,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Heckle%20%26%20Jeckle%20%26%20Friends.mp4"
+        },
+        {
+          "name": "Funhouse Video - Little Red Riding Hood & Other Cartoon Fables.mp4",
+          "format": "h.264",
+          "size": 152250592,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Little%20Red%20Riding%20Hood%20%26%20Other%20Cartoon%20Fables.mp4"
+        },
+        {
+          "name": "Funhouse Video - Gabby & Friends.mp4",
+          "format": "h.264",
+          "size": 149515238,
+          "url": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Gabby%20%26%20Friends.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/funhouse-video-the-funhouse-video-collection/Funhouse%20Video%20-%20Gulliver%27s%20Travels.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-08T18:31:28.229965+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -18446,6 +18693,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:21617",
+      "source": "pixabay",
+      "source_id": "21617",
+      "title": "red blood cell, bloodstream, artery, blood vessel, circulation, flow, human body, anatomy, biology, medicine, healthcare, cardiovascular, oxygen, hemoglobin, microscopic, 3D animation, medical animation, cell, red, science",
+      "description": "",
+      "creator": "allinonemovie",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-21617/",
+      "sourceUrl": "https://pixabay.com/videos/id-21617/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:26.834176+00:00",
+      "files": [
+        {
+          "name": "red blood cell, bloodstream, artery, blood vessel, circulation, flow, human body, anatomy, biology, medicine, healthcare, cardiovascular, oxygen, hemoglobin, microscopic, 3D animation, medical animation, cell, red, science",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/02/23/21617-319452308_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/02/23/21617-319452308_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063476+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "reksio-studio-filmow-rysunkowych",
       "title": "Reksio the Dog - 8 Episodes in 1!",
       "description": "Over 1 hour of 8 episodes with Reksio the dog and his pals! Produced by the Bolek &amp; Lolek animation studio in Poland, Studio Filmow Rysunkowych.",
@@ -24165,6 +24440,44 @@
       ],
       "playbackUrl": "https://archive.org/download/Thundarr_the_Barbarian/G%3A/Videos/Downloads/Thundarr/Thundarr%20the%20Barbarian%20-%20S01E08%20-%20Challenge%20of%20the%20Wizards.mp4",
       "validatedAt": "2026-12-05T15:41:24.022242+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland",
+      "title": "Tiny Toon (August 1992)",
+      "description": "<div>A big jump from March 1991, but it's what I have!</div><div><br /></div><div>See ya next week!</div>",
+      "year": "1992",
+      "creator": "",
+      "subject": "80s, 90s, funny, kids, tv, Saturday Morning Cartoons, woc",
+      "collection": "saturdaymorningcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland",
+      "thumbnail": "https://archive.org/services/img/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1992-08-05 - Tiny Toons - The ACME Home Shopping Show (KTVU-TV FOX 2 Oakland).mp4",
+          "format": "h.264",
+          "size": 183238657,
+          "url": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-05%20-%20Tiny%20Toons%20-%20The%20ACME%20Home%20Shopping%20Show%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4"
+        },
+        {
+          "name": "1992-08-03 - Tiny Toons - Henny Youngman Day (KTVU-TV FOX 2 Oakland).mp4",
+          "format": "h.264",
+          "size": 182206609,
+          "url": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-03%20-%20Tiny%20Toons%20-%20Henny%20Youngman%20Day%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4"
+        },
+        {
+          "name": "1992-08-04 - Tiny Toons - The Weirdest Stories Ever Told (KTVU-TV FOX 2 Oakland).mp4",
+          "format": "h.264",
+          "size": 179830030,
+          "url": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-04%20-%20Tiny%20Toons%20-%20The%20Weirdest%20Stories%20Ever%20Told%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1992-08-05-tiny-toons-the-acme-home-shopping-show-ktvu-tv-fox-2-oakland/1992-08-05%20-%20Tiny%20Toons%20-%20The%20ACME%20Home%20Shopping%20Show%20%28KTVU-TV%20FOX%202%20Oakland%29.mp4",
+      "validatedAt": "2026-12-08T18:31:29.319353+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

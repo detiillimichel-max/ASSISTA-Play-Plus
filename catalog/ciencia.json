@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
-  "count": 473,
+  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
+  "count": 476,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -12780,6 +12780,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:41363005",
+      "source": "pexels",
+      "source_id": "41363005",
+      "title": "Nicola Narracci — vídeo 41363005",
+      "description": "",
+      "creator": "Nicola Narracci",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/41363005/pexels-photo-41363005.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/expansive-cosmic-galaxy-explosion-41363005/",
+      "sourceUrl": "https://www.pexels.com/video/expansive-cosmic-galaxy-explosion-41363005/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:18.729768+00:00",
+      "files": [
+        {
+          "name": "Nicola Narracci — vídeo 41363005",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41363005/17737089_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41363005/17737089_640_360_30fps.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063187+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Ocean-Moon-Glint-And-City-Night-Lights-In-4K-UHD",
       "title": "Ocean Moon Glint and City Night Lights in 4K UHD",
       "description": "<span style=\"font-size:11pt;font-family:Calibri, sans-serif;\">This\ntime-lapse imagery taken by NASA astronaut Jack Fischer from the International\nSpace Station in 4K Ultra High Definition takes us over the Pacific Ocean’s\nmoon glint and above the night lights of San Francisco, Calif. through Denver,\nColo.</span>",
@@ -16565,6 +16593,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:2619",
+      "source": "pixabay",
+      "source_id": "2619",
+      "title": "solar system, planet, sun, orbit, space, astronomy, galaxy, Milky Way, star, celestial body, planetary orbit, orbital motion, space animation, 3D animation, digital illustration, cosmic scene, ringed planet, moon, space object, deep space, universe",
+      "description": "",
+      "creator": "993199",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2619/",
+      "sourceUrl": "https://pixabay.com/videos/id-2619/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.331935+00:00",
+      "files": [
+        {
+          "name": "solar system, planet, sun, orbit, space, astronomy, galaxy, Milky Way, star, celestial body, planetary orbit, orbital motion, space animation, 3D animation, digital illustration, cosmic scene, ringed planet, moon, space object, deep space, ",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/03/31/2619-865412755_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/03/31/2619-865412755_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063299+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "SPACE_6",
       "title": "SPACE",
       "description": "A SHORT FILM OF THE UNIVERSE IN PICTURES AS SEEN THROUGH THE HUBBLE SPACE TELESCOPE.",
@@ -19408,6 +19464,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:44:08.229056+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:43459",
+      "source": "pixabay",
+      "source_id": "43459",
+      "title": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, window, curtain, daylight, home, education, learning, concentration, relaxation, indoor, natural-light",
+      "description": "",
+      "creator": "Nicolas_Garay",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-43459/",
+      "sourceUrl": "https://pixabay.com/videos/id-43459/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:25.411985+00:00",
+      "files": [
+        {
+          "name": "woman, student, study, writing, notebook, book, pen, reading, bedroom, bed, window, curtain, daylight, home, education, learning, concentration, relaxation, indoor, natural-light",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/06/30/43459-436106182_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063362+00:00",
       "moderationPolicy": "paused"
     },
     {

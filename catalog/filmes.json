@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-07T19:42:45.396008+00:00",
-  "count": 669,
+  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
+  "count": 674,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -3988,6 +3988,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2020/05/13/39009-420224623_large.mp4",
       "validatedAt": "2026-11-29T15:41:35.188387+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:65438",
+      "source": "pixabay",
+      "source_id": "65438",
+      "title": "cat, feline, animal, mammal, kitten, eyes, young, hairy, muzzle, pet, sitting, cute, live wallpaper",
+      "description": "",
+      "creator": "Kmeel_com",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-65438/",
+      "sourceUrl": "https://pixabay.com/videos/id-65438/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.853685+00:00",
+      "files": [
+        {
+          "name": "cat, feline, animal, mammal, kitten, eyes, young, hairy, muzzle, pet, sitting, cute, live wallpaper",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063346+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -8646,6 +8674,75 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "garfield-specials",
+      "title": "Garfield Specials (1982-1991)",
+      "description": "Our favourite fat cat, Garfield, and his co-stars Odie &amp; Jon often got special programmes in the past. the first was in 1982, with Here Comes Garfield, and the last one, 9 (joke may or may not be intended) years later in 1991, with Garfield gets a Life and a rerelease of A Garfield Christmas. The first two were produced by Lee Mendelson and Bill Melendez, and the rest by Phil Roman.",
+      "year": "",
+      "creator": "Mendelson/Melendez Productions Inc., Film Roman, United Media, Paws. Inc",
+      "subject": "Garfield, TV Specials, 1982, 1991, Film Roman, Here Comes Garfield, Garfield On The Town, Garfield in the Rough, Garfield's Halloween Adventure, Garfield In Paradise, Garfield Goes Hollywood, A Garfield Christmas, Garfield - His 9 Lives, Garfield's Babes And Bullets, Garfield's Thanksgiving, Garfield's Feline Fantasies, Garfield Gets A Life",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "detailsUrl": "https://archive.org/details/garfield-specials",
+      "thumbnail": "https://archive.org/services/img/garfield-specials",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "1988-Garfield - His 9 Lives.ia.mp4",
+          "format": "h.264 IA",
+          "size": 199067040,
+          "url": "https://archive.org/download/garfield-specials/1988-Garfield%20-%20His%209%20Lives.ia.mp4"
+        },
+        {
+          "name": "1988-Garfield - His 9 Lives.mp4",
+          "format": "MPEG4",
+          "size": 199067040,
+          "url": "https://archive.org/download/garfield-specials/1988-Garfield%20-%20His%209%20Lives.mp4"
+        },
+        {
+          "name": "1986-Garfield In Paradise.ia.mp4",
+          "format": "h.264 IA",
+          "size": 154235226,
+          "url": "https://archive.org/download/garfield-specials/1986-Garfield%20In%20Paradise.ia.mp4"
+        },
+        {
+          "name": "1986-Garfield In Paradise.mp4",
+          "format": "MPEG4",
+          "size": 154235226,
+          "url": "https://archive.org/download/garfield-specials/1986-Garfield%20In%20Paradise.mp4"
+        },
+        {
+          "name": "1987-Garfield Goes Hollywood.mp4",
+          "format": "MPEG4",
+          "size": 152246485,
+          "url": "https://archive.org/download/garfield-specials/1987-Garfield%20Goes%20Hollywood.mp4"
+        },
+        {
+          "name": "5-1987-Garfield Goes Hollywood.ia.mp4",
+          "format": "h.264 IA",
+          "size": 152246485,
+          "url": "https://archive.org/download/garfield-specials/5-1987-Garfield%20Goes%20Hollywood.ia.mp4"
+        },
+        {
+          "name": "1989-Garfield's Thanksgiving.ia.mp4",
+          "format": "h.264 IA",
+          "size": 145901629,
+          "url": "https://archive.org/download/garfield-specials/1989-Garfield%27s%20Thanksgiving.ia.mp4"
+        },
+        {
+          "name": "1989-Garfield's Thanksgiving.mp4",
+          "format": "MPEG4",
+          "size": 145901629,
+          "url": "https://archive.org/download/garfield-specials/1989-Garfield%27s%20Thanksgiving.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/garfield-specials/1988-Garfield%20-%20His%209%20Lives.ia.mp4",
+      "licenseurl": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "validatedAt": "2026-12-08T18:31:25.675896+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "halloween-cartoons-1985",
       "title": "Garfield's Halloween Adventure and It's the Great Pumpkin, Charlie Brown (CBS WOC)",
       "description": "VHS rip. CBS broadcast of Garfield's Halloween Adventure and It's the Great Pumpkin, Charlie Brown from 1985, with commercials.<br />",
@@ -8832,6 +8929,34 @@
       "playbackUrl": "https://archive.org/download/GMT137_08_26_Jack-Fischer_88789J_Nanoracks-137_DP014401.MXF/GMT137_08_26_Jack-Fischer_88789J_Nanoracks-137_DP014401.mp4",
       "validatedAt": "2026-10-20T16:17:33.489017+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:164517",
+      "source": "pixabay",
+      "source_id": "164517",
+      "title": "gorilla, ape, primate, monkey, animal, wild animals",
+      "description": "",
+      "creator": "Eaktas06",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-164517/",
+      "sourceUrl": "https://pixabay.com/videos/id-164517/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.853607+00:00",
+      "files": [
+        {
+          "name": "gorilla, ape, primate, monkey, animal, wild animals",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/05/25/164517-830865498_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/05/25/164517-830865498_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063324+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -11570,6 +11695,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:331030",
+      "source": "pixabay",
+      "source_id": "331030",
+      "title": "landscape, clouds, sea of fog, sunlight, tree, nature, light",
+      "description": "",
+      "creator": "adege",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-331030/",
+      "sourceUrl": "https://pixabay.com/videos/id-331030/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:23.389621+00:00",
+      "files": [
+        {
+          "name": "landscape, clouds, sea of fog, sunlight, tree, nature, light",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/01/28/331030_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/01/28/331030_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063268+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:2988361",
       "source": "pexels",
       "source_id": "2988361",
@@ -13005,6 +13158,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maria_Luisa_Bilbao_Plazakoetxeko_errefugioan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-21T19:48:33.485281+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:181314",
+      "source": "pixabay",
+      "source_id": "181314",
+      "title": "marsupials, mammal, wildlife, animal, mother, pouch, wild, cute, herbivore, australian, nature, kangaroo, kangaroos",
+      "description": "",
+      "creator": "TonyDias7",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-181314/",
+      "sourceUrl": "https://pixabay.com/videos/id-181314/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-08T18:33:24.853653+00:00",
+      "files": [
+        {
+          "name": "marsupials, mammal, wildlife, animal, mother, pouch, wild, cute, herbivore, australian, nature, kangaroo, kangaroos",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/09/19/181314-866094614_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/09/19/181314-866094614_large.mp4",
+      "validatedAt": "2026-12-08T18:37:18.063336+00:00",
       "moderationPolicy": "paused"
     },
     {
