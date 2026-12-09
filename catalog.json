@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
+  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 117,
-  "multiSourceAcceptedThisRun": 19,
+  "metadataChecksThisRun": 115,
+  "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 4
+      "requestErrors": 3
     },
     "prelinger": {
       "requests": 1,
@@ -191,20 +191,14 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 1,
-      "cacheMisses": 249,
+      "cacheHits": 227,
+      "cacheMisses": 23,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
-        "pexels": 8,
-        "pixabay": 8,
-        "nasa": 134,
-        "wikimedia_commons": 7,
-        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 5,
-        "internet_archive": 1
+        "library_of_congress": 4
       },
       "apiBudgets": {
         "pexels": 60,
@@ -314,10 +308,6 @@
           {
             "type": "request",
             "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
           }
         ]
       }
@@ -327,7 +317,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3850,
+  "count": 3854,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -31819,45 +31809,6 @@
       "moderationPolicy": "paused"
     },
     {
-      "identifier": "SteptoeAndSon1x03",
-      "title": "Steptoe and Son - 1x03 - The Economist",
-      "description": "Harold tries to teach Albert about the economics of running a business. \nUsing his new-found knowledge of bulk buying, he then ends up buying \n4000 sets of false teeth for £40, hoping to make a killing. Harold puts \nan advert in The Times, but when they don't sell, He takes their last \n£10 and tries again, this time bringing home 400 World War 2 gas masks. <br />",
-      "year": "1962",
-      "creator": "BBC",
-      "subject": "classic tv, sitcom, bbc, funny, steptoe and son, sanford and son, steptoe, humor, humour",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x03",
-      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x03",
-      "category": "comedia",
-      "files": [
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.mp4",
-          "format": "h.264",
-          "size": 177631149,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4"
-        },
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.ogv",
-          "format": "Ogg Video",
-          "size": 127462062,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.ogv"
-        },
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.avi",
-          "format": "Cinepack",
-          "size": 91518762,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.avi"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-21T19:39:23.651847+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
       "identifier": "the_stork_club",
       "title": "Stork Club, The",
       "description": "Taken from <a href=\"http://www.imdb.com/title/tt0038119/plotsummary\" rel=\"ugc nofollow\">IMDB</a>: A hat-check girl at the Stork Club (Hutton) saves the life of a drowning man (Fitzgerald). A rich man, he decides to repay her by anonymously giving her a bank account, a luxury apartment and a charge account at a department store. When her boyfriend (DeFore) returns from overseas, he thinks she is a kept woman.",
@@ -61999,6 +61950,39 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim",
+      "title": "VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim",
+      "description": "<div><b>VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim</b></div><div><br /></div><div><i>Commercials</i></div><div><i>Length: 4:07:35</i></div><div><i>Video Size: 720x480</i></div><div><br /></div><div>Starts out with a TMBG clip that is not complete and then you get nearly 4 hours of the Cartoon Network and Adult Swim.</div><br /><img src=\"https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim-small.jpg\" style=\"height:auto;\" alt=\"VHS%20Tape%20-%20TSS%20They%20Might%20Be\" />",
+      "year": "",
+      "creator": "",
+      "subject": "vhs, vhs tape, vhs recording, tmbg, they might be giants, adult swim, cartoons, animation, cartoon network",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim",
+      "thumbnail": "https://archive.org/services/img/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim.ia.mp4",
+          "format": "h.264 IA",
+          "size": 16651969644,
+          "url": "https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim.ia.mp4"
+        },
+        {
+          "name": "VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim.mp4",
+          "format": "MPEG4",
+          "size": 16651969644,
+          "url": "https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim.ia.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-09T21:04:48.312242+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "VictoryThroughAirPower",
       "title": "Victory through Air Power",
       "description": "This one is a World War II banned cartoon. I checked throughout the film for any evidence a copyright and none was found on it",
@@ -64147,6 +64131,38 @@
       ],
       "playbackUrl": "https://archive.org/download/youtube-P9O_ZgiRfvc/5_Horrible_Human_Experiments_in_North_Korea-P9O_ZgiRfvc.webm",
       "validatedAt": "2026-10-20T16:27:15.643077+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "youtube-BTyI95EjasY",
+      "title": "9/11 in Real Time (2022 Documentary)",
+      "description": "<p>A three-hour-plus documentary compilation by Nevermind Productions that follows the September 11, 2001 attacks in approximate real time, using air traffic control audio, news broadcasts and archival footage of the hijackings and the attacks on the World Trade Center, the Pentagon and Flight 93.</p>00:00 Spiderman trailer<br />01:57 opening<br />02:41 title screen<br />03:23 AAL11 takes off<br />13:00 Air Traffic Control<br />17:29 AAL11 fails to respond to Boston ATC<br />23:00 Betty Ong<br />26:44 Wargames<br />28:35 \"We have some planes.\"<br />35:25 \"It is such a pretty day.\"<br />41:48 Boston Center calls NEADS<br />45:14 UAL93 takes off<br />49:08 Final approach<br />52:20 WNYW breaking news<br />55:55 UAL175 fails to respond to New York ATC<br />1:00:16 AAL77 fails to respond to Indianapolis ATC<br />1:04:43 The second plane<br />1:09:33 \"So, it's a terrorist attack, isn't it?\"<br />1:11:11 \"The Pet Goat\"<br />1:16:00 The anti-Muslim rhetoric begins<br />1:21:15 \"Maam, how ya doin?\"<br />1:24:47 The Phantom American 11<br />1:28:22 BEWARE COCKPIT INTRUSION<br />1:30:33 Transporation Secretary Norman Mineta<br />1:32:00 The final hijack begins<br />1:34:46 President Bush addresses the nation<br />1:38:06 \"All of a sudden, the plane turned away.\"<br />1:41:41 The Pentagon<br />1:44:08 \"My God, it's a suicide mission.\"<br />1:48:55 \"Get the damn planes down!\"<br />1:52:45 Langley fighters arrive in D.C.<br />1:58:14 Air Force One takes off<br />2:02:05 The final moments of the South Tower<br />2:06:31 The final moments of UAL93<br />2:09:37 Ramzi Yousef<br />2:12:38 Fighter jets above New York City<br />2:14:02 Shanksville<br />2:16:47 The shootdown order<br />2:19:06 Pentagon section collapses<br />2:21:54 \"United Airlines Flight 93 will not be allowed to reach Washington D.C.\"<br />2:25:57 \"There may be some of my brother officers in there.\"<br />2:28:29 Reports of explosions at State Department, Washington Mall and Capitol Hill<br />2:30:57 The end of the World Trade Center<br />2:35:00 Ground Zero<br />2:40:01 \"This will go down as a kind of Pearl Harbor of terrorism.\"<br />2:44:29 Reports of plane crash near Pittsburg, PA<br />2:49:05 First responders in shock<br />2:53:04 Osama bin Laden and the 19 hijackers<br />2:57:56 The largest maritime evacuation in history<br />3:00:31 Mayor Giuliani makes his first live address<br />3:04:29 Credits<br /><br />Please LIKE and SHARE this amateur film!<br />Donations can be made at https://fealgoodfoundation.com to help first responders.<br />This is a video timeline of the terrorist attacks of 9/11 with a run time of 3 hours, 15 minutes.  It is a chronology of one of the worst days in American history, a culmination of over 20 years of my (possibly unhealthy) obsession with this tragic day, as if you turned on your TV right at 7:58 a.m and just watched it all play out on September 11, 2001.<br />This presentation is comprised of news media coverage, home and professional video footage, audio from air traffic control, military radio transmissions, phone calls, photographs, the flight data recorders, flight path recreations, and interviews of officials in charge that day from dozens of documentaries and news sources.  It includes audio bits from 1010 WINS and the emotional reactions heard on the broadcast of the Howard Stern Show that day.<br />This is about as raw as it gets, visually, audibly, and emotionally, combining information from multiple perspectives, professional and amateur, into one comprehensive presentation.  Video editing is something I've always enjoyed doing and it's all self-taught.<br />9/11 rattled me to my very core as a 21 year-old young man and I've always wanted to make a film that captures the events and emotions of that day while putting the whole event in proper perspective and context, all produced by somebody who never actually experienced the events unfolding live on TV as I'd slept until noon that day.<br />In 2006, I took my first road trip to Ground Zero, stopping briefly in Shanksville, PA along the way to pay my respects to the heroes of Flight 93.  On the 5th anniversary, I and hundreds of others followed Alex Jones around Ground Zero that day as he predictably bull-horned his way around the 16-acre perimeter of the WTC site, proudly wearing my \"Investigate 9/11\" tee and chanting \"9/11 was an inside job\" with everyone else.<br />When forming my idea for this film, one of my goals was to disprove several claims made in \"The 9/11 Commission Report\" and if anything, this film has evolved to the point where it actually strengthens its case.  This is NOT a concession that the 9/11 Commission got everything correct; far from it.  But it is an acknowledgement that our research got some things wrong, too.  I don't speak for anybody but myself and this film presents what I believe to be the most accurate depiction of a day that nobody in this world will ever be able to fully grasp.<br />This film aims for accuracy but I am not a professional film maker nor a historian and as with all historical events, timeline specifics can sometimes be up for debate, even when discussing the most documented events in history.<br />I seek no revenue whatsoever with this film.  I just want to share this with anybody who is brave enough to want to learn more about that historic day.  NEVER FORGET.<br />Viewer discretion is strongly advised as this horrific subject has never been for the faint of heart or squeamish.  This film is dedicated to the 2,977 victims of the attacks of September 11, 2001 and all those who continue to suffer in the aftermath.",
+      "year": "2022",
+      "creator": "Nevermind Productions",
+      "subject": "Education, September 11, 9/11, terrorist attack, World Trade Center, WTC, Pentagon, Shanksville, Washington D.C., American Airlines, United Airlines, hijack, plane crash, Flight 11, Flight 175, Flight 77, Flight 93, New York City, President George W. Bush, Nevermind Productions, September 11 attacks, documentary",
+      "collection": "mirrortube, social-media-video, additional_collections_video, deemphasize",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/youtube-BTyI95EjasY",
+      "thumbnail": "https://archive.org/services/img/youtube-BTyI95EjasY",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "BTyI95EjasY.webm",
+          "format": "WebM",
+          "size": 1488415409,
+          "url": "https://archive.org/download/youtube-BTyI95EjasY/BTyI95EjasY.webm"
+        },
+        {
+          "name": "BTyI95EjasY.mp4",
+          "format": "h.264",
+          "size": 1157774378,
+          "url": "https://archive.org/download/youtube-BTyI95EjasY/BTyI95EjasY.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/youtube-BTyI95EjasY/BTyI95EjasY.webm",
+      "validatedAt": "2026-12-09T21:05:17.274199+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -70871,6 +70887,62 @@
       ],
       "playbackUrl": "https://archive.org/download/life_from_above/01%20Moving%20Planet.mp4",
       "validatedAt": "2026-10-21T19:40:35.010726+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "life_n_the_undergrowth",
+      "title": "Life in the Undergrowth ★ 2005 BBC Nature Documentary with Subtitles, Book, and MKV",
+      "description": "<b>Life in the Undergrowth ★ 2005 BBC Nature Documentary with Subtitles, Book, and MKV.  I nicknamed this page \"Bugs and Slugs\" … 🤣</b><br /><br /> . _ . <br /><br />I found the original DVD source materials here: <a href=\"https://archive.org/details/LifeintheUndergrowthISOs\" rel=\"ugc nofollow\">https://archive.org/details/LifeintheUndergrowthISOs</a> I am grateful to RatterFat Video for posting this! <b>Thank you for sharing - RatterFat Video! </b><br /><br /><br /><i>From Wikipedia, the free encyclopedia:  <a href=\"https://en.wikipedia.org/wiki/Life_in_the_Undergrowth\" rel=\"ugc nofollow\">https://en.wikipedia.org/wiki/Life_in_the_Undergrowth</a></i> <br /><br /><b>Life in the Undergrowth</b> is a BBC nature documentary series written and presented by David Attenborough, first transmitted in the UK from 23 November 2005.  A study of the evolution and habits of invertebrates, it was the fifth of Attenborough's specialized surveys following his major trilogy that began with Life on Earth. Each of the five 50-minute episodes looks at a group (or aspect) of the creatures using innovative photographic techniques. The series was produced by the BBC Natural History Unit in conjunction with Animal Planet and The Open University. The executive producer was Mike Gunton, the series producer Mike Salisbury, and the music was composed by Ben Salisbury and David Poore. The Chief Scientific Consultant was Dr. George McGavin.<br /><br /><br /><b>Background</b><br />Invertebrates had been largely ignored by filmmakers in the past, due to the difficulties in filming them, but advances in lens and camera technology gave the makers an opportunity to film the creatures at their level. The series features a balance of everyday European invertebrates such as the wolf spider and housefly and more exotic varieties such as the redback spider of Australia and venomous centipedes of the Amazon. This was the first time that such animals had been photographed at such a high level of detail for television (some sequences were filmed in high definition format), and provided not only casual viewers but also scientists with a new understanding of certain species' behavior.  Production of the series took around two years, during which time filming took place around the world, from the Amazonian rainforest to Costa Rica, Australia, Malaysia, Hungary, Switzerland and many more locations, including the United Kingdom.<br /><br /><br /><b>Much more about the Series is available at Wikipedia: <a href=\"https://en.wikipedia.org/wiki/Life_in_the_Undergrowth\" rel=\"ugc nofollow\">https://en.wikipedia.org/wiki/Life_in_the_Undergrowth</a></b><br /><br /><h2>As of this posting Sir David Attenborough is 100 years old … <br /> </h2><div><b><br /></b></div><div><b><br /></b></div><div><b>If you like shows like this: you are highly encouraged to donate to your local PBS affiliate - now, more than ever, they need your help.</b></div><b><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a></b> <br />\"<b>Urge Congress</b>: Protect PBS Funding. The federal funding that supports Public Media has been eliminated in July of 2025 by the Republicans. Your PBS viewing experience is going away. Now is a critical time to act.\"<br /><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a><br /><br /><b>The Archive is providing the hosting for these videos: and <a href=\"https://archive.org/donate?origin=life_n_the_undergrowth\" rel=\"ugc nofollow\">they need your financial support</a> also. If the Archive goes away - so do these lessons … so you are urged to <a href=\"https://archive.org/donate?origin=life_n_the_undergrowth\" rel=\"ugc nofollow\">ALSO support The Archive</a> - in order to keep these lessons available.</b> <br /><br />(<i>See, you CAN give back something ... </i><b>you can pay \"Attention\" </b><i>… now a viable currency in 2026.</i>)<br /><br />. _ .  <br /><br /><br /><br /><br /><b>Episodes:</b><br />01 Invasion of the Land<br />02 Taking to the Air<br />03 The Silk Spinners<br />04 Intimate Relations<br />05 Supersocieties<br />06 Bonus - Interview with Mike Salisbury<br /><br /><br /><br /><br /><b>The Companion Book is Available to <a href=\"https://archive.org/details/lifeinundergrowt0000atte\" rel=\"ugc nofollow\">Borrow</a> or to <a href=\"https://www.betterworldbooks.com/product/detail/life-in-the-undergrowth-9780563522089\" rel=\"ugc nofollow\">Buy</a>: <br /><br /><br /><a href=\"https://archive.org/details/lifeinundergrowt0000atte\" rel=\"ugc nofollow\"><img src=\"https://archive.org/services/img/lifeinundergrowt0000atte\" alt=\"https://archive.org/services/img/lifeinundergrowt0000atte\" /></a><br /><br /><a href=\"https://archive.org/details/lifeinundergrowt0000atte\" rel=\"ugc nofollow\">https://archive.org/details/lifeinundergrowt0000atte</a><br /><br /><a href=\"https://www.betterworldbooks.com/product/detail/life-in-the-undergrowth-9780563522089\" rel=\"ugc nofollow\">https://www.betterworldbooks.com/product/detail/life-in-the-undergrowth-9780563522089</a><br /></b><br /><br /><br />These videos are freshly derived from DVDs and have Subtitles and Chapter Markers. Pro Usage Tip: 🔑  In order to use the chapter markers - or the subtitles, in either the .MP4 or the .MKV videos: you must first download the videos to your device, and then play them from there - preferably using a free &amp; open source media player (like VLC -  <a href=\"https://www.videolan.org/vlc/\" rel=\"ugc nofollow\">https://www.videolan.org/vlc/</a> ) that shows subtitles. 🔑 <br /><br /><br /><br /><b>You may download the ★ entire series - as MP4 ★ all at once, HERE (3.0 GB): <a href=\"https://archive.org/compress/life_n_the_undergrowth/formats=MPEG4&amp;file=/life_n_the_undergrowth.zip\" rel=\"ugc nofollow\">https://archive.org/compress/life_n_the_undergrowth/formats=MPEG4&amp;file=/life_n_the_undergrowth.zip</a></b> <br /><br /><br /><br /><b>You may download the ★ entire series - as MKV ★ all at once, HERE (3.0 GB): <a href=\"https://archive.org/compress/life_n_the_undergrowth/formats=MATROSKA&amp;file=/life_n_the_undergrowth.zip\" rel=\"ugc nofollow\">https://archive.org/compress/life_n_the_undergrowth/formats=MATROSKA&amp;file=/life_n_the_undergrowth.zip</a></b> <br /><br /><br /><br /><br /><br /><b><br />____________________________________________________________________________________<br /><a href=\"https://archive.org/download/metadata-repo/Fair%20Use%20Notice.pdf\" rel=\"ugc nofollow\">Copyright Disclaimer</a>:</b><br />Under Section 107 of the Copyright Act 1976,<br />allowance is made for \"fair use\" for purposes such as criticism,<br />comment, news reporting, teaching, scholarship, and research. Fair use<br />is a use permitted by copyright statute that might otherwise be<br />infringing. Non-profit, educational or personal use tips the balance in<br />favor of fair use.<br /><br /><b>These videos are all to be used only for free, personal, educational purposes. No other use is authorized.<br />___________________________________________________________________________________<br /></b><br /><br /><b>Episode Descriptions:</b><br /><br /><blockquote class=\"templatequote\"><p>\"An eye from \nanother world; a smell-detector, investigating the path ahead. We don't \noften see a snail that way, and that's because we've only recently had \nthe tiny lenses and electronic cameras that we need to explore this \nminiature world. But when we meet its inhabitants face to face, we \nsuddenly realise that their behaviour can be just as meaningful to us as\n the behaviour of many animals more our own size.\"</p></blockquote><div class=\"templatequotecite\"><p style=\"padding-left:2.3em;\">—<span> </span>David Attenborough's opening narration</p></div>\n\n<table class=\"wikitable plainrowheaders wikiepisodetable\" style=\"width:100%;\"><tbody><tr style=\"color:#FFFFFF;text-align:center;\"><th scope=\"col\" style=\"background:#A62A00;width:5%;color:#FFFFFF;\"><abbr title=\"Number\">No.</abbr></th><th scope=\"col\" style=\"background:#A62A00;color:#FFFFFF;\">Title</th><th scope=\"col\" style=\"background:#A62A00;color:#FFFFFF;\">Original release date</th></tr><tr class=\"vevent module-episode-list-row\" style=\"text-align:center;background:inherit;color:inherit;\"><th scope=\"row\" rowspan=\"1\" style=\"text-align:center;\">1</th><td class=\"summary\" rowspan=\"1\" style=\"text-align:left;\">\"Invasion of the Land\"</td><td style=\"text-align:center;\">23<span> </span>November<span> </span>2005</td></tr><tr class=\"expand-child\"><td class=\"description\" colspan=\"4\" style=\"border-bottom:solid 3px #A62A00;\">\n<div class=\"shortSummaryText\" style=\"max-width:90vw;\">\nThe first episode tells how invertebrates became the first creatures of \nany kind to colonise dry land. Their forerunners were shelled and \nsegmented sea creatures that existed 400 million years ago. Some of them\n ventured out of the water to lay their eggs in safety, and Attenborough\n compares those first steps with today's mass spawning of <a href=\"https://en.wikipedia.org/wiki/Horseshoe_crab\" title=\"Horseshoe crab\" rel=\"ugc nofollow\">horseshoe crabs</a> off the Atlantic coast of North America. Some animals abandoned the oceans altogether when the land became green with <a href=\"https://en.wikipedia.org/wiki/Algae\" title=\"Algae\" rel=\"ugc nofollow\">algae</a>, <a href=\"https://en.wikipedia.org/wiki/Moss\" title=\"Moss\" rel=\"ugc nofollow\">mosses</a> and <a href=\"https://en.wikipedia.org/wiki/Marchantiophyta\" title=\"Marchantiophyta\" class=\"mw-redirect\" rel=\"ugc nofollow\">liverworts</a>. The earliest ground-dwellers were <a href=\"https://en.wikipedia.org/wiki/Millipede\" title=\"Millipede\" rel=\"ugc nofollow\">millipedes</a>, which were quickly followed by other species. <a href=\"https://en.wikipedia.org/wiki/Springtail\" title=\"Springtail\" rel=\"ugc nofollow\">Springtails</a> are shown to be smaller than the head of a pin and, for their size, can jump immense heights. The <a href=\"https://en.wikipedia.org/wiki/Velvet_worm\" title=\"Velvet worm\" class=\"mw-redirect\" rel=\"ugc nofollow\">velvet worm</a>\n hunts nocturnally and has scarcely changed over millennia, while the \ngiant centipede (possibly a kind of Scolopendromorpha) can kill \ninstantly and is shown hunting bats in <a href=\"https://en.wikipedia.org/wiki/Venezuela\" title=\"Venezuela\" rel=\"ugc nofollow\">Venezuela</a>. Mating habits are explored, including the unusual ritual of <a href=\"https://en.wikipedia.org/wiki/Great_Grey_Slug\" title=\"Great Grey Slug\" class=\"mw-redirect\" rel=\"ugc nofollow\">leopard slugs</a> and the meticulous nest maintenance of the <a href=\"https://en.wikipedia.org/wiki/Opiliones\" title=\"Opiliones\" rel=\"ugc nofollow\">harvestman</a>. The arrival of <a href=\"https://en.wikipedia.org/wiki/Earthworm\" title=\"Earthworm\" rel=\"ugc nofollow\">earthworms</a>\n was of great importance since they changed the nature of the soil, \nleading to a proliferation of plant life. Despite their aquatic \nancestry, many invertebrates, particularly those with no <a href=\"https://en.wikipedia.org/wiki/Exoskeleton\" title=\"Exoskeleton\" rel=\"ugc nofollow\">exoskeleton</a>, need a moist environment to keep themselves from drying out. Finally, a creature that has adapted to a <a href=\"https://en.wikipedia.org/wiki/Desert\" title=\"Desert\" rel=\"ugc nofollow\">desert</a> habitat, the <a href=\"https://en.wikipedia.org/wiki/Scorpion\" title=\"Scorpion\" rel=\"ugc nofollow\">scorpion</a>, is shown as it pursues its dangerous courting dance, followed by the birth of up to fifty individuals.</div></td></tr>\n<tr class=\"vevent module-episode-list-row\" style=\"text-align:center;background:inherit;color:inherit;\"><th scope=\"row\" rowspan=\"1\" style=\"text-align:center;\">2</th><td class=\"summary\" rowspan=\"1\" style=\"text-align:left;\">\"Taking to the Air\"</td><td style=\"text-align:center;\">30<span> </span>November<span> </span>2005</td></tr><tr class=\"expand-child\"><td class=\"description\" colspan=\"4\" style=\"border-bottom:solid 3px #A62A00;\">\n<div class=\"shortSummaryText\" style=\"max-width:90vw;\">\nThe next program deals with flying insects. It begins in Central Europe, where the <a href=\"https://en.wikipedia.org/wiki/K%C3%B6r%C3%B6s_River\" title=\"Körös River\" class=\"mw-redirect\" rel=\"ugc nofollow\">Körös River</a> plays host to millions of giant mayflies as they rise from their <a href=\"https://en.wikipedia.org/wiki/Larva\" title=\"Larva\" rel=\"ugc nofollow\">larval</a> skins to mate. – the climax of their lives. Mayflies and <a href=\"https://en.wikipedia.org/wiki/Dragonfly\" title=\"Dragonfly\" rel=\"ugc nofollow\">dragonflies</a> were among the first to take to the air about 320 million years ago, and <a href=\"https://en.wikipedia.org/wiki/Fossil\" title=\"Fossil\" rel=\"ugc nofollow\">fossils</a> reveal that some were similar in size to a <a href=\"https://en.wikipedia.org/wiki/Gull\" title=\"Gull\" rel=\"ugc nofollow\">seagull</a>. <a href=\"https://en.wikipedia.org/wiki/Damselfly\" title=\"Damselfly\" rel=\"ugc nofollow\">Damselflies</a> are also looked at in detail. One species, the rare <a href=\"https://en.wikipedia.org/wiki/Cascade_damselfly\" title=\"Cascade damselfly\" class=\"mw-redirect\" rel=\"ugc nofollow\">cascade damselfly</a>, inhabits waterfalls, while another, the <a href=\"https://en.wikipedia.org/wiki/Helicopter_damselfly\" title=\"Helicopter damselfly\" class=\"mw-redirect\" rel=\"ugc nofollow\">helicopter damselfly</a>, lives away from water (unlike all the others in its group) and is also the biggest. Several types of <a href=\"https://en.wikipedia.org/wiki/Butterfly\" title=\"Butterfly\" rel=\"ugc nofollow\">butterfly</a>\n are shown, but all have common habits, and Attenborough describes their\n physiology. Together with moths, they possess the largest wings, and \nthis surface area gives ample opportunity to display for partners or \nwarn off predators. In cold weather, <a href=\"https://en.wikipedia.org/wiki/Bumblebee\" title=\"Bumblebee\" rel=\"ugc nofollow\">bumblebees</a>\n must warm themselves to prepare for flight: they 'disable' their wings,\n enabling them to exercise their muscles without taking off. The \nvestigial rear wings of <a href=\"https://en.wikipedia.org/wiki/Fly\" title=\"Fly\" rel=\"ugc nofollow\">flies</a> and <a href=\"https://en.wikipedia.org/wiki/Crane_fly\" title=\"Crane fly\" rel=\"ugc nofollow\">crane flies</a> are used for navigation, and arguably the most accomplished insect aviator is the <a href=\"https://en.wikipedia.org/wiki/Hoverfly\" title=\"Hoverfly\" rel=\"ugc nofollow\">hoverfly</a>, which makes continuous adjustments while in the air to remain stationary. <a href=\"https://en.wikipedia.org/wiki/Beetle\" title=\"Beetle\" rel=\"ugc nofollow\">Beetles</a> that are capable of flight have to keep their wings below covers, and a specimen of the largest, the <a href=\"https://en.wikipedia.org/wiki/Titan_beetle\" title=\"Titan beetle\" rel=\"ugc nofollow\">titan beetle</a>,\n is shown. Attenborough attempts to entice a male cicada, only to have \nit land on his ear (causing laughter from the camera team).</div></td></tr>\n<tr class=\"vevent module-episode-list-row\" style=\"text-align:center;background:inherit;color:inherit;\"><th scope=\"row\" rowspan=\"1\" style=\"text-align:center;\">3</th><td class=\"summary\" rowspan=\"1\" style=\"text-align:left;\">\"The Silk Spinners\"</td><td style=\"text-align:center;\">7<span> </span>December<span> </span>2005</td></tr><tr class=\"expand-child\"><td class=\"description\" colspan=\"4\" style=\"border-bottom:solid 3px #A62A00;\">\n<div class=\"shortSummaryText\" style=\"max-width:90vw;\">\nThe third installment examines the <a href=\"https://en.wikipedia.org/wiki/Spider\" title=\"Spider\" rel=\"ugc nofollow\">spiders</a> and others that produce <a href=\"https://en.wikipedia.org/wiki/Spider_silk\" title=\"Spider silk\" rel=\"ugc nofollow\">silk</a>. Attenborough visits New Zealand's <a href=\"https://en.wikipedia.org/wiki/Waitomo_Caves\" title=\"Waitomo Caves\" class=\"mw-redirect\" rel=\"ugc nofollow\">Waitomo Caves</a>, which are inhabited by <a href=\"https://en.wikipedia.org/wiki/Arachnocampa\" title=\"Arachnocampa\" rel=\"ugc nofollow\">fungus gnats</a>\n whose illuminated larvae sit atop glistening, beaded filaments to lure \ntheir prey. The ability to spin silk developed early in the \ninvertebrates' history, being first used as an adhesive. The female <a href=\"https://en.wikipedia.org/wiki/Lacewing\" title=\"Lacewing\" class=\"mw-redirect\" rel=\"ugc nofollow\">lacewing</a>\n still applies it in this way, to suspend its eggs from plant stems. \nSpiders first employed it as a sensitive trip line to detect movement, \nand Attenborough illustrates this by encouraging a <a href=\"https://en.wikipedia.org/wiki/Trapdoor_spider\" title=\"Trapdoor spider\" rel=\"ugc nofollow\">trapdoor spider</a>. The speed with which it appears causes the presenter to jump in surprise. The <a href=\"https://en.wikipedia.org/wiki/Spider_web\" title=\"Spider web\" rel=\"ugc nofollow\">webs</a> spun by <a href=\"https://en.wikipedia.org/wiki/Orb-weaver_spider\" title=\"Orb-weaver spider\" rel=\"ugc nofollow\">orb-weavers</a> are complex and can comprise up to 60 meters of silk and 3,000 separate attachments. A <a href=\"https://en.wikipedia.org/wiki/Time-lapse\" title=\"Time-lapse\" class=\"mw-redirect\" rel=\"ugc nofollow\">time-lapse</a> sequence reveals their intricate construction. The largest are made by <i><a href=\"https://en.wikipedia.org/wiki/Golden_silk_orb-weaver\" title=\"Golden silk orb-weaver\" class=\"mw-redirect\" rel=\"ugc nofollow\">Nephila</a></i> and can be several meters across. The venomous <a href=\"https://en.wikipedia.org/wiki/Redback_spider\" title=\"Redback spider\" rel=\"ugc nofollow\">redback</a> spins three-dimensionally, and fixes vertical lines that suspend its unlucky meals in mid-air. Meanwhile, a <a href=\"https://en.wikipedia.org/wiki/Bolas_spider\" title=\"Bolas spider\" rel=\"ugc nofollow\">bolas spider</a> swings a length of silk with a sticky blob on the end, with which to snare passing moths. <a title=\"Argiope (spider)\" rel=\"ugc nofollow\">Argiope</a>\n exemplifies the dangers of mating that are faced by some male spiders: \nunless they are careful, they can be consumed by the females. The \ncourtship of the wolf spider, though less risky, is one of the more \nelaborate. Its nesting habits are discussed, along with the eventual \nbirth of its young, which cling to their mother's back.</div></td></tr>\n<tr class=\"vevent module-episode-list-row\" style=\"text-align:center;background:inherit;color:inherit;\"><th scope=\"row\" rowspan=\"1\" style=\"text-align:center;\">4</th><td class=\"summary\" rowspan=\"1\" style=\"text-align:left;\">\"Intimate Relations\"</td><td style=\"text-align:center;\">14<span> </span>December<span> </span>2005</td></tr><tr class=\"expand-child\"><td class=\"description\" colspan=\"4\" style=\"border-bottom:solid 3px #A62A00;\">\n<div class=\"shortSummaryText\" style=\"max-width:90vw;\">\nThe penultimate episode focuses on the relationships between invertebrates and plants or other animals. It begins with <a href=\"https://en.wikipedia.org/wiki/Ant\" title=\"Ant\" rel=\"ugc nofollow\">ants</a> and <a href=\"https://en.wikipedia.org/wiki/Aphid\" title=\"Aphid\" rel=\"ugc nofollow\">aphids</a>: the former 'herd' the latter and protect them in return for secreted <a title=\"Honeydew (secretion)\" class=\"mw-redirect\" rel=\"ugc nofollow\">honeydew</a>. The activities of <a href=\"https://en.wikipedia.org/wiki/Gall-inducing_insect\" title=\"Gall-inducing insect\" rel=\"ugc nofollow\">gall-inducing insects</a> are described, using the example of the <a href=\"https://en.wikipedia.org/wiki/Oak\" title=\"Oak\" rel=\"ugc nofollow\">oak</a> tree. Many plants recruit insects to aid <a href=\"https://en.wikipedia.org/wiki/Pollination\" title=\"Pollination\" rel=\"ugc nofollow\">pollination</a>, offering <a href=\"https://en.wikipedia.org/wiki/Nectar\" title=\"Nectar\" rel=\"ugc nofollow\">nectar</a> for doing so, and some predators have adopted <a href=\"https://en.wikipedia.org/wiki/Camouflage\" title=\"Camouflage\" rel=\"ugc nofollow\">camouflage</a> to take advantage of this, such as the <a href=\"https://en.wikipedia.org/wiki/Crab_spider\" title=\"Crab spider\" class=\"mw-redirect\" rel=\"ugc nofollow\">crab spider</a>. <a href=\"https://en.wikipedia.org/wiki/Phasmatodea\" title=\"Phasmatodea\" rel=\"ugc nofollow\">Stick insects</a> rely on ants to hide their eggs underground for them in safety. In the <a href=\"https://en.wikipedia.org/wiki/California\" title=\"California\" rel=\"ugc nofollow\">Californian</a> desert, the <a href=\"https://en.wikipedia.org/wiki/Blister_beetle\" title=\"Blister beetle\" rel=\"ugc nofollow\">blister beetle</a>'s larvae congregate on a stem and, by releasing a <a href=\"https://en.wikipedia.org/wiki/Pheromone\" title=\"Pheromone\" rel=\"ugc nofollow\">pheromone</a>, attract a male <a href=\"https://en.wikipedia.org/wiki/Digger_bee\" title=\"Digger bee\" class=\"mw-redirect\" rel=\"ugc nofollow\">digger bee</a>\n on the lookout for a female. They climb aboard their visitor and \neventually transfer to its mate, which will in turn unwittingly deposit \nthem in its nest – providing sustenance. An <a href=\"https://en.wikipedia.org/wiki/Leucauge_venusta\" title=\"Leucauge venusta\" rel=\"ugc nofollow\">orchard spider</a> is shown enduring a <a href=\"https://en.wikipedia.org/wiki/Parasitism\" title=\"Parasitism\" rel=\"ugc nofollow\">parasitic</a> <a href=\"https://en.wikipedia.org/wiki/Wasp\" title=\"Wasp\" rel=\"ugc nofollow\">wasp</a> grub, which injects its host with a <a href=\"https://en.wikipedia.org/wiki/Hormone\" title=\"Hormone\" rel=\"ugc nofollow\">hormone</a>\n that deranges it and halts the spinning of webs. The grub then sucks \nthe liquid from the spider's body and uses the remaining silk to form \nits cocoon. Fairy wasps are so small that they can lay their eggs inside\n those of <a href=\"https://en.wikipedia.org/wiki/Water_beetle\" title=\"Water beetle\" rel=\"ugc nofollow\">water beetles</a> – and can even mate while inside them. The <a href=\"https://en.wikipedia.org/wiki/Tiger_beetle\" title=\"Tiger beetle\" rel=\"ugc nofollow\">tiger beetle</a> larva ambushes ants by plugging its burrow with its head and pouncing. However, this doesn't work with <i>Methocha</i>,\n an ant-like wasp, which avoids the jaws of the beetle larva, paralyses \nit with a sting, and lays its eggs on the host. After dragging the paralyzed larva deeper into the burrow, the entrance is carefully \nplugged and concealed. <a href=\"https://en.wikipedia.org/wiki/Ant\" title=\"Ant\" rel=\"ugc nofollow\">Ants</a> defend their colonies fiercely; however <a href=\"https://en.wikipedia.org/wiki/Alcon_blue\" title=\"Alcon blue\" class=\"mw-redirect\" rel=\"ugc nofollow\">Alcon blue</a>\n butterflies manage to get their young inside the ants' nests by giving \ntheir young a scent exactly like that of the ant larvae; as a result the\n caterpillars are treated as if they were in fact ant larvae. However, \nthis strategy is not flawless. <i><a title=\"Ichneumon (genus)\" rel=\"ugc nofollow\">Ichneumon</a></i>\n wasps break into the ant colonies and release chemicals that make the \nant guardians attack each other; the wasp then injects two of her eggs \ninto the butterfly caterpillars. However, the ants seem to save at least\n one caterpillar as one of the pupae is later shown hatching into an \nadult Alcon blue butterfly.</div></td></tr>\n<tr class=\"vevent module-episode-list-row\" style=\"text-align:center;background:inherit;color:inherit;\"><th scope=\"row\" rowspan=\"1\" style=\"text-align:center;\">5</th><td class=\"summary\" rowspan=\"1\" style=\"text-align:left;\">\"Supersocieties\"</td><td style=\"text-align:center;\">21<span> </span>December<span> </span>2005</td></tr><tr class=\"expand-child\"><td class=\"description\" colspan=\"4\" style=\"border-bottom:solid 3px #A62A00;\">\n<div class=\"shortSummaryText\" style=\"max-width:90vw;\">\n<div class=\"hatnote navigation-not-searchable\">See also: <a href=\"https://en.wikipedia.org/wiki/Superorganism\" title=\"Superorganism\" rel=\"ugc nofollow\">Superorganism</a></div>\n<p>The final program looks at the <a href=\"https://en.wikipedia.org/wiki/Superorganism\" title=\"Superorganism\" rel=\"ugc nofollow\">superorganisms</a> formed by bees, ants and <a href=\"https://en.wikipedia.org/wiki/Termite\" title=\"Termite\" rel=\"ugc nofollow\">termites</a>.\n Attenborough reveals that their colonies, whose individuals were once \nconsidered purely servile, are \"full of conflict, power struggles and \nmutinies.\" They evolved when such creatures moved away from a solitary \nexistence and started building nests side-by-side, which led to a \ncollective approach to caring for their young. There are about 20,000 \nspecies of bee, and a queen bumblebee is shown starting a new nest. As \nit grows, the inhabitants all help to maintain it and bring nectar and <a href=\"https://en.wikipedia.org/wiki/Pollen\" title=\"Pollen\" rel=\"ugc nofollow\">pollen</a>.\n However, anarchy erupts when the queen starts to destroy eggs laid by \nher workers: she is stung to death and the colony ends. Ants live in \nbigger societies, which can make them vulnerable, but Attenborough goads\n a nest of wood ants into demonstrating their defense: <a href=\"https://en.wikipedia.org/wiki/Formic_acid\" title=\"Formic acid\" rel=\"ugc nofollow\">formic acid</a>. In Australia, a nest in a <a href=\"https://en.wikipedia.org/wiki/Mangrove_swamp\" title=\"Mangrove swamp\" class=\"mw-redirect\" rel=\"ugc nofollow\">mangrove swamp</a> has to be continuously rearranged to escape the tides. Meanwhile, desert-dwelling <a href=\"https://en.wikipedia.org/wiki/Red_harvester_ant\" title=\"Red harvester ant\" rel=\"ugc nofollow\">harvester ants</a> block up nearby nests in an effort to maximize their food pickings. A <a title=\"Bivouac (ants)\" rel=\"ugc nofollow\">bivouac</a> of <a href=\"https://en.wikipedia.org/wiki/Army_ant\" title=\"Army ant\" rel=\"ugc nofollow\">army ants</a>\n is explored: they prove to be one of those most regimented organisms, \nwhere the action of each individual is for the good of the \nmillion-strong colony. Attenborough investigates magnetic termites, \nwhose slab-like mounds are all aligned to account for the movement of \nthe Sun. Finally, a full-scale battle between termites and matabele ants\n is depicted in close-up.</p>\n<span></span></div></td></tr></tbody></table>\n\n<blockquote class=\"templatequote\"><p>\"If we and the rest\n of the backboned animals were to disappear overnight, the rest of the \nworld would get on pretty well. But if [the invertebrates] were to \ndisappear, the land's ecosystems would collapse. The soil would lose its\n fertility. Many of the plants would no longer be pollinated. Lots of \nanimals, amphibians, reptiles, birds, mammals would have nothing to eat.\n And our fields and pastures would be covered with dung and carrion. \nThese small creatures are within a few inches of our feet, wherever we \ngo on land – but often, they're disregarded. We would do very well to \nremember them.\"</p></blockquote>—<span> </span>David Attenborough, in closing<br /><br /><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><br /></div><div><i>It took 49:45 to upload and create this page …</i><br /></div><div><br /></div><div><br /></div>",
+      "year": "2005",
+      "creator": "BBC",
+      "subject": "BBC Earth, Invertebrates, Nature, Subtitles, Book Available, MKV Video, Entire Series Download Link, All Episodes, Complete Series, Educational, Adult Learners, Sir David Attenborough, Documentary, Home School, Contributed by RatterFat Video",
+      "collection": "lost-telecourses, culturalandacademicfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/life_n_the_undergrowth",
+      "thumbnail": "https://archive.org/services/img/life_n_the_undergrowth",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "05 Supersocieties.mp4",
+          "format": "MPEG4",
+          "size": 700614559,
+          "url": "https://archive.org/download/life_n_the_undergrowth/05%20Supersocieties.mp4"
+        },
+        {
+          "name": "02 Taking to the Air.mp4",
+          "format": "MPEG4",
+          "size": 627527813,
+          "url": "https://archive.org/download/life_n_the_undergrowth/02%20Taking%20to%20the%20Air.mp4"
+        },
+        {
+          "name": "04 Intimate Relations.mp4",
+          "format": "MPEG4",
+          "size": 570955430,
+          "url": "https://archive.org/download/life_n_the_undergrowth/04%20Intimate%20Relations.mp4"
+        },
+        {
+          "name": "01 Invasion of the Land.mp4",
+          "format": "MPEG4",
+          "size": 558137629,
+          "url": "https://archive.org/download/life_n_the_undergrowth/01%20Invasion%20of%20the%20Land.mp4"
+        },
+        {
+          "name": "03 The Silk Spinners.mp4",
+          "format": "MPEG4",
+          "size": 536578775,
+          "url": "https://archive.org/download/life_n_the_undergrowth/03%20The%20Silk%20Spinners.mp4"
+        },
+        {
+          "name": "06 Bonus - Interview with Mike Salisbury.mp4",
+          "format": "MPEG4",
+          "size": 243028209,
+          "url": "https://archive.org/download/life_n_the_undergrowth/06%20Bonus%20-%20Interview%20with%20Mike%20Salisbury.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/life_n_the_undergrowth/05%20Supersocieties.mp4",
+      "validatedAt": "2026-12-09T21:05:17.870155+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -109956,6 +110028,44 @@
       ],
       "playbackUrl": "https://archive.org/download/documenting.-deutschland.-completed.-version.-10.10.2022/Documenting.Deutschland.Completed.Version.10.10.2022.ia.mp4",
       "validatedAt": "2026-10-20T16:34:06.234003+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "doraemon-1990",
+      "title": "Doraemon: Nobita and the Animal Planet (1990) [DVD Preservation Edition]",
+      "description": "This item contains Doraemon: Nobita and the Animal Planet (1990). The story follows Doraemon and his friends as they discover a hidden world inhabited by intelligent animals living in harmony with nature. As conflict arises between civilizations, the group becomes involved in a mission to preserve peace and understanding. The film is notable for its environmental themes and imaginative world-building.",
+      "year": "1990",
+      "creator": "Fujiko F. Fujio",
+      "subject": "Doraemon;Animal Planet;Animal Civilization;Environmental Theme;Nature Adventure;Science Fiction;Anime Film;Japanese Animation;Fujiko F. Fujio;Classic Doraemon",
+      "collection": "dvdtray_inbox, dvdtray",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/doraemon-1990",
+      "thumbnail": "https://archive.org/services/img/doraemon-1990",
+      "category": "historia",
+      "files": [
+        {
+          "name": "11 1990 DVD Nobita and the Animal Planet3.mp4",
+          "format": "h.264",
+          "size": 620440246,
+          "url": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet3.mp4"
+        },
+        {
+          "name": "11 1990 DVD Nobita and the Animal Planet.mp4",
+          "format": "h.264",
+          "size": 617329416,
+          "url": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet.mp4"
+        },
+        {
+          "name": "11 1990 DVD Nobita and the Animal Planet2.mp4",
+          "format": "h.264",
+          "size": 6173729,
+          "url": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet2.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet3.mp4",
+      "validatedAt": "2026-12-09T21:05:24.210289+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -156845,6 +156955,45 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "SteptoeAndSon1x03",
+      "title": "Steptoe and Son - 1x03 - The Economist",
+      "description": "Harold tries to teach Albert about the economics of running a business. \nUsing his new-found knowledge of bulk buying, he then ends up buying \n4000 sets of false teeth for £40, hoping to make a killing. Harold puts \nan advert in The Times, but when they don't sell, He takes their last \n£10 and tries again, this time bringing home 400 World War 2 gas masks. <br />",
+      "year": "1962",
+      "creator": "BBC",
+      "subject": "classic tv, sitcom, bbc, funny, steptoe and son, sanford and son, steptoe, humor, humour",
+      "collection": "classic_tv_1960s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x03",
+      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x03",
+      "category": "series",
+      "files": [
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.mp4",
+          "format": "h.264",
+          "size": 177631149,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4"
+        },
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.ogv",
+          "format": "Ogg Video",
+          "size": 127462062,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.ogv"
+        },
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.avi",
+          "format": "Cinepack",
+          "size": 91518762,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.avi"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-10-21T19:39:23.651847+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "SteptoeAndSon1x04",
       "title": "Steptoe and Son - 1x04 - The Diploma",
       "description": "Harold decides to get out of the rag and bone trade, and get a diploma \nin TV repair, only for Albert to prove that he knows more about it than \nHarold. <br />",
@@ -162266,31 +162415,31 @@
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 570,
+      "count": 571,
       "path": "catalog/desenhos.json"
     },
     {
       "key": "series",
       "title": "Séries",
-      "count": 470,
+      "count": 471,
       "path": "catalog/series.json"
     },
     {
       "key": "documentarios",
       "title": "Documentários",
-      "count": 392,
+      "count": 394,
       "path": "catalog/documentarios.json"
     },
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 381,
+      "count": 380,
       "path": "catalog/comedia.json"
     },
     {
       "key": "historia",
       "title": "História",
-      "count": 427,
+      "count": 428,
       "path": "catalog/historia.json"
     },
     {

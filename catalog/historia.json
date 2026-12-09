@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
-  "count": 427,
+  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
+  "count": 428,
   "items": [
     {
       "identifier": "32892WingsToGuatemala",
@@ -4148,6 +4148,44 @@
       ],
       "playbackUrl": "https://archive.org/download/documenting.-deutschland.-completed.-version.-10.10.2022/Documenting.Deutschland.Completed.Version.10.10.2022.ia.mp4",
       "validatedAt": "2026-10-20T16:34:06.234003+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "doraemon-1990",
+      "title": "Doraemon: Nobita and the Animal Planet (1990) [DVD Preservation Edition]",
+      "description": "This item contains Doraemon: Nobita and the Animal Planet (1990). The story follows Doraemon and his friends as they discover a hidden world inhabited by intelligent animals living in harmony with nature. As conflict arises between civilizations, the group becomes involved in a mission to preserve peace and understanding. The film is notable for its environmental themes and imaginative world-building.",
+      "year": "1990",
+      "creator": "Fujiko F. Fujio",
+      "subject": "Doraemon;Animal Planet;Animal Civilization;Environmental Theme;Nature Adventure;Science Fiction;Anime Film;Japanese Animation;Fujiko F. Fujio;Classic Doraemon",
+      "collection": "dvdtray_inbox, dvdtray",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/doraemon-1990",
+      "thumbnail": "https://archive.org/services/img/doraemon-1990",
+      "category": "historia",
+      "files": [
+        {
+          "name": "11 1990 DVD Nobita and the Animal Planet3.mp4",
+          "format": "h.264",
+          "size": 620440246,
+          "url": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet3.mp4"
+        },
+        {
+          "name": "11 1990 DVD Nobita and the Animal Planet.mp4",
+          "format": "h.264",
+          "size": 617329416,
+          "url": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet.mp4"
+        },
+        {
+          "name": "11 1990 DVD Nobita and the Animal Planet2.mp4",
+          "format": "h.264",
+          "size": 6173729,
+          "url": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet2.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/doraemon-1990/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet3.mp4",
+      "validatedAt": "2026-12-09T21:05:24.210289+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
-  "count": 570,
+  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
+  "count": 571,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -25415,6 +25415,39 @@
       ],
       "playbackUrl": "https://archive.org/download/vhs-tape-december-2004-cartoon-network-grandma-got-run-over-by-a-reindeer-disney/VHS%20Tape%20-%20December%202004%20-%20Cartoon%20Network%20-%20Grandma%20Got%20Run%20Over%20by%20a%20Reindeer%20-%20Disney%20Channel%20-%20Mickey%27s%20Once%20Upon%20a%20Christmas.ia.mp4",
       "validatedAt": "2026-10-20T16:20:08.249766+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim",
+      "title": "VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim",
+      "description": "<div><b>VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim</b></div><div><br /></div><div><i>Commercials</i></div><div><i>Length: 4:07:35</i></div><div><i>Video Size: 720x480</i></div><div><br /></div><div>Starts out with a TMBG clip that is not complete and then you get nearly 4 hours of the Cartoon Network and Adult Swim.</div><br /><img src=\"https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim-small.jpg\" style=\"height:auto;\" alt=\"VHS%20Tape%20-%20TSS%20They%20Might%20Be\" />",
+      "year": "",
+      "creator": "",
+      "subject": "vhs, vhs tape, vhs recording, tmbg, they might be giants, adult swim, cartoons, animation, cartoon network",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim",
+      "thumbnail": "https://archive.org/services/img/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim.ia.mp4",
+          "format": "h.264 IA",
+          "size": 16651969644,
+          "url": "https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim.ia.mp4"
+        },
+        {
+          "name": "VHS Tape - TSS They Might Be Giants 09-09-2002, Adult Swim.mp4",
+          "format": "MPEG4",
+          "size": 16651969644,
+          "url": "https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/vhs-tape-tss-they-might-be-giants-09-09-2002-adult-swim/VHS%20Tape%20-%20TSS%20They%20Might%20Be%20Giants%2009-09-2002%2C%20Adult%20Swim.ia.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-09T21:04:48.312242+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

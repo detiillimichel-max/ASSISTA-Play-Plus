@@ -1,8 +1,8 @@
 {
   "category": "comedia",
   "title": "Comédia",
-  "updatedAt": "2026-12-08T18:37:18.067300+00:00",
-  "count": 381,
+  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
+  "count": 380,
   "items": [
     {
       "identifier": "2A.M.InTheSubway1905",
@@ -11776,45 +11776,6 @@
       ],
       "playbackUrl": "https://archive.org/download/steamboat-willie_1928/steamboat-willie_1928.mp4",
       "validatedAt": "2026-10-21T19:41:15.374561+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
-      "identifier": "SteptoeAndSon1x03",
-      "title": "Steptoe and Son - 1x03 - The Economist",
-      "description": "Harold tries to teach Albert about the economics of running a business. \nUsing his new-found knowledge of bulk buying, he then ends up buying \n4000 sets of false teeth for £40, hoping to make a killing. Harold puts \nan advert in The Times, but when they don't sell, He takes their last \n£10 and tries again, this time bringing home 400 World War 2 gas masks. <br />",
-      "year": "1962",
-      "creator": "BBC",
-      "subject": "classic tv, sitcom, bbc, funny, steptoe and son, sanford and son, steptoe, humor, humour",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x03",
-      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x03",
-      "category": "comedia",
-      "files": [
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.mp4",
-          "format": "h.264",
-          "size": 177631149,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4"
-        },
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.ogv",
-          "format": "Ogg Video",
-          "size": 127462062,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.ogv"
-        },
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.avi",
-          "format": "Cinepack",
-          "size": 91518762,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.avi"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-21T19:39:23.651847+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
