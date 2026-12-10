@@ -1,8 +1,8 @@
 {
   "category": "comedia",
   "title": "Comédia",
-  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
-  "count": 380,
+  "updatedAt": "2026-12-10T22:54:02.813149+00:00",
+  "count": 383,
   "items": [
     {
       "identifier": "2A.M.InTheSubway1905",
@@ -2908,6 +2908,38 @@
       ],
       "playbackUrl": "https://archive.org/download/caligulas-hot-nights-1977/Caligula%27s%20Hot%20Nights%20-%201977.mp4",
       "validatedAt": "2026-10-21T19:41:26.141252+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "candy1968hdchristianmarquandmoviehdmpgun.com",
+      "title": "Candy ( 1968) [ HD]",
+      "description": "Ringo Starr movie from 1968. Directed by Christian Marquand. Starring Ringo Starr, Marlon Brando, Richard Burton, Charles Aznavour, James Coburn, John Astin and Ewa Aulin as Candy Christian. Adapted from the 1958 novel of the same name written by Terry Southern and Mason Hoffenberg.",
+      "year": "1968",
+      "creator": "Christian Marquand",
+      "subject": "beatles, ringo starr, 1968, movies, retro cinema, marlon brando, comedy, counterculture",
+      "collection": "Comedy_Films, feature_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/candy1968hdchristianmarquandmoviehdmpgun.com",
+      "thumbnail": "https://archive.org/services/img/candy1968hdchristianmarquandmoviehdmpgun.com",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Candy (1968) [HD] - Christian Marquand movie HD [Mpgun.com].mp4",
+          "format": "MPEG4",
+          "size": 1630931436,
+          "url": "https://archive.org/download/candy1968hdchristianmarquandmoviehdmpgun.com/Candy%20%281968%29%20%5BHD%5D%20-%20Christian%20Marquand%20movie%20HD%20%5BMpgun.com%5D.mp4"
+        },
+        {
+          "name": "Candy (1968) [HD] - Christian Marquand movie HD [Mpgun.com].ogv",
+          "format": "Ogg Video",
+          "size": 552601774,
+          "url": "https://archive.org/download/candy1968hdchristianmarquandmoviehdmpgun.com/Candy%20%281968%29%20%5BHD%5D%20-%20Christian%20Marquand%20movie%20HD%20%5BMpgun.com%5D.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/candy1968hdchristianmarquandmoviehdmpgun.com/Candy%20%281968%29%20%5BHD%5D%20-%20Christian%20Marquand%20movie%20HD%20%5BMpgun.com%5D.mp4",
+      "validatedAt": "2026-12-10T22:50:18.113164+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -6313,6 +6345,74 @@
       "playbackUrl": "https://archive.org/download/jbvo-episodes_202405/JBVO%20S1E25%20-%20Hour%20Special.mp4",
       "licenseurl": "https://creativecommons.org/licenses/by-nc/4.0/",
       "validatedAt": "2026-10-21T19:41:09.308983+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "jimhensontheearlyyears",
+      "title": "Jim Henson - The Early Years",
+      "description": "In the days before the iconic breakout of <i>Sesame Street</i>, Jim Henson was an experimental jack of all trades - puppeteer, comedian, designer, actor, Oscar-nominated filmmaker, singer - who used his gifts for legitimately thousands of hours of content. <div><br /></div><div>Honing numerous characters, themes and even verbatim sketches for later projects, Henson's genius was apparent even from these early works - his understanding of television, filmmaking, puppetry and character being put to great use. Included here is a variety of different content, such as:</div><div><br /></div><div><ul><li>The surviving episodes of <i>Sam and Friends</i>, his landmark first series</li><li>Appearances on television shows, such as <i>The Ed Sullivan Show </i>and <i>The Jimmy Dean Show</i> with Rowlf</li><li>Numerous commercials spanning around a decade of work in advertising</li><li>Experimental shorts and side projects, including the Oscar-nominated <i>Time Piece </i>and the Beckett-esque <i>The Cube.</i></li><li>TV specials and pilots featuring early versions of famed Muppet characters, like Kermit the Frog</li></ul><div>Jim Henson was one of the greatest minds to ever grace the small screen, and these early works showcase both the talents he had at the time and the successful future yet to come.</div></div>",
+      "year": "1954",
+      "creator": "Jim Henson",
+      "subject": "jim henson, henson, muppets, muppet, puppetry, puppets, kermit, sam and friends, wilkins, commercials, short films, films, comedy, humor, frank oz, jerry juhl, sketch, rare, early, kermit the frog, ed sullivan, la choy, dragon",
+      "collection": "classic_tv_commercials, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/jimhensontheearlyyears",
+      "thumbnail": "https://archive.org/services/img/jimhensontheearlyyears",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Hey Cinderella.mp4",
+          "format": "MPEG4",
+          "size": 4169916285,
+          "url": "https://archive.org/download/jimhensontheearlyyears/Hey%20Cinderella.mp4"
+        },
+        {
+          "name": "The Great Santa Claus Switch.mp4",
+          "format": "MPEG4",
+          "size": 2660279483,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Great%20Santa%20Claus%20Switch.mp4"
+        },
+        {
+          "name": "Tales of Tinkerdee.mp4",
+          "format": "MPEG4",
+          "size": 2071512499,
+          "url": "https://archive.org/download/jimhensontheearlyyears/Tales%20of%20Tinkerdee.mp4"
+        },
+        {
+          "name": "sam & friends complete.mp4",
+          "format": "MPEG4",
+          "size": 1515650105,
+          "url": "https://archive.org/download/jimhensontheearlyyears/sam%20%26%20friends%20complete.mp4"
+        },
+        {
+          "name": "Wilkins & Wontkins_1.mp4",
+          "format": "MPEG4",
+          "size": 1057091270,
+          "url": "https://archive.org/download/jimhensontheearlyyears/Wilkins%20%26%20Wontkins_1.mp4"
+        },
+        {
+          "name": "The Jimmy Dean Show_ Guests George Jones Gene Pitney.mp4",
+          "format": "MPEG4",
+          "size": 601995472,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Jimmy%20Dean%20Show_%20Guests%20George%20Jones%20Gene%20Pitney.mp4"
+        },
+        {
+          "name": "The Jimmy Dean Show Episode 123 Aired 03-05-1964 Dorthy Collins and Hank Williams Jr.mp4",
+          "format": "MPEG4",
+          "size": 563589609,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Jimmy%20Dean%20Show%20Episode%20123%20Aired%2003-05-1964%20Dorthy%20Collins%20and%20Hank%20Williams%20Jr.mp4"
+        },
+        {
+          "name": "The Jimmy Dean Show  Johnny Tilltson and Homer and Jethero.mp4",
+          "format": "MPEG4",
+          "size": 541425102,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Jimmy%20Dean%20Show%20%20Johnny%20Tilltson%20and%20Homer%20and%20Jethero.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/jimhensontheearlyyears/Hey%20Cinderella.mp4",
+      "validatedAt": "2026-12-10T22:50:17.510728+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -11776,6 +11876,45 @@
       ],
       "playbackUrl": "https://archive.org/download/steamboat-willie_1928/steamboat-willie_1928.mp4",
       "validatedAt": "2026-10-21T19:41:15.374561+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "SteptoeAndSon1x03",
+      "title": "Steptoe and Son - 1x03 - The Economist",
+      "description": "Harold tries to teach Albert about the economics of running a business. \nUsing his new-found knowledge of bulk buying, he then ends up buying \n4000 sets of false teeth for £40, hoping to make a killing. Harold puts \nan advert in The Times, but when they don't sell, He takes their last \n£10 and tries again, this time bringing home 400 World War 2 gas masks. <br />",
+      "year": "1962",
+      "creator": "BBC",
+      "subject": "classic tv, sitcom, bbc, funny, steptoe and son, sanford and son, steptoe, humor, humour",
+      "collection": "classic_tv_1960s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x03",
+      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x03",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.mp4",
+          "format": "h.264",
+          "size": 177631149,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4"
+        },
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.ogv",
+          "format": "Ogg Video",
+          "size": 127462062,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.ogv"
+        },
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.avi",
+          "format": "Cinepack",
+          "size": 91518762,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.avi"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-10-21T19:39:23.651847+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

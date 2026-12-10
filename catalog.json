@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
+  "updatedAt": "2026-12-10T22:54:02.813149+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 115,
+  "metadataChecksThisRun": 121,
   "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 3
+      "requestErrors": 4
     },
     "prelinger": {
       "requests": 1,
@@ -308,6 +308,10 @@
           {
             "type": "request",
             "error": "The read operation timed out"
+          },
+          {
+            "type": "request",
+            "error": "The read operation timed out"
           }
         ]
       }
@@ -317,7 +321,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3854,
+  "count": 3865,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -17814,6 +17818,75 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition",
+      "title": "Spacewalking_in_Ultra_High_Definition",
+      "description": "<p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Ever wonder what the spacewalker sees while you’re looking at him or her?  Here’s your answer, courtesy of NASA astronaut Jack Fischer.  This Ultra High Definition clip shows Fischer outside the International Space Station during a spacewalk on Expedition 51 in May 2017, and the view from a small camera attached to his spacesuit at the same time. </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"color:rgb(31,73,125);\"> </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Music by Joakim Karud.</span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\"> </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">_______________________________________</span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">FOLLOW THE SPACE STATION!</span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\"> </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Twitter: <a href=\"https://mail01.ndc.nasa.gov/owa/redir.aspx?C=OfqAqqJZgVX11A7-E-l86TZLhaE1nelxbWIcfzDrQ1zUZiiQR9DUCA..&URL=https%3A%2F%2Ftwitter.com%2FSpace_Station\" style=\"color:rgb(149,79,114);\" rel=\"ugc nofollow\"><span>https://twitter.com/Space_Station</span></a></span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Facebook: <a href=\"https://mail01.ndc.nasa.gov/owa/redir.aspx?C=yskIE3mVrJ49qVY9tQ6455d-sMXwztg9Bm8aC1NPPr_UZiiQR9DUCA..&URL=https%3A%2F%2Fwww.facebook.com%2FISS\" style=\"color:rgb(149,79,114);\" rel=\"ugc nofollow\"><span>https://www.facebook.com/ISS</span></a></span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Instagram: <a href=\"https://mail01.ndc.nasa.gov/owa/redir.aspx?C=OL2pPbybhOBb75sPE1CA38Jv27_wh7Pdzg9-7svVqIrUZiiQR9DUCA..&URL=https%3A%2F%2Finstagram.com%2Fiss%2F\" style=\"color:rgb(149,79,114);\" rel=\"ugc nofollow\"><span>https://instagram.com/iss/</span></a></span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><span style=\"font-size:10pt;font-family:Verdana, sans-serif;color:rgb(12,20,188);\"> </span></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\"><br /></span></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><br /></p>",
+      "year": "2017",
+      "creator": "",
+      "subject": "NASA",
+      "collection": "jsc-pao-video-collection, nasa",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/jsc2017m000655_Spacewalking_in_Ultra_High_Definition",
+      "thumbnail": "https://archive.org/services/img/jsc2017m000655_Spacewalking_in_Ultra_High_Definition",
+      "category": "ciencia",
+      "files": [
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.mp4",
+          "format": "MPEG4",
+          "size": 202122572,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.mp4",
+          "format": "MPEG4",
+          "size": 151111905,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ia.mp4",
+          "format": "h.264 IA",
+          "size": 4453458,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ia.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MXF.mp4",
+          "format": "h.264",
+          "size": 3671402,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MXF.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mp4",
+          "format": "h.264",
+          "size": 3610244,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.ia.mp4",
+          "format": "h.264 IA",
+          "size": 3355510,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.ia.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mov",
+          "format": "QuickTime",
+          "size": 3046328365,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mov"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ogv",
+          "format": "Ogg Video",
+          "size": 3584823,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-10T22:52:06.918362+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:277042",
       "source": "pixabay",
       "source_id": "277042",
@@ -22941,6 +23014,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "candy1968hdchristianmarquandmoviehdmpgun.com",
+      "title": "Candy ( 1968) [ HD]",
+      "description": "Ringo Starr movie from 1968. Directed by Christian Marquand. Starring Ringo Starr, Marlon Brando, Richard Burton, Charles Aznavour, James Coburn, John Astin and Ewa Aulin as Candy Christian. Adapted from the 1958 novel of the same name written by Terry Southern and Mason Hoffenberg.",
+      "year": "1968",
+      "creator": "Christian Marquand",
+      "subject": "beatles, ringo starr, 1968, movies, retro cinema, marlon brando, comedy, counterculture",
+      "collection": "Comedy_Films, feature_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/candy1968hdchristianmarquandmoviehdmpgun.com",
+      "thumbnail": "https://archive.org/services/img/candy1968hdchristianmarquandmoviehdmpgun.com",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Candy (1968) [HD] - Christian Marquand movie HD [Mpgun.com].mp4",
+          "format": "MPEG4",
+          "size": 1630931436,
+          "url": "https://archive.org/download/candy1968hdchristianmarquandmoviehdmpgun.com/Candy%20%281968%29%20%5BHD%5D%20-%20Christian%20Marquand%20movie%20HD%20%5BMpgun.com%5D.mp4"
+        },
+        {
+          "name": "Candy (1968) [HD] - Christian Marquand movie HD [Mpgun.com].ogv",
+          "format": "Ogg Video",
+          "size": 552601774,
+          "url": "https://archive.org/download/candy1968hdchristianmarquandmoviehdmpgun.com/Candy%20%281968%29%20%5BHD%5D%20-%20Christian%20Marquand%20movie%20HD%20%5BMpgun.com%5D.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/candy1968hdchristianmarquandmoviehdmpgun.com/Candy%20%281968%29%20%5BHD%5D%20-%20Christian%20Marquand%20movie%20HD%20%5BMpgun.com%5D.mp4",
+      "validatedAt": "2026-12-10T22:50:18.113164+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Charade_1953",
       "title": "Charade",
       "description": "<a href=\"http://www.imdb.com/title/tt0045620/\" rel=\"ugc nofollow\">IMDb page</a>\n\nA trio of stories starring James and Pamela Mason.",
@@ -26342,6 +26447,74 @@
       "playbackUrl": "https://archive.org/download/jbvo-episodes_202405/JBVO%20S1E25%20-%20Hour%20Special.mp4",
       "licenseurl": "https://creativecommons.org/licenses/by-nc/4.0/",
       "validatedAt": "2026-10-21T19:41:09.308983+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "jimhensontheearlyyears",
+      "title": "Jim Henson - The Early Years",
+      "description": "In the days before the iconic breakout of <i>Sesame Street</i>, Jim Henson was an experimental jack of all trades - puppeteer, comedian, designer, actor, Oscar-nominated filmmaker, singer - who used his gifts for legitimately thousands of hours of content. <div><br /></div><div>Honing numerous characters, themes and even verbatim sketches for later projects, Henson's genius was apparent even from these early works - his understanding of television, filmmaking, puppetry and character being put to great use. Included here is a variety of different content, such as:</div><div><br /></div><div><ul><li>The surviving episodes of <i>Sam and Friends</i>, his landmark first series</li><li>Appearances on television shows, such as <i>The Ed Sullivan Show </i>and <i>The Jimmy Dean Show</i> with Rowlf</li><li>Numerous commercials spanning around a decade of work in advertising</li><li>Experimental shorts and side projects, including the Oscar-nominated <i>Time Piece </i>and the Beckett-esque <i>The Cube.</i></li><li>TV specials and pilots featuring early versions of famed Muppet characters, like Kermit the Frog</li></ul><div>Jim Henson was one of the greatest minds to ever grace the small screen, and these early works showcase both the talents he had at the time and the successful future yet to come.</div></div>",
+      "year": "1954",
+      "creator": "Jim Henson",
+      "subject": "jim henson, henson, muppets, muppet, puppetry, puppets, kermit, sam and friends, wilkins, commercials, short films, films, comedy, humor, frank oz, jerry juhl, sketch, rare, early, kermit the frog, ed sullivan, la choy, dragon",
+      "collection": "classic_tv_commercials, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/jimhensontheearlyyears",
+      "thumbnail": "https://archive.org/services/img/jimhensontheearlyyears",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Hey Cinderella.mp4",
+          "format": "MPEG4",
+          "size": 4169916285,
+          "url": "https://archive.org/download/jimhensontheearlyyears/Hey%20Cinderella.mp4"
+        },
+        {
+          "name": "The Great Santa Claus Switch.mp4",
+          "format": "MPEG4",
+          "size": 2660279483,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Great%20Santa%20Claus%20Switch.mp4"
+        },
+        {
+          "name": "Tales of Tinkerdee.mp4",
+          "format": "MPEG4",
+          "size": 2071512499,
+          "url": "https://archive.org/download/jimhensontheearlyyears/Tales%20of%20Tinkerdee.mp4"
+        },
+        {
+          "name": "sam & friends complete.mp4",
+          "format": "MPEG4",
+          "size": 1515650105,
+          "url": "https://archive.org/download/jimhensontheearlyyears/sam%20%26%20friends%20complete.mp4"
+        },
+        {
+          "name": "Wilkins & Wontkins_1.mp4",
+          "format": "MPEG4",
+          "size": 1057091270,
+          "url": "https://archive.org/download/jimhensontheearlyyears/Wilkins%20%26%20Wontkins_1.mp4"
+        },
+        {
+          "name": "The Jimmy Dean Show_ Guests George Jones Gene Pitney.mp4",
+          "format": "MPEG4",
+          "size": 601995472,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Jimmy%20Dean%20Show_%20Guests%20George%20Jones%20Gene%20Pitney.mp4"
+        },
+        {
+          "name": "The Jimmy Dean Show Episode 123 Aired 03-05-1964 Dorthy Collins and Hank Williams Jr.mp4",
+          "format": "MPEG4",
+          "size": 563589609,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Jimmy%20Dean%20Show%20Episode%20123%20Aired%2003-05-1964%20Dorthy%20Collins%20and%20Hank%20Williams%20Jr.mp4"
+        },
+        {
+          "name": "The Jimmy Dean Show  Johnny Tilltson and Homer and Jethero.mp4",
+          "format": "MPEG4",
+          "size": 541425102,
+          "url": "https://archive.org/download/jimhensontheearlyyears/The%20Jimmy%20Dean%20Show%20%20Johnny%20Tilltson%20and%20Homer%20and%20Jethero.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/jimhensontheearlyyears/Hey%20Cinderella.mp4",
+      "validatedAt": "2026-12-10T22:50:17.510728+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -31805,6 +31978,45 @@
       ],
       "playbackUrl": "https://archive.org/download/steamboat-willie_1928/steamboat-willie_1928.mp4",
       "validatedAt": "2026-10-21T19:41:15.374561+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "SteptoeAndSon1x03",
+      "title": "Steptoe and Son - 1x03 - The Economist",
+      "description": "Harold tries to teach Albert about the economics of running a business. \nUsing his new-found knowledge of bulk buying, he then ends up buying \n4000 sets of false teeth for £40, hoping to make a killing. Harold puts \nan advert in The Times, but when they don't sell, He takes their last \n£10 and tries again, this time bringing home 400 World War 2 gas masks. <br />",
+      "year": "1962",
+      "creator": "BBC",
+      "subject": "classic tv, sitcom, bbc, funny, steptoe and son, sanford and son, steptoe, humor, humour",
+      "collection": "classic_tv_1960s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x03",
+      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x03",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.mp4",
+          "format": "h.264",
+          "size": 177631149,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4"
+        },
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.ogv",
+          "format": "Ogg Video",
+          "size": 127462062,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.ogv"
+        },
+        {
+          "name": "Steptoe And Son_ S1E3 - The Economist.avi",
+          "format": "Cinepack",
+          "size": 91518762,
+          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.avi"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-10-21T19:39:23.651847+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -50230,6 +50442,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "jims.thanksgiving.marathon",
+      "title": "Jim's Thanksgiving Cartoon Marathon",
+      "description": "A collection of Thanksgiving Specials and cartoons!",
+      "year": "",
+      "creator": "",
+      "subject": "Thanksgiving, Cartoons",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/jims.thanksgiving.marathon",
+      "thumbnail": "https://archive.org/services/img/jims.thanksgiving.marathon",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1979 - Intergalactic Thanksgiving -or- Please Don't Eat the Planet.ia.mp4",
+          "format": "h.264 IA",
+          "size": 262719812,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1979%20-%20Intergalactic%20Thanksgiving%20-or-%20Please%20Don%27t%20Eat%20the%20Planet.ia.mp4"
+        },
+        {
+          "name": "1979 - Intergalactic Thanksgiving -or- Please Don't Eat the Planet.mp4",
+          "format": "MPEG4",
+          "size": 262719812,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1979%20-%20Intergalactic%20Thanksgiving%20-or-%20Please%20Don%27t%20Eat%20the%20Planet.mp4"
+        },
+        {
+          "name": "1985 - Bugs Bunny's Thanksgiving Diet with original commercials!.ia.mp4",
+          "format": "h.264 IA",
+          "size": 194809690,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1985%20-%20Bugs%20Bunny%27s%20Thanksgiving%20Diet%20with%20original%20commercials%21.ia.mp4"
+        },
+        {
+          "name": "1985 - Bugs Bunny's Thanksgiving Diet with original commercials!.mp4",
+          "format": "MPEG4",
+          "size": 194809690,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1985%20-%20Bugs%20Bunny%27s%20Thanksgiving%20Diet%20with%20original%20commercials%21.mp4"
+        },
+        {
+          "name": "1973 - A Charlie Brown Thanksgiving.mp4",
+          "format": "MPEG4",
+          "size": 192444412,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1973%20-%20A%20Charlie%20Brown%20Thanksgiving.mp4"
+        },
+        {
+          "name": "1970 - The Thanksgiving That Almost Wasn't.ia.mp4",
+          "format": "h.264 IA",
+          "size": 164411372,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1970%20-%20The%20Thanksgiving%20That%20Almost%20Wasn%27t.ia.mp4"
+        },
+        {
+          "name": "1970 - The Thanksgiving That Almost Wasn't.mp4",
+          "format": "MPEG4",
+          "size": 164411372,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1970%20-%20The%20Thanksgiving%20That%20Almost%20Wasn%27t.mp4"
+        },
+        {
+          "name": "1945 - Jerky Turkey.ia.mp4",
+          "format": "h.264 IA",
+          "size": 161251458,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1945%20-%20Jerky%20Turkey.ia.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/jims.thanksgiving.marathon/1979%20-%20Intergalactic%20Thanksgiving%20-or-%20Please%20Don%27t%20Eat%20the%20Planet.ia.mp4",
+      "validatedAt": "2026-12-10T22:49:54.558750+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "JoeGlowTheFirefly1941",
       "title": "Joe Glow The Firefly ( 1941)",
       "description": "CARTOONS<br />",
@@ -52940,6 +53220,39 @@
       ],
       "playbackUrl": "https://archive.org/download/now_youre_talking_1927/now_youre_talking_1927_512kb.mp4",
       "validatedAt": "2026-10-17T06:16:04.843558+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs",
+      "title": "NSPCC Children's T.V. Favourites: Volume 2 (1992, Full VHS)",
+      "description": "<div>Over 90 minutes of fun-packed entertainment with all your favourite characters on video. The best children's compilation ever!</div><div><br /></div><div>17 stories and songs including:</div><div>\"The Postman Pat Song\" (an animated excerpt from Postman Pat's ABC)</div><div>Thomas the Tank Engine &amp; Friends: Thomas and Gordon</div><div>Spider in the Bath</div><div>Junglies: Albert's Tooth</div><div>Pingu Delivers the Mail</div><div>Spot's Birthday Party</div><div>Huxley Pig Goes Flying</div><div>\"Rupert and the Pirates\" (an excerpt from The All-New Adventures of Rupert)</div><div>Paddington Bear Cleans Up</div><div>Mr. Men and Little Miss: Little Miss Trouble</div><div>Anytime Tales: Elmer (David McKee)</div><div>Nellie the Elephant Rescues Mrs. Maple's Moggy</div><div>Anytime Tales: I Want a Cat (Tony Ross)</div><div>Favourite Nursery Rhymes: \"Bow, Wow says the dog\", \"The Wheels on the Bus\" and \"A Frog He Would a Wooing Go\" (Excerpts taken from \"1, 2. Buckle My Shoe and Other favourite Rhymes)</div><div>Bump's Upside Down Friend</div><div>Rosie and Jim: School (Animated story excerpt)</div><div>\"A Day at the Seaside\" (an excerpt take from Grandpa)</div>",
+      "year": "1992",
+      "creator": "Abbey Home Entertainment and Tempo Video",
+      "subject": "children's shows, british cartoons, tv shows",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "detailsUrl": "https://archive.org/details/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs",
+      "thumbnail": "https://archive.org/services/img/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "NSPCC Children's T.V. Favourites - Volume 2 (1992, Full VHS).mp4",
+          "format": "MPEG4",
+          "size": 732271836,
+          "url": "https://archive.org/download/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs/NSPCC%20Children%27s%20T.V.%20Favourites%20-%20Volume%202%20%281992%2C%20Full%20VHS%29.mp4"
+        },
+        {
+          "name": "NSPCC Children's T.V. Favourites - Volume 2 (1992, Full VHS).ia.mp4",
+          "format": "h.264 IA",
+          "size": 600655768,
+          "url": "https://archive.org/download/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs/NSPCC%20Children%27s%20T.V.%20Favourites%20-%20Volume%202%20%281992%2C%20Full%20VHS%29.ia.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs/NSPCC%20Children%27s%20T.V.%20Favourites%20-%20Volume%202%20%281992%2C%20Full%20VHS%29.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "validatedAt": "2026-12-10T22:49:56.198363+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -56181,6 +56494,50 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
+      "title": "Saturday Morning Cartoons (September 6, 1992) Batman The Animated Series WOC 1992 09 12 The Cat And The Claw Part II [ DVD Source]",
+      "description": "Starting off the Saturday Morning with some Batman!",
+      "year": "1992",
+      "creator": "",
+      "subject": "90s, cartoons, tv, woc",
+      "collection": "childrenstelevision, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
+      "thumbnail": "https://archive.org/services/img/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Batman the Animated Series WOC 1992-09-12 - The Cat and The Claw part II [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 256860596,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-12%20-%20The%20Cat%20and%20The%20Claw%20part%20II%20%5BDVD%20source%5D.mp4"
+        },
+        {
+          "name": "Batman the Animated Series WOC 1992-09-06 - On Leather Wings [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 244480076,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-06%20-%20On%20Leather%20Wings%20%5BDVD%20source%5D.mp4"
+        },
+        {
+          "name": "Batman the Animated Series WOC 1992-09-07 - Heart of Ice [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 241510004,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-07%20-%20Heart%20of%20Ice%20%5BDVD%20source%5D.mp4"
+        },
+        {
+          "name": "Batman the Animated Series WOC 1992-09-16 - Be a Clown [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 240557390,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-16%20-%20Be%20a%20Clown%20%5BDVD%20source%5D.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-12%20-%20The%20Cat%20and%20The%20Claw%20part%20II%20%5BDVD%20source%5D.mp4",
+      "validatedAt": "2026-12-10T22:49:53.928696+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "fox-kids",
       "title": "Saturday Morning Cartoons: Fox Kids X-Men Block",
       "description": "KPDX 49 Fox Kids X-Men Block with Jack Hanna's Zoo Life",
@@ -56209,6 +56566,32 @@
       ],
       "playbackUrl": "https://archive.org/download/fox-kids/fox%20kids.mp4",
       "validatedAt": "2026-11-23T18:13:25.888808+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "sat-toonz-1986-1987",
+      "title": "Saturday Morning Toonz 1986/1987 Channel Flipz",
+      "description": "CBS/ABC/NBC Saturday Morning Cartoon Block Channel Surfing Style #tuneintrashout<div><br /></div><div>More On Youtube #garbagepailflixvhs</div>",
+      "year": "1986",
+      "creator": "TV",
+      "subject": "VHS, TV, Saturday Morning Cartoons, Cartoons, Saturday Morning",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/sat-toonz-1986-1987",
+      "thumbnail": "https://archive.org/services/img/sat-toonz-1986-1987",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Sat Toonz 1986-1987.mp4",
+          "format": "MPEG4",
+          "size": 932736874,
+          "url": "https://archive.org/download/sat-toonz-1986-1987/Sat%20Toonz%201986-1987.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/sat-toonz-1986-1987/Sat%20Toonz%201986-1987.mp4",
+      "validatedAt": "2026-12-10T22:49:55.087115+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -79825,6 +80208,33 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "otawara-s-audacious-cinematic-dream-rekindling-film-in-a-town",
+      "title": "Ōtawara S Audacious Cinematic Dream Rekindling Film In A Town",
+      "description": "<b class=\"ng-star-inserted\" style=\"color:rgb(232,232,232);font-family:'Google Sans Text', 'Google Sans', sans-serif;font-size:14px;background-color:rgb(34,38,43);\">Echoes of Nasu Yoichi: A Foolish Piggies Fan's Guide to toiff 2025 in Ōtawara</b>",
+      "year": "2025",
+      "creator": "Jeffrey A Brick",
+      "subject": "13 Assassins, 1st Tochigi International Film Festival, Accommodation, Accessible submission guidelines, Acoustic design, Acoustic grandeur, Acoustics, Actress, Aftersun, Agricultural products, Crowdfunding campaign, Cry, Cultural bedrock, Cultural connection, Cultural diplomacy, Cultural diversion, Cultural ecology, Cultural exchange, Cultural exchange and respect for diversity, Cultural heritage, AI Program, Cultural identity, Cultural identity strengthening, Cultural infrastructure, Cultural landmark, Cultural pilgrimage, Cultural placemaking, Cultural policy, Cultural preservation, Cultural production, Cultural restoration, Akash Santosh Kumar, Cultural self-determination, Cultural specificity, Cultural specificity and universality, Cultural tourism development, Cultural texture, Curatorial approach, Curatorial flourishes, Curatorial masterstroke, Curatorial statement, Curatorial vision, Akiko Adachi, Cylindrical main entrance, Daiki Arai, Dancing in the rain, Dates and locations, Debo Adedayo (Mr. Macaroni), Decentralization, Decentralize cultural production, Deep cultural curiosity, Denkikan, Dialogue between legend and modernity, Akiko Sekiguchi, Diane Christiansen, Digital Hollywood University, Director Q&A sessions, Director presence, Documentary focus, Donchō, Dome-shaped small hall, Drifting, Dressing rooms, Dystopian lenses, Akira Shibata, Economic sustainability, Educational components, Educational events, Elementary/Middle ticket, Emerging voices, Emotional impact, Emotional journey, Emotional response, Engagement and revitalization of local community, Enhanced critical vocabulary, Akita Jūmonji Film Festival, Ensemble of forms, Enterprise sponsors, Environmental themes, Epilogue, Ethical fashion brand Tui Kauri, Euro Live Shibuya, Exchange Hall, Executive Committee, Exhibition platforms, Existential themes, All of This Unreal Time, Experimental performances, Experimental techniques, Fan target theater, Fan-shaped roofs, Far East Film Festival, Feature Film, Feature film showcase, Female bull jumper, Festival Director, Festival genesis, Alternative aesthetics, Festival identity, Festival leadership, Festival mission, Festival overview, Festival program availability, Festival programming, Festival venues, Fiabexit, Fidller's Green, Fiji Film Festival, Alternative distribution pathways, Film critic, Film culture decentralization, Film culture revival, Film distribution system, Film education, Film Freeway, Film history, Film producer, Filmic expression, Filmmaker, Alternative narratives, Filmmaking workshops, Films, Finland, First Gallery, First Tochigi International Film Festival, Flat-floor hall, Folklore, Folklore Museum, Foolish Piggies, Foolish Piggies Films, Ameblo, Foolish Piggies Films Official Website, Focused viewing, France, Funding models, Gakuya, Galleries, Gender perspective, General filmography, Generational gaps, Genji clan, Animatronic puppet show, Genpei War, Gen Itazu, Geopolitical issues, Germany, Ghostly whispers, Ghibli scores, Giuliano Giacomelli, Gladiator II, Global ambition, Global community, Animation Category, Global conversation, Global perspectives, Global recognition, Global search engine optimization, Global storytelling, God of war, Good Luck, Goho no Yu, Grand concert hall, Grand Prix, APES, Grassroots foundation, Grassroots initiative, Grassroots, hyper-local movement, Growth, Guinea Pig series, Hachiman, Hachiman Jinja Mae, Hana and Alice, Harmony Hall Mae, Apocalyptic, Heian period, Heike clan, Heike Monogatari, He Wang, Head Judge, Her Bicycle, Hideyuki Suga, Hideshi Hino, Hikaru Takai, Hirofumi Watanabe, Architectural modernism, Hirokazu Kore-eda, Hiroshima International Film Festival, Historical legacy, Historical sites, Historical significance, Holistic vision, Hollywood-style scriptwriting, Hong Kong, Honchō, Horror & Suspense, Architectural vision, Hot springs, Human resilience, Hwang Dong-hyuk, Hyun Bang, I am beautiful, Ichikawa Yudai, Identity, Imamura Gaku, Independent cinema, Independent screening spaces, Arigato, Independent works, Indie ecosystem, Industry impact, Industry market, Industry orientation, Industry recognition, info@toiff.com, Institutional support, Integration with landscape, Intellectual and creative takeaways, Oyaji, International arts hub, International competition, International Illumination Design Award, International exchange, International Fantastic Film Festival, International recognition, International Short Film Competition, International standards of cinematic excellence, International storytelling, Invited short films, Art and culture initiatives, Israel-Palestine conflict, Italy, Itazu Gen, Iwamoto Takahide, Japan Academy Prize-winning screenwriter, Japan Cinema Splash, Japan Institute of the Moving Image, Japan Times, Japan-Saudi diplomatic relations, Japanese cinema, Artistic craft, Japanese culture, Japanese film industry, Japanese spotlight, Jessie Mott, Joe Hisaishi, JR East rail lines, JR Nasushiobara Station, JR Nishi-Nasuno Station, Juha Koiranen, Julia Tudisco, Artistic expression, Junichi Nakajo, Jury of Distinction, Jury members, Kanamori Ren, Kanako Fujita, Kanojo no Jitensha, Kantō Jidōsha bus, Kanto region, Karlovy Vary Festival, Kazuo Ishiguro, Artistic risk-taking, Kenji Yamauchi, Kentaro Miura, KINOHAUS 2F, Kisho Kurokawa, Kitano, Kitano Yota, K-SHORT, Kore-eda Hirokazu, Kowai Ie, Kurobane Post Office, Asia no Unique na Kuni, Kurokawa Kisho, Kurosawa, Kyoto, Kyuya Nakagawa, Kyungrok Kim, Large Hall, Last admission, Launchpad for emerging voices, Lectures, Lee Yat Fung, Asian & Japan Premiere, Legend of the Archer, LGBTQ+-themed shorts, Liberation, Lim Kah Wai, Li Shuen Lam, Little Mission, Living National Treasures, Local audience, Local cultural production, Local deities, Audience development, Local government support, Local heritage, Local produce, Local residents, Local stories, Local talent, London International Fantastic Film Festival, Love Letter, Löylyy, Lyna Tadount, Audience engagement, Main drop curtain, Manami Kawate, Marginalized characters, Marina Ari, Marion, Mark Chua, Mark Schilling, Maronie Architectural Award of Tochigi Prefecture, Masashi Togawa, Material culture, Auteur filmmaker, Matsubayashi Rei, Matsumura Ryo, Matsuyama Ayumu, Maya Tsutsumi, MEET THE MEET, Member, Mentoring programs, Meta-horror, Metropolitan setting, Michi no Eki, Austrian firm Rieger, Middle and high school students, Miike Takashi, Minamoto clan, Minamoto no Yoshitsune, Miracle Mile, Miss International, Miyuki Fukuma, Modern architectural ambition, Modern expression, Modernism, Awe and Inspiration, Monsieur Figaro, Morî, Moriya Yu, Motion Gallery, Movable seats, Movie theaters, Mr. Macaroni, Multi-Purpose Hall, Municipalities, Music, Ayaka Hirayama, Musical performances, Mutsue Hayakusa, Nagata Acoustics, Nakagawa Kyuya, Nakayama Yuto, Namazu no Ita Natsu, Nara International Film Festival, Narrative efficiency, Narrative innovation, Nasu Highlands, Ayumu Matsuyama, Nasu no Yoichi Munetaka, Nasu Yoichi Denshokan, Nasu Yoichi Folklore Museum, Nasunogahara Harmony Hall, National Route 461, Natural light, Natural landscapes, Natsumi Kuriya, Networking events, Networking opportunities, Bamboo Gallery, New insights on Watanabe’s art, New wave of regional filmmaking, Next generation of filmmakers, NIGEMIZU, Nippon Connection, Nishinasuno, Non-Fiction Category, Non-hierarchical atmosphere, Non-traditional narrative structures, Nostalgic resonance, Bang Hyun, Now That I've Lost My Buffalo I Don't Know What to Grind, Ofem, Official website, Oh Man-seok, Okita Kaori, Old Tokyo, On the way home, ONE WAY LOVE, One-Day Pass, One-Time Ticket, Barrier-free restrooms, Online Grand Theater, Opening and closing ceremonies, Opening ceremony, Opening film, Operating hours, Oppenheimer, Orchestra pit, Oscar recognition, Otawara City, Otawara Guttonsha, Battle of Yashima, Otawara municipal bus, Otawara Proposition, Paintings, Pan, Panel discussions, Parking, Park-like facility, Paul Mescal, PENGUIN THE MOVIE, Personal transformation, Beat sheets, Personal vision, Phantom short film, Pic Pic, Pipe organ, Plays, Poolside Man, Post-COVID life, Pragmatic approach, Prayer of the Sea, Preschool ticket, Biwa Hōshi, Prestige, Primary screening location, Producers, Production decentralization, Professional development, Professional productions, Professional resource, Program A, Program B, Program C, Black box space, Program D, Program E, Program F, Programming Director, Programming philosophy, Projections, Promenade, Proscenium-type theater, Public facilities, Public transport, Black humor, Q&A sessions, Rainbow Program, Ramped access, Rashomon, Rectangular large hall, Red carpet, Red Cross, Regional branding, Regional community, Regional cultural production, Black-and-white cinematography, Regional development, Regional film culture, Regional filmmaking initiatives, Regional filmmaking revitalization, Regional identity, Regional locations, Regional perspectives, Regional pride, Reinforced concrete (RC) shell structures, Rei Matsubayashi, Blueprint for revitalization, Reiwa, Religious devotion, Renewed creative energy, Respect for diversity, Respect for the Aged Day, Restaurants, Reverberation time, Rieger pipe organ, Road to Revival of Cinema, Roadside Station Nasunoyoichi no Sato, Branded Shorts, Robotic figures, Romania, Ryōhei Odaī, Samurai hero, Samurai warrior, Saudade, Saudi Arabia, Saudi Visions, Scary House, Scheduling, Branding conundrum, Schilling Effect, Screen for projections, Screening environment, Screening programs, Scriptwriting techniques, Search engine optimization, Sekiguchi Akiko, September, Sham, Shin Adachi, Broadened Artistic Sensibilities, Shinichiro Watanabe, Shogo Washizu, Short Form Storytelling, Short Shorts Film Festival & Asia, Showcase for established talent, Shunji Iwai, Singapore, Small Hall, Social comedy, Social layer, Canva, Social messaging, Socially marginalized men, Sofian Chouaib, Soma Yuta, Sound equipment, South Korea, Special appearances, Special programs, Specialized film festivals, Squid Game, Capacity and Seating, SSFF & ASIA 2025, Stage curtains, Stage greetings, Stage lighting, Standing Hair Noblewoman, Starchitecture, Steinway D-274 concert grand piano, STEREOTYPE, Structural design, Structural innovation, Carol-Ann Belzil-Normand, Student and emerging filmmaker programs, Studio Karappa, Submissions, Sugamo Etude, Sugamo Renkyoku, Suga Hideyuki, Summer with Catfish, Superlative archery, Sustainability, Symbiotic partnership, Catch-22, Symphonic-style pipe organ, Taiwan, Takai Hikaru, Takashi Miike, TAKANAWA GATEWAY CITY, Talent development, Taira clan, Technical and creative workshops, Technical innovation, Technical specifications, Cate Blanchett, teket.jp, Temples, shrines, and traditional buildings, Temporary exhibitions, Tense character journeys, Tetsuo Shinohara, The Inescapable Desire of Roots, The Japan Times, The Killer Goldfish, Celebration of cinematic possibility, The Man Who Stole the Sun, The Scary House, The Tale of the Heike, The temperature of time, Theater genius, Thematic and immersive experience, Three-Day Pass, TIFF, Time, Tochigi, Cell Space Architects, Tochigi International Film Festival, Tochigi Model, Tochigi Prefecture, Tokyo, Tokyo International Film Festival, Tokyo Metropolitan Government, Tokyo Shimbun, Tomoichiro Watabe, Tōo Okamoto, Toronto International Film Festival, Chairman of the jury, Total parking spaces, Toyama International Film Festival, Traditional crafts, Traditional Japanese storytelling, Traditional theater-style setup, Travel arrangements, Tui Kauri, Tuomo Mäntynen, Turkey, Tsutsumi Maya, Chamber music, Tsutsumi Yukihiko, U-25 Project, Udine Far East Film Festival, Umezawa Structural Engineers, Uncut Gems, Undulating hill, Unexpected connection, Unique cinematic voices, Unique screening environments, Utsunomiya Kyowa University, Chao-chun Yeh, Utsunomiya Line, Variety, Venues, Vertical format short, Very Short Program, Virtual cinema, Virtual participation, Visitors logistics, Volunteers, Wanaka Boss Poolside Man, Children of the Bird, War and Vitality Program, Waterside promenade, Watanabe Hirofumi, Watanabe Shinichiro, Watanabe Yuji, When I Close My Eyes, Wheelchair users, Wind, Women in Cinema, Woodblock prints, Children's filmmaking workshops, Worcester Art Museum, Workshops, World premiere, X, Yaita Interchange, Yakup Tekin Tangac, Yamada Aoī, Yamada Yuko, Yamagata International Documentary Film Festival, Yamaguchi Yuto, Chieko Misaka, Yamauchi Kenji, Yashimas Battle, Ya Hanouni, Yohei Kano, Yoichi Heritage Museum, Yomiuri Shimbun, Yoon-seok Lee, Yoshitsune, Youth Discounts, Yū Iribe, China, Yuji Watanabe, Yuki Saito, Yukihiko Tsutsumi, Yura Kano, Yuri Ueno, Yūki Matsuda, Zheng Ami, Cinematic experience, Cinematic Tokyo program, Ciprian Ioan Iacob, Circular forum, Citizen-led initiative, Civic ambition, Civic collaboration, Civic pride, Classical music, Closing ceremony, Closing Film, Collapse, Community connection, Community engagement, Community participation, Community-focused, Community-participatory film festival, Comparative analysis, Competition Categories, Composer, Concert hall, Content producer, Contact email, Contact information, Co-production markets, Creative active generative, Creative response, Creative Validation, Creator seminar, Cross-cultural dialogue",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/otawara-s-audacious-cinematic-dream-rekindling-film-in-a-town",
+      "thumbnail": "https://archive.org/services/img/otawara-s-audacious-cinematic-dream-rekindling-film-in-a-town",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "Ōtawara_s_Audacious_Cinematic_Dream__Rekindling_Film_in_a_Town_.mp4",
+          "format": "MPEG4",
+          "size": 66516443,
+          "url": "https://archive.org/download/otawara-s-audacious-cinematic-dream-rekindling-film-in-a-town/%C5%8Ctawara_s_Audacious_Cinematic_Dream__Rekindling_Film_in_a_Town_.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/otawara-s-audacious-cinematic-dream-rekindling-film-in-a-town/%C5%8Ctawara_s_Audacious_Cinematic_Dream__Rekindling_Film_in_a_Town_.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-10T22:50:16.852892+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "the-century-in-moving-images",
       "title": "新・映像の世紀",
       "description": "<div class=\"noprint\">『<b>新・映像の世紀</b>』（しん・えいぞうのせいき）は、<a href=\"https://ja.wikipedia.org/wiki/2015%E5%B9%B4\" title=\"2015年\" rel=\"ugc nofollow\">2015年</a><a href=\"https://ja.wikipedia.org/wiki/10%E6%9C%88\" title=\"10月\" rel=\"ugc nofollow\">10月</a>から月1回ずつ、6回シリーズで、<a href=\"https://ja.wikipedia.org/wiki/NHK%E7%B7%8F%E5%90%88%E3%83%86%E3%83%AC%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3\" title=\"NHK総合テレビジョン\" rel=\"ugc nofollow\">NHK総合テレビジョン</a>「<a href=\"https://ja.wikipedia.org/wiki/NHK%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB\" title=\"NHKスペシャル\" rel=\"ugc nofollow\">NHKスペシャル</a>」で放送されたドキュメンタリー番組。<a href=\"https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%94%BE%E9%80%81%E5%8D%94%E4%BC%9A\" title=\"日本放送協会\" rel=\"ugc nofollow\">NHK</a>放送開始90周年・終戦70周年記念特番として制作された。 <br /></div><div class=\"noprint\"><br /></div>\n\t\t\t\t\t\n\t\t\t\t\t<div><div></div></div>\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t<div class=\"mw-body-content mw-content-ltr\" dir=\"ltr\" xml:lang=\"ja\" lang=\"ja\"><div class=\"mw-parser-output\"><table class=\"infobox\" style=\"width:22em;\"><tbody><tr><th colspan=\"2\" style=\"text-align:center;font-size:125%;font-weight:bold;background-color:#ccf;\">新・映像の世紀<br /><small>THE CENTURY IN MOVING IMAGES</small></th></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">ジャンル</th><td class=\"category\">\nドキュメンタリー</td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">ナレーター</th><td>\n<a href=\"https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E5%AD%9D%E4%B9%8B\" title=\"山田孝之\" rel=\"ugc nofollow\">山田孝之</a>・<a href=\"https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E6%95%8F%E6%81%B5\" title=\"伊東敏恵\" rel=\"ugc nofollow\">伊東敏恵</a></td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">オープニング</th><td>\n<a href=\"https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%8F%A4%E9%9A%86\" title=\"加古隆\" rel=\"ugc nofollow\">加古隆</a>「<a href=\"https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AA%E3%81%AF%E7%87%83%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B_(%E6%9B%B2)\" title=\"パリは燃えているか (曲)\" rel=\"ugc nofollow\">パリは燃えているか</a>」</td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">エンディング</th><td>\n同上</td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">時代設定</th><td>\n<a href=\"https://ja.wikipedia.org/wiki/1900%E5%B9%B4\" title=\"1900年\" rel=\"ugc nofollow\">1900年</a> - <a href=\"https://ja.wikipedia.org/wiki/2016%E5%B9%B4\" title=\"2016年\" rel=\"ugc nofollow\">2016年</a></td></tr><tr><th scope=\"col\" colspan=\"2\" style=\"text-align:center;\">製作</th></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">制作</th><td>\n<a href=\"https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%94%BE%E9%80%81%E5%8D%94%E4%BC%9A\" title=\"日本放送協会\" rel=\"ugc nofollow\">NHK</a></td></tr><tr><td colspan=\"2\" style=\"text-align:center;\">\n<br /></td></tr><tr><th colspan=\"2\" style=\"text-align:center;background-color:#f9ba5b;\">放送</th></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">放送国・地域</th><td><a href=\"https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Flag_of_Japan.svg\" class=\"image\" title=\"日本の旗\" rel=\"ugc nofollow\"><img alt=\"日本の旗\" src=\"//web.archive.org/web/2im_/https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/25px-Flag_of_Japan.svg.png\" class=\"thumbborder\" width=\"25\" height=\"17\" /></a> <a href=\"https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC\" title=\"日本\" rel=\"ugc nofollow\">日本</a></td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">放送期間</th><td><a href=\"https://ja.wikipedia.org/wiki/2015%E5%B9%B4\" title=\"2015年\" rel=\"ugc nofollow\">2015年</a><a href=\"https://ja.wikipedia.org/wiki/10%E6%9C%8825%E6%97%A5\" title=\"10月25日\" rel=\"ugc nofollow\">10月25日</a> - <a href=\"https://ja.wikipedia.org/wiki/2016%E5%B9%B4\" title=\"2016年\" rel=\"ugc nofollow\">2016年</a><a href=\"https://ja.wikipedia.org/wiki/3%E6%9C%8820%E6%97%A5\" title=\"3月20日\" rel=\"ugc nofollow\">3月20日</a></td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">放送時間</th><td>月1回 <a href=\"https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9B%9C%E6%97%A5\" title=\"日曜日\" rel=\"ugc nofollow\">日曜日</a> 21:00 - 21:50（第2・4〜6集）/ 22:15（第1・3集）</td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">放送枠</th><td><a href=\"https://ja.wikipedia.org/wiki/NHK%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB\" title=\"NHKスペシャル\" rel=\"ugc nofollow\">NHKスペシャル</a></td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">放送分</th><td>50分または75分</td></tr><tr><th scope=\"row\" style=\"text-align:left;white-space:nowrap;\">回数</th><td>6</td></tr><tr class=\"noprint\"><td colspan=\"2\" style=\"text-align:right;font-size:85%;\"><br /></td></tr></tbody></table>\n\n\n<h2><span></span><span class=\"mw-headline\">概要</span></h2></div></div><p><a href=\"https://ja.wikipedia.org/wiki/1995%E5%B9%B4\" title=\"1995年\" rel=\"ugc nofollow\">1995年</a>に戦後50周年とNHKの放送開始70周年、また現在の映写技師を開拓した<a href=\"https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%A5%E3%83%9F%E3%82%A8%E3%83%BC%E3%83%AB%E5%85%84%E5%BC%9F\" title=\"リュミエール兄弟\" rel=\"ugc nofollow\">リュミエール兄弟</a>の映像開発100周年を記念して制作された『<a href=\"https://ja.wikipedia.org/wiki/%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80\" title=\"映像の世紀\" rel=\"ugc nofollow\">映像の世紀</a>』は、視聴者から反響が多く寄せられたが、その後も世界各地の放送局、通信社、映画社などから、これまで未公開とされてきた映像アーカイブスが発掘された。そこで戦後70周年とNHK放送開始90周年、そして<a href=\"https://ja.wikipedia.org/wiki/%E7%AC%AC1%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%A6\" class=\"mw-redirect\" title=\"第1次世界大戦\" rel=\"ugc nofollow\">第1次世界大戦</a>勃発（<a href=\"https://ja.wikipedia.org/wiki/1915%E5%B9%B4\" title=\"1915年\" rel=\"ugc nofollow\">1915年</a>）から100年を機に、歴史を動かした様々な人物の人間ドラマに重点を置いて<sup class=\"reference\"><a href=\"https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80#cite_note-1\" rel=\"ugc nofollow\">[1]</a></sup>、<a href=\"https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC\" title=\"デジタルリマスター\" rel=\"ugc nofollow\">デジタルリマスター</a>を施した映像や新たに発掘された映像を織り込みながら、映像が記録した<a href=\"https://ja.wikipedia.org/wiki/20%E4%B8%96%E7%B4%80\" title=\"20世紀\" rel=\"ugc nofollow\">20世紀</a>を改めて振り返る。さらに最終第6集では、21世紀の映像の新潮流である<a href=\"https://ja.wikipedia.org/wiki/%E5%8B%95%E7%94%BB%E5%85%B1%E6%9C%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9\" title=\"動画共有サービス\" rel=\"ugc nofollow\">一般からのネットによる映像配信</a>の影響力について採り上げている。\n</p>\n<h2><span></span><span class=\"mw-headline\">放送日程</span></h2><div style=\"clear:both;\"></div>\n<table class=\"wikitable\">\n<tbody><tr>\n<th>集数</th>\n<th>タイトル</th>\n<th>地上波初回放送日</th>\n<th>4K版初回放送日\n</th></tr>\n<tr>\n<td>第1集</td>\n<td>百年の悲劇はここから始まった\n<p><small><a href=\"https://ja.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%A6\" title=\"第一次世界大戦\" rel=\"ugc nofollow\">第一次世界大戦</a></small>\n</p>\n</td>\n<td><a href=\"https://ja.wikipedia.org/wiki/2015%E5%B9%B4\" title=\"2015年\" rel=\"ugc nofollow\">2015年</a><a href=\"https://ja.wikipedia.org/wiki/10%E6%9C%8825%E6%97%A5\" title=\"10月25日\" rel=\"ugc nofollow\">10月25日</a> 21:00 - 22:15\n</td>\n<td><a href=\"https://ja.wikipedia.org/wiki/2021%E5%B9%B4\" title=\"2021年\" rel=\"ugc nofollow\">2021年</a><span></span><a href=\"https://ja.wikipedia.org/wiki/6%E6%9C%8814%E6%97%A5\" title=\"6月14日\" rel=\"ugc nofollow\">6月14日</a> 17:45 - 18:58<sup class=\"reference\"><a href=\"https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80#cite_note-2\" rel=\"ugc nofollow\">[2]</a></sup>\n</td></tr>\n<tr>\n<td>第2集</td>\n<td>グレートファミリー 新たな支配者\n<p><small><a href=\"https://ja.wikipedia.org/wiki/%E8%B6%85%E5%A4%A7%E5%9B%BD\" title=\"超大国\" rel=\"ugc nofollow\">超大国</a><a href=\"https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E5%90%88%E8%A1%86%E5%9B%BD\" title=\"アメリカ合衆国\" rel=\"ugc nofollow\">アメリカ</a>の出現</small>\n</p>\n</td>\n<td>2015年<a href=\"https://ja.wikipedia.org/wiki/11%E6%9C%8829%E6%97%A5\" title=\"11月29日\" rel=\"ugc nofollow\">11月29日</a> 21:00 - 21:50\n</td>\n<td>2021年<span></span><a href=\"https://ja.wikipedia.org/wiki/6%E6%9C%8821%E6%97%A5\" title=\"6月21日\" rel=\"ugc nofollow\">6月21日</a> 18:10 - 18:59<sup class=\"reference\"><a href=\"https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80#cite_note-3\" rel=\"ugc nofollow\">[3]</a></sup>\n</td></tr>\n<tr>\n<td>第3集</td>\n<td>時代は独裁者を求めた\n<p><small><a href=\"https://ja.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%A6\" title=\"第二次世界大戦\" rel=\"ugc nofollow\">第二次世界大戦</a></small>\n</p>\n</td>\n<td>2015年<a href=\"https://ja.wikipedia.org/wiki/12%E6%9C%8820%E6%97%A5\" title=\"12月20日\" rel=\"ugc nofollow\">12月20日</a> 21:00 - 22:15\n</td>\n<td>2021年<span></span><a href=\"https://ja.wikipedia.org/wiki/6%E6%9C%8828%E6%97%A5\" title=\"6月28日\" rel=\"ugc nofollow\">6月28日</a> 17:45 - 18:58<sup class=\"reference\"><a href=\"https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80#cite_note-4\" rel=\"ugc nofollow\">[4]</a></sup>\n</td></tr>\n<tr>\n<td>第4集</td>\n<td>世界は秘密と嘘に覆われた\n<p><small><a href=\"https://ja.wikipedia.org/wiki/%E5%86%B7%E6%88%A6\" title=\"冷戦\" rel=\"ugc nofollow\">冷戦</a></small>\n</p>\n</td>\n<td><a href=\"https://ja.wikipedia.org/wiki/2016%E5%B9%B4\" title=\"2016年\" rel=\"ugc nofollow\">2016年</a><span></span><a href=\"https://ja.wikipedia.org/wiki/1%E6%9C%8824%E6%97%A5\" title=\"1月24日\" rel=\"ugc nofollow\">1月24日</a> 21:00 - 21:50\n</td>\n<td>2021年<span></span><a href=\"https://ja.wikipedia.org/wiki/7%E6%9C%885%E6%97%A5\" title=\"7月5日\" rel=\"ugc nofollow\">7月<span></span>5日</a> 18:10 - 18:59<sup class=\"reference\"><a href=\"https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80#cite_note-5\" rel=\"ugc nofollow\">[5]</a></sup>\n</td></tr>\n<tr>\n<td>第5集</td>\n<td>若者の反乱が世界に連鎖した\n<p><small>激動の<a href=\"https://ja.wikipedia.org/wiki/1960%E5%B9%B4%E4%BB%A3\" title=\"1960年代\" rel=\"ugc nofollow\">1960年代</a></small>\n</p>\n</td>\n<td>2016年<span></span><a href=\"https://ja.wikipedia.org/wiki/2%E6%9C%8821%E6%97%A5\" title=\"2月21日\" rel=\"ugc nofollow\">2月21日</a> 21:00 - 21:50\n</td>\n<td>2021年<span></span><a href=\"https://ja.wikipedia.org/wiki/7%E6%9C%8812%E6%97%A5\" title=\"7月12日\" rel=\"ugc nofollow\">7月12日</a> 18:10 - 18:59<sup class=\"reference\"><a href=\"https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80#cite_note-6\" rel=\"ugc nofollow\">[6]</a></sup>\n</td></tr>\n<tr>\n<td>第6集</td>\n<td>あなたのワンカットが世界を変える\n<p><small><a href=\"https://ja.wikipedia.org/wiki/21%E4%B8%96%E7%B4%80\" title=\"21世紀\" rel=\"ugc nofollow\">21世紀</a>の潮流</small>\n</p>\n</td>\n<td>2016年<span></span><a href=\"https://ja.wikipedia.org/wiki/3%E6%9C%8820%E6%97%A5\" title=\"3月20日\" rel=\"ugc nofollow\">3月20日</a> 21:00 - 21:50\n</td>\n<td>2021年<span></span><a href=\"https://ja.wikipedia.org/wiki/7%E6%9C%8819%E6%97%A5\" title=\"7月19日\" rel=\"ugc nofollow\">7月19日</a> 18:10 - 18:59<sup class=\"reference\"><a href=\"https://ja.wikipedia.org/wiki/%E6%96%B0%E3%83%BB%E6%98%A0%E5%83%8F%E3%81%AE%E4%B8%96%E7%B4%80#cite_note-7\" rel=\"ugc nofollow\">[7]</a></sup>\n</td></tr></tbody></table>\n<h2><span></span><span class=\"mw-headline\">スタッフ</span></h2><ul><li>音楽（主題歌・挿入歌）：<a href=\"https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%8F%A4%E9%9A%86\" title=\"加古隆\" rel=\"ugc nofollow\">加古隆</a>\n<ul><li>指揮：<a href=\"https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%87%8E%E7%AB%9C%E4%B9%9F\" title=\"下野竜也\" rel=\"ugc nofollow\">下野竜也</a></li><li>演奏：<a href=\"https://ja.wikipedia.org/wiki/NHK%E4%BA%A4%E9%9F%BF%E6%A5%BD%E5%9B%A3\" title=\"NHK交響楽団\" rel=\"ugc nofollow\">NHK交響楽団</a></li></ul></li><li>ナレーター：<a href=\"https://ja.wikipedia.org/wiki/%E5%B1%B1%E7%94%B0%E5%AD%9D%E4%B9%8B\" title=\"山田孝之\" rel=\"ugc nofollow\">山田孝之</a>・<a href=\"https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E6%95%8F%E6%81%B5\" title=\"伊東敏恵\" rel=\"ugc nofollow\">伊東敏恵</a></li><li>吹き替え：<a href=\"https://ja.wikipedia.org/wiki/81%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9\" title=\"81プロデュース\" rel=\"ugc nofollow\">81プロデュース</a></li></ul>\n<dl><dd>テーマ曲「<a href=\"https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AA%E3%81%AF%E7%87%83%E3%81%88%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B_(%E6%9B%B2)\" title=\"パリは燃えているか (曲)\" rel=\"ugc nofollow\">パリは燃えているか</a>」はNHK交響楽団による新規の音源を使用しており、『デジタルリマスター版 映像の世紀』でも使用された。また、「大いなるもの東方より」「ザ・サード・ワールド」など、前作『映像の世紀』のBGMも引き続き使用されている。</dd></dl>",
@@ -81198,6 +81608,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "automan-complete-series-1983",
+      "title": "Automan - Complete Series 1983",
+      "description": "<i style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><b>Automan</b></i><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> is an American </span><a href=\"https://en.wikipedia.org/wiki/Superhero_fiction\" title=\"Superhero fiction\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">superhero</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> television series produced by </span><a href=\"https://en.wikipedia.org/wiki/Glen_A._Larson\" title=\"Glen A. Larson\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Glen A. Larson</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. It aired for 12 episodes (although 13 were made) on </span><a href=\"https://en.wikipedia.org/wiki/American_Broadcasting_Company\" title=\"American Broadcasting Company\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">ABC</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> between </span><a href=\"https://en.wikipedia.org/wiki/1983_in_American_television\" title=\"1983 in American television\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">1983</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> and </span><a href=\"https://en.wikipedia.org/wiki/1984_in_American_television\" title=\"1984 in American television\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">1984</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. It consciously emulates the visual stylistics of the </span><a href=\"https://en.wikipedia.org/wiki/Walt_Disney_Pictures\" title=\"Walt Disney Pictures\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Walt Disney Pictures</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> live-action film </span><i style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><a href=\"https://en.wikipedia.org/wiki/Tron\" title=\"Tron\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Tron</a></i><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">, in the context of a </span><a href=\"https://en.wikipedia.org/wiki/Superhero\" title=\"Superhero\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">superhero</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> TV series. The series was later shown in reruns on the </span><a href=\"https://en.wikipedia.org/wiki/Syfy\" title=\"Syfy\" style=\"color:rgb(51,102,204);background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Sci-Fi Channel</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">.</span><div><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><br /></span></div><div><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><i>Automan</i> (the \"Automatic Man\") follows the adventures of a <a href=\"https://en.wikipedia.org/wiki/Police_officer\" title=\"Police officer\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">police officer</a> and <a href=\"https://en.wikipedia.org/wiki/Computer_programmer\" class=\"mw-redirect\" title=\"Computer programmer\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">computer programmer</a> named Walter Nebicher (<a href=\"https://en.wikipedia.org/wiki/Desi_Arnaz_Jr.\" title=\"Desi Arnaz Jr.\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Desi Arnaz Jr.</a>), who has created an <a href=\"https://en.wikipedia.org/wiki/Artificial_intelligence_in_fiction\" title=\"Artificial intelligence in fiction\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">artificially intelligent</a> crimefighting computer program that generated a <a href=\"https://en.wikipedia.org/wiki/Hologram\" class=\"mw-redirect\" title=\"Hologram\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">hologram</a> (played by <a href=\"https://en.wikipedia.org/wiki/Chuck_Wagner\" title=\"Chuck Wagner\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Chuck Wagner</a>) able to leave the computer world at night and fight crime.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">While in the tangible world (in other words, the \"real world\" of this television series; not the aforementioned \"computer world\" from which Automan originates in this TV series, where he had met such luminaries as \"<a href=\"https://en.wikipedia.org/wiki/Donkey_Kong_(character)\" title=\"Donkey Kong (character)\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Donkey Kong</a>\"), Automan posed as Walter's friend, government agent Otto J. Mann. This was a secret to all except Walter's close associate, Roxanne Caldwell (<a href=\"https://en.wikipedia.org/wiki/Heather_McNair\" title=\"Heather McNair\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Heather McNair</a>).</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Nebicher could merge with Automan to become one being, sharing consciousness and skills, while retaining Automan's invulnerability.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Cursor was his sidekick, a floating, shifting polyhedron which could \"draw\" and generate physical objects as needed. The most common forms taken were an automobile (the Autocar), an airplane, and a helicopter (the Autochopper), all of which could defy the laws of physics.</p><p style=\"margin:0.5em 0px 1em;color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">The show also starred <a href=\"https://en.wikipedia.org/wiki/Robert_Lansing_(actor)\" title=\"Robert Lansing (actor)\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Robert Lansing</a> as Lieutenant Jack Curtis and <a href=\"https://en.wikipedia.org/wiki/Gerald_S._O%27Loughlin\" title=\"Gerald S. O'Loughlin\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">Gerald S. O'Loughlin</a> as Captain of Detectives E. G. Boyd, both Walter's superiors. Both believed Automan was a friend of Walter from the <a href=\"https://en.wikipedia.org/wiki/FBI\" class=\"mw-redirect\" title=\"FBI\" style=\"color:rgb(51,102,204);background:none;\" rel=\"ugc nofollow\">FBI</a>. Captain Boyd, a technophobe who had no use for computers, often held up Lieutenant Curtis as the kind of cop he was convinced was the ideal for police – an ideal to which he believed Walter could never rise</p></div>",
+      "year": "1983",
+      "creator": "Glen A. Larson",
+      "subject": "Sci-Fi, Crime, Action, Drama, Adventure, Superhero, USA TV, 1980s TV",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/automan-complete-series-1983",
+      "thumbnail": "https://archive.org/services/img/automan-complete-series-1983",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Automan S01E01 - Automan.mp4",
+          "format": "h.264",
+          "size": 437450758,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E01%20-%20Automan.mp4"
+        },
+        {
+          "name": "Automan S01E02 - Staying Alive While Running A High Flashdance Fever.mp4",
+          "format": "h.264",
+          "size": 298004019,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E02%20-%20Staying%20Alive%20While%20Running%20A%20High%20Flashdance%20Fever.mp4"
+        },
+        {
+          "name": "Automan S01E04 - Ships In The Night.mp4",
+          "format": "h.264",
+          "size": 294096236,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E04%20-%20Ships%20In%20The%20Night.mp4"
+        },
+        {
+          "name": "Automan S01E03 - The Great Pretender.mp4",
+          "format": "h.264",
+          "size": 293088601,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E03%20-%20The%20Great%20Pretender.mp4"
+        },
+        {
+          "name": "Automan S01E07 - The Biggest Game In Town.mp4",
+          "format": "h.264",
+          "size": 291455281,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E07%20-%20The%20Biggest%20Game%20In%20Town.mp4"
+        },
+        {
+          "name": "Automan S01E12 - Death By Design.mp4",
+          "format": "h.264",
+          "size": 290138467,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E12%20-%20Death%20By%20Design.mp4"
+        },
+        {
+          "name": "Automan S01E09 - Murder MTV.mp4",
+          "format": "h.264",
+          "size": 289487011,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E09%20-%20Murder%20MTV.mp4"
+        },
+        {
+          "name": "Automan S01E06 - Flashes and Ashes.mp4",
+          "format": "h.264",
+          "size": 289261649,
+          "url": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E06%20-%20Flashes%20and%20Ashes.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E01%20-%20Automan.mp4",
+      "validatedAt": "2026-12-10T22:49:53.208197+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:17644",
       "source": "pixabay",
       "source_id": "17644",
@@ -82287,6 +82765,75 @@
       ],
       "playbackUrl": "https://archive.org/download/brief-crossing/Brief%20Crossing.mp4",
       "validatedAt": "2026-10-17T06:15:58.011594+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "brum-uk-vhs-and-dvd-collection",
+      "title": "Brum (1991 - 2002) . CBeebies",
+      "description": "It was Brum's day for exploring the Big Town!",
+      "year": "1991",
+      "creator": "Anne Wood",
+      "subject": "Children's, Pre-school, Action Adventure, Entertainment",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "detailsUrl": "https://archive.org/details/brum-uk-vhs-and-dvd-collection",
+      "thumbnail": "https://archive.org/services/img/brum-uk-vhs-and-dvd-collection",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Brum - The Big Chase and other stories (VC 1372) 1995 UK VHS.ia.mp4",
+          "format": "h.264 IA",
+          "size": 1485035822,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20-%20The%20Big%20Chase%20and%20other%20stories%20%28VC%201372%29%201995%20UK%20VHS.ia.mp4"
+        },
+        {
+          "name": "Brum - The Big Chase and other stories (VC 1372) 1995 UK VHS.mp4",
+          "format": "MPEG4",
+          "size": 1485035822,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20-%20The%20Big%20Chase%20and%20other%20stories%20%28VC%201372%29%201995%20UK%20VHS.mp4"
+        },
+        {
+          "name": "Brum - The Naughty Kitten and other stories (VC 1392) 1995 UK VHS.ia.mp4",
+          "format": "h.264 IA",
+          "size": 1360325054,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20-%20The%20Naughty%20Kitten%20and%20other%20stories%20%28VC%201392%29%201995%20UK%20VHS.ia.mp4"
+        },
+        {
+          "name": "Brum - The Naughty Kitten and other stories (VC 1392) 1995 UK VHS.mp4",
+          "format": "MPEG4",
+          "size": 1360325054,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20-%20The%20Naughty%20Kitten%20and%20other%20stories%20%28VC%201392%29%201995%20UK%20VHS.mp4"
+        },
+        {
+          "name": "Brum and the Helicopter and other stories (VC 1360) 1994 UK VHS.ia.mp4",
+          "format": "h.264 IA",
+          "size": 1278271479,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20and%20the%20Helicopter%20and%20other%20stories%20%28VC%201360%29%201994%20UK%20VHS.ia.mp4"
+        },
+        {
+          "name": "Brum and the Helicopter and other stories (VC 1360) 1994 UK VHS.mp4",
+          "format": "MPEG4",
+          "size": 1278271479,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20and%20the%20Helicopter%20and%20other%20stories%20%28VC%201360%29%201994%20UK%20VHS.mp4"
+        },
+        {
+          "name": "Brum Vol. 2 - Wheels and other stories. (VC 1233) Original 1992 UK VHS.m4v",
+          "format": "MPEG4",
+          "size": 1054832160,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20Vol.%202%20-%20Wheels%20and%20other%20stories.%20%28VC%201233%29%20Original%201992%20UK%20VHS.m4v"
+        },
+        {
+          "name": "Brum Vol. 1 - Rescue and other stories. (VC 1219) Original 1991 UK VHS.m4v",
+          "format": "MPEG4",
+          "size": 1049379901,
+          "url": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20Vol.%201%20-%20Rescue%20and%20other%20stories.%20%28VC%201219%29%20Original%201991%20UK%20VHS.m4v"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/brum-uk-vhs-and-dvd-collection/Brum%20-%20The%20Big%20Chase%20and%20other%20stories%20%28VC%201372%29%201995%20UK%20VHS.ia.mp4",
+      "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+      "validatedAt": "2026-12-10T22:49:52.505527+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -103411,6 +103958,74 @@
       ],
       "playbackUrl": "https://archive.org/download/Thunderbird6.1968/Thunderbird%206.%201968..ia.mp4",
       "validatedAt": "2026-10-21T19:36:47.492230+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "thundercats_20250306",
+      "title": "ThunderCats",
+      "description": "<p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s1\" style=\"font-family:UICTFontTextStyleBody;\">(I put it in a more-chronological order)</span></p><p class=\"p2\" style=\"margin:0px;font-size:17px;line-height:normal;min-height:22px;\"><span class=\"s1\" style=\"font-family:UICTFontTextStyleBody;\"></span><br /></p><p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleItalicBody;font-style:italic;\">ThunderCats</span><span class=\"s1\" style=\"font-family:UICTFontTextStyleBody;\"> follows the adventures of the eponymous team of heroes, cat-like humanoid aliens on a planet called Third Earth. The series plot begins with the dying planet Thundera meeting its end, forcing the ThunderCats (a sort of Thunderean nobility) to flee their homeworld. The fleet is attacked by the Thundereans' enemies, the Mutants of Plun-Darr, who destroy most of the starships in the \"ThunderFleet\", but spare the flagship hoping to capture the legendary mystic Sword of Omens they believe is on board. The sword holds the Eye of Thundera, the source of the ThunderCats' power, which is embedded in the hilt. Though the Mutants damage the flagship, the power of the Eye drives them back. The damage to the ship means the journey to their original destination is not possible, instead having to journey to \"Third Earth\", which will take much longer than they had anticipated. The eldest of the ThunderCats, Jaga, volunteers to pilot the ship while the others sleep in capsules. However, he dies of old age in the process, but not before ensuring they will reach their destination safely. The flagship contains the young Lord of the ThunderCats, Lion-O, as well as the ThunderCats Cheetara, Panthro, Tygra, WilyKit and WilyKat, and Snarf.</span></p><p class=\"p2\" style=\"margin:0px;font-size:17px;line-height:normal;min-height:22px;\"><span class=\"s1\" style=\"font-family:UICTFontTextStyleBody;\"></span><br /></p><p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s1\" style=\"font-family:UICTFontTextStyleBody;\">When the ThunderCats awaken from their suspended animation on Third Earth after ten \"galacto-years\", Lion-O discovers that his suspension capsule has slowed, rather than stopped, his aging. He has now become essentially a child in the body of an adult. Together, the ThunderCats and the friendly natives of Third Earth construct the \"Cat's Lair\", their new home and headquarters, but before long, the Mutants have tracked them down to Third Earth. The intrusion of these two alien races upon the world does not go unnoticed, however, as a demonic, mummified sorcerer calling himself Mumm-Ra recruits the Mutants to aid him in his campaign to acquire the Eye of Thundera and destroy the ThunderCats so that his evil may continue to hold sway over Third Earth.</span></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Thundercats, Action/Adventure, Sword and Planet, Superhero, Lion-o, Panthro, Cheetara, Tygra, WilyKit, WilyKat, Bengali, Pumyra, Lynx-O, Rankin/Bass Animated Entertainment, Leisure Concepts, Syndication",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/thundercats_20250306",
+      "thumbnail": "https://archive.org/services/img/thundercats_20250306",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "ThunderCats - S03E13 - The Formula.mp4",
+          "format": "h.264",
+          "size": 129514119,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S03E13%20-%20The%20Formula.mp4"
+        },
+        {
+          "name": "ThunderCats - S02E01 - ThunderCats - Ho! (1).mp4",
+          "format": "h.264",
+          "size": 129038282,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S02E01%20-%20ThunderCats%20-%20Ho%21%20%281%29.mp4"
+        },
+        {
+          "name": "ThunderCats - S02E03 - ThunderCats - Ho! (3).mp4",
+          "format": "h.264",
+          "size": 128935431,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S02E03%20-%20ThunderCats%20-%20Ho%21%20%283%29.mp4"
+        },
+        {
+          "name": "ThunderCats - S02E04 - ThunderCats - Ho! (4).mp4",
+          "format": "h.264",
+          "size": 128901553,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S02E04%20-%20ThunderCats%20-%20Ho%21%20%284%29.mp4"
+        },
+        {
+          "name": "ThunderCats - S02E05 - ThunderCats - Ho! (5).mp4",
+          "format": "h.264",
+          "size": 128357694,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S02E05%20-%20ThunderCats%20-%20Ho%21%20%285%29.mp4"
+        },
+        {
+          "name": "ThunderCats - S01E19 - Lion-O's Anointment First Day The Trial of Strength.mp4",
+          "format": "h.264",
+          "size": 125901246,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S01E19%20-%20Lion-O%27s%20Anointment%20First%20Day%20The%20Trial%20of%20Strength.mp4"
+        },
+        {
+          "name": "ThunderCats - S01E59 - The Trouble with ThunderKittens.mp4",
+          "format": "h.264",
+          "size": 125594949,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S01E59%20-%20The%20Trouble%20with%20ThunderKittens.mp4"
+        },
+        {
+          "name": "ThunderCats - S01E29 - Safari Joe.mp4",
+          "format": "h.264",
+          "size": 125310923,
+          "url": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S01E29%20-%20Safari%20Joe.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/thundercats_20250306/ThunderCats%20-%20S03E13%20-%20The%20Formula.mp4",
+      "validatedAt": "2026-12-10T22:49:48.903245+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -156955,45 +157570,6 @@
       "moderationPolicy": "paused"
     },
     {
-      "identifier": "SteptoeAndSon1x03",
-      "title": "Steptoe and Son - 1x03 - The Economist",
-      "description": "Harold tries to teach Albert about the economics of running a business. \nUsing his new-found knowledge of bulk buying, he then ends up buying \n4000 sets of false teeth for £40, hoping to make a killing. Harold puts \nan advert in The Times, but when they don't sell, He takes their last \n£10 and tries again, this time bringing home 400 World War 2 gas masks. <br />",
-      "year": "1962",
-      "creator": "BBC",
-      "subject": "classic tv, sitcom, bbc, funny, steptoe and son, sanford and son, steptoe, humor, humour",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x03",
-      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x03",
-      "category": "series",
-      "files": [
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.mp4",
-          "format": "h.264",
-          "size": 177631149,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4"
-        },
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.ogv",
-          "format": "Ogg Video",
-          "size": 127462062,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.ogv"
-        },
-        {
-          "name": "Steptoe And Son_ S1E3 - The Economist.avi",
-          "format": "Cinepack",
-          "size": 91518762,
-          "url": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.avi"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-21T19:39:23.651847+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
       "identifier": "SteptoeAndSon1x04",
       "title": "Steptoe and Son - 1x04 - The Diploma",
       "description": "Harold decides to get out of the rag and bone trade, and get a diploma \nin TV repair, only for Albert to prove that he knows more about it than \nHarold. <br />",
@@ -162409,31 +162985,31 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 674,
+      "count": 677,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 571,
+      "count": 575,
       "path": "catalog/desenhos.json"
     },
     {
       "key": "series",
       "title": "Séries",
-      "count": 471,
+      "count": 470,
       "path": "catalog/series.json"
     },
     {
       "key": "documentarios",
       "title": "Documentários",
-      "count": 394,
+      "count": 395,
       "path": "catalog/documentarios.json"
     },
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 380,
+      "count": 383,
       "path": "catalog/comedia.json"
     },
     {
@@ -162445,7 +163021,7 @@
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 476,
+      "count": 477,
       "path": "catalog/ciencia.json"
     },
     {

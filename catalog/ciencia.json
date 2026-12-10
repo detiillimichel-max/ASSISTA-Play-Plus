@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
-  "count": 476,
+  "updatedAt": "2026-12-10T22:54:02.813149+00:00",
+  "count": 477,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -17496,6 +17496,75 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2024/05/26/213814_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483428+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition",
+      "title": "Spacewalking_in_Ultra_High_Definition",
+      "description": "<p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Ever wonder what the spacewalker sees while you’re looking at him or her?  Here’s your answer, courtesy of NASA astronaut Jack Fischer.  This Ultra High Definition clip shows Fischer outside the International Space Station during a spacewalk on Expedition 51 in May 2017, and the view from a small camera attached to his spacesuit at the same time. </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"color:rgb(31,73,125);\"> </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Music by Joakim Karud.</span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\"> </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">_______________________________________</span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">FOLLOW THE SPACE STATION!</span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\"> </span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Twitter: <a href=\"https://mail01.ndc.nasa.gov/owa/redir.aspx?C=OfqAqqJZgVX11A7-E-l86TZLhaE1nelxbWIcfzDrQ1zUZiiQR9DUCA..&URL=https%3A%2F%2Ftwitter.com%2FSpace_Station\" style=\"color:rgb(149,79,114);\" rel=\"ugc nofollow\"><span>https://twitter.com/Space_Station</span></a></span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Facebook: <a href=\"https://mail01.ndc.nasa.gov/owa/redir.aspx?C=yskIE3mVrJ49qVY9tQ6455d-sMXwztg9Bm8aC1NPPr_UZiiQR9DUCA..&URL=https%3A%2F%2Fwww.facebook.com%2FISS\" style=\"color:rgb(149,79,114);\" rel=\"ugc nofollow\"><span>https://www.facebook.com/ISS</span></a></span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><b><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\">Instagram: <a href=\"https://mail01.ndc.nasa.gov/owa/redir.aspx?C=OL2pPbybhOBb75sPE1CA38Jv27_wh7Pdzg9-7svVqIrUZiiQR9DUCA..&URL=https%3A%2F%2Finstagram.com%2Fiss%2F\" style=\"color:rgb(149,79,114);\" rel=\"ugc nofollow\"><span>https://instagram.com/iss/</span></a></span></b></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><span style=\"font-size:10pt;font-family:Verdana, sans-serif;color:rgb(12,20,188);\"> </span></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><span style=\"font-size:10pt;font-family:Verdana, sans-serif;\"><br /></span></p><p class=\"MsoNormal\" style=\"margin:0in 0in 0.0001pt;font-size:11pt;font-family:Calibri, sans-serif;\"><br /></p>",
+      "year": "2017",
+      "creator": "",
+      "subject": "NASA",
+      "collection": "jsc-pao-video-collection, nasa",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/jsc2017m000655_Spacewalking_in_Ultra_High_Definition",
+      "thumbnail": "https://archive.org/services/img/jsc2017m000655_Spacewalking_in_Ultra_High_Definition",
+      "category": "ciencia",
+      "files": [
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.mp4",
+          "format": "MPEG4",
+          "size": 202122572,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.mp4",
+          "format": "MPEG4",
+          "size": 151111905,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ia.mp4",
+          "format": "h.264 IA",
+          "size": 4453458,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ia.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MXF.mp4",
+          "format": "h.264",
+          "size": 3671402,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MXF.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mp4",
+          "format": "h.264",
+          "size": 3610244,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.ia.mp4",
+          "format": "h.264 IA",
+          "size": 3355510,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-MP4.ia.mp4"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mov",
+          "format": "QuickTime",
+          "size": 3046328365,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition_MOV.mov"
+        },
+        {
+          "name": "jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ogv",
+          "format": "Ogg Video",
+          "size": 3584823,
+          "url": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/jsc2017m000655_Spacewalking_in_Ultra_High_Definition/jsc2017m000655_Spacewalking_in_Ultra_High_Definition-YT4K.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-10T22:52:06.918362+00:00",
+      "source": "internet-archive",
       "moderationPolicy": "paused"
     },
     {

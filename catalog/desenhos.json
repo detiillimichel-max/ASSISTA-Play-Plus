@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-09T21:08:29.949232+00:00",
-  "count": 571,
+  "updatedAt": "2026-12-10T22:54:02.813149+00:00",
+  "count": 575,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -13699,6 +13699,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "jims.thanksgiving.marathon",
+      "title": "Jim's Thanksgiving Cartoon Marathon",
+      "description": "A collection of Thanksgiving Specials and cartoons!",
+      "year": "",
+      "creator": "",
+      "subject": "Thanksgiving, Cartoons",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/jims.thanksgiving.marathon",
+      "thumbnail": "https://archive.org/services/img/jims.thanksgiving.marathon",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1979 - Intergalactic Thanksgiving -or- Please Don't Eat the Planet.ia.mp4",
+          "format": "h.264 IA",
+          "size": 262719812,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1979%20-%20Intergalactic%20Thanksgiving%20-or-%20Please%20Don%27t%20Eat%20the%20Planet.ia.mp4"
+        },
+        {
+          "name": "1979 - Intergalactic Thanksgiving -or- Please Don't Eat the Planet.mp4",
+          "format": "MPEG4",
+          "size": 262719812,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1979%20-%20Intergalactic%20Thanksgiving%20-or-%20Please%20Don%27t%20Eat%20the%20Planet.mp4"
+        },
+        {
+          "name": "1985 - Bugs Bunny's Thanksgiving Diet with original commercials!.ia.mp4",
+          "format": "h.264 IA",
+          "size": 194809690,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1985%20-%20Bugs%20Bunny%27s%20Thanksgiving%20Diet%20with%20original%20commercials%21.ia.mp4"
+        },
+        {
+          "name": "1985 - Bugs Bunny's Thanksgiving Diet with original commercials!.mp4",
+          "format": "MPEG4",
+          "size": 194809690,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1985%20-%20Bugs%20Bunny%27s%20Thanksgiving%20Diet%20with%20original%20commercials%21.mp4"
+        },
+        {
+          "name": "1973 - A Charlie Brown Thanksgiving.mp4",
+          "format": "MPEG4",
+          "size": 192444412,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1973%20-%20A%20Charlie%20Brown%20Thanksgiving.mp4"
+        },
+        {
+          "name": "1970 - The Thanksgiving That Almost Wasn't.ia.mp4",
+          "format": "h.264 IA",
+          "size": 164411372,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1970%20-%20The%20Thanksgiving%20That%20Almost%20Wasn%27t.ia.mp4"
+        },
+        {
+          "name": "1970 - The Thanksgiving That Almost Wasn't.mp4",
+          "format": "MPEG4",
+          "size": 164411372,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1970%20-%20The%20Thanksgiving%20That%20Almost%20Wasn%27t.mp4"
+        },
+        {
+          "name": "1945 - Jerky Turkey.ia.mp4",
+          "format": "h.264 IA",
+          "size": 161251458,
+          "url": "https://archive.org/download/jims.thanksgiving.marathon/1945%20-%20Jerky%20Turkey.ia.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/jims.thanksgiving.marathon/1979%20-%20Intergalactic%20Thanksgiving%20-or-%20Please%20Don%27t%20Eat%20the%20Planet.ia.mp4",
+      "validatedAt": "2026-12-10T22:49:54.558750+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "JoeGlowTheFirefly1941",
       "title": "Joe Glow The Firefly ( 1941)",
       "description": "CARTOONS<br />",
@@ -16409,6 +16477,39 @@
       ],
       "playbackUrl": "https://archive.org/download/now_youre_talking_1927/now_youre_talking_1927_512kb.mp4",
       "validatedAt": "2026-10-17T06:16:04.843558+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs",
+      "title": "NSPCC Children's T.V. Favourites: Volume 2 (1992, Full VHS)",
+      "description": "<div>Over 90 minutes of fun-packed entertainment with all your favourite characters on video. The best children's compilation ever!</div><div><br /></div><div>17 stories and songs including:</div><div>\"The Postman Pat Song\" (an animated excerpt from Postman Pat's ABC)</div><div>Thomas the Tank Engine &amp; Friends: Thomas and Gordon</div><div>Spider in the Bath</div><div>Junglies: Albert's Tooth</div><div>Pingu Delivers the Mail</div><div>Spot's Birthday Party</div><div>Huxley Pig Goes Flying</div><div>\"Rupert and the Pirates\" (an excerpt from The All-New Adventures of Rupert)</div><div>Paddington Bear Cleans Up</div><div>Mr. Men and Little Miss: Little Miss Trouble</div><div>Anytime Tales: Elmer (David McKee)</div><div>Nellie the Elephant Rescues Mrs. Maple's Moggy</div><div>Anytime Tales: I Want a Cat (Tony Ross)</div><div>Favourite Nursery Rhymes: \"Bow, Wow says the dog\", \"The Wheels on the Bus\" and \"A Frog He Would a Wooing Go\" (Excerpts taken from \"1, 2. Buckle My Shoe and Other favourite Rhymes)</div><div>Bump's Upside Down Friend</div><div>Rosie and Jim: School (Animated story excerpt)</div><div>\"A Day at the Seaside\" (an excerpt take from Grandpa)</div>",
+      "year": "1992",
+      "creator": "Abbey Home Entertainment and Tempo Video",
+      "subject": "children's shows, british cartoons, tv shows",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "detailsUrl": "https://archive.org/details/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs",
+      "thumbnail": "https://archive.org/services/img/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "NSPCC Children's T.V. Favourites - Volume 2 (1992, Full VHS).mp4",
+          "format": "MPEG4",
+          "size": 732271836,
+          "url": "https://archive.org/download/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs/NSPCC%20Children%27s%20T.V.%20Favourites%20-%20Volume%202%20%281992%2C%20Full%20VHS%29.mp4"
+        },
+        {
+          "name": "NSPCC Children's T.V. Favourites - Volume 2 (1992, Full VHS).ia.mp4",
+          "format": "h.264 IA",
+          "size": 600655768,
+          "url": "https://archive.org/download/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs/NSPCC%20Children%27s%20T.V.%20Favourites%20-%20Volume%202%20%281992%2C%20Full%20VHS%29.ia.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/nspcc-childrens-t.-v.-favourites-volume-2-1992-full-vhs/NSPCC%20Children%27s%20T.V.%20Favourites%20-%20Volume%202%20%281992%2C%20Full%20VHS%29.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "validatedAt": "2026-12-10T22:49:56.198363+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -19650,6 +19751,50 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
+      "title": "Saturday Morning Cartoons (September 6, 1992) Batman The Animated Series WOC 1992 09 12 The Cat And The Claw Part II [ DVD Source]",
+      "description": "Starting off the Saturday Morning with some Batman!",
+      "year": "1992",
+      "creator": "",
+      "subject": "90s, cartoons, tv, woc",
+      "collection": "childrenstelevision, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
+      "thumbnail": "https://archive.org/services/img/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Batman the Animated Series WOC 1992-09-12 - The Cat and The Claw part II [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 256860596,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-12%20-%20The%20Cat%20and%20The%20Claw%20part%20II%20%5BDVD%20source%5D.mp4"
+        },
+        {
+          "name": "Batman the Animated Series WOC 1992-09-06 - On Leather Wings [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 244480076,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-06%20-%20On%20Leather%20Wings%20%5BDVD%20source%5D.mp4"
+        },
+        {
+          "name": "Batman the Animated Series WOC 1992-09-07 - Heart of Ice [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 241510004,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-07%20-%20Heart%20of%20Ice%20%5BDVD%20source%5D.mp4"
+        },
+        {
+          "name": "Batman the Animated Series WOC 1992-09-16 - Be a Clown [DVD source].mp4",
+          "format": "MPEG4",
+          "size": 240557390,
+          "url": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-16%20-%20Be%20a%20Clown%20%5BDVD%20source%5D.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503/Batman%20the%20Animated%20Series%20WOC%201992-09-12%20-%20The%20Cat%20and%20The%20Claw%20part%20II%20%5BDVD%20source%5D.mp4",
+      "validatedAt": "2026-12-10T22:49:53.928696+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "fox-kids",
       "title": "Saturday Morning Cartoons: Fox Kids X-Men Block",
       "description": "KPDX 49 Fox Kids X-Men Block with Jack Hanna's Zoo Life",
@@ -19678,6 +19823,32 @@
       ],
       "playbackUrl": "https://archive.org/download/fox-kids/fox%20kids.mp4",
       "validatedAt": "2026-11-23T18:13:25.888808+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "sat-toonz-1986-1987",
+      "title": "Saturday Morning Toonz 1986/1987 Channel Flipz",
+      "description": "CBS/ABC/NBC Saturday Morning Cartoon Block Channel Surfing Style #tuneintrashout<div><br /></div><div>More On Youtube #garbagepailflixvhs</div>",
+      "year": "1986",
+      "creator": "TV",
+      "subject": "VHS, TV, Saturday Morning Cartoons, Cartoons, Saturday Morning",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/sat-toonz-1986-1987",
+      "thumbnail": "https://archive.org/services/img/sat-toonz-1986-1987",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Sat Toonz 1986-1987.mp4",
+          "format": "MPEG4",
+          "size": 932736874,
+          "url": "https://archive.org/download/sat-toonz-1986-1987/Sat%20Toonz%201986-1987.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/sat-toonz-1986-1987/Sat%20Toonz%201986-1987.mp4",
+      "validatedAt": "2026-12-10T22:49:55.087115+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
