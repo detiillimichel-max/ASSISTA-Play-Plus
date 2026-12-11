@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-10T22:54:02.813149+00:00",
-  "count": 428,
+  "updatedAt": "2026-12-11T23:38:51.941508+00:00",
+  "count": 429,
   "items": [
     {
       "identifier": "32892WingsToGuatemala",
@@ -14824,6 +14824,74 @@
       ],
       "playbackUrl": "https://archive.org/download/the-trojan-women-1971-with-greek-subtitles_202101/The%20Trojan%20Women%201971%20%20With%20Greek%20Subtitles.ia.mp4",
       "validatedAt": "2026-10-20T16:32:01.780754+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "the-wandering-of-the-forgotten-green-city",
+      "title": "The Wandering Automaton and the Enigmatic Green City",
+      "description": "A sentient machine, apparently the last of its kind, slowly traverses a city reclaimed by dense, verdant flora. Its internal directives are corrupted, leaving it with only fragmented purposes and a deep, unsettling curiosity about the absent creators. As it reactivates dormant power conduits and observes the overgrown structures, a profound question emerges: what does it mean to be a guardian when there's nothing left to protect, and who exactly was being protected in the first place? This series explores existential AI and environmental reclamation.",
+      "year": "1992",
+      "creator": "Lumina Echo Animation",
+      "subject": "urban decay, philosophical quest, environmental themes, lost civilization",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/the-wandering-of-the-forgotten-green-city",
+      "thumbnail": "https://archive.org/services/img/the-wandering-of-the-forgotten-green-city",
+      "category": "historia",
+      "files": [
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 8.mp4",
+          "format": "MPEG4",
+          "size": 736527575,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%208.mp4"
+        },
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 115.mp4",
+          "format": "MPEG4",
+          "size": 639175833,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%20115.mp4"
+        },
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 116.mp4",
+          "format": "MPEG4",
+          "size": 588353603,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%20116.mp4"
+        },
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 124.mp4",
+          "format": "MPEG4",
+          "size": 458350786,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%20124.mp4"
+        },
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 70.mp4",
+          "format": "MPEG4",
+          "size": 435715442,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%2070.mp4"
+        },
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 7.mp4",
+          "format": "MPEG4",
+          "size": 426743350,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%207.mp4"
+        },
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 17.mp4",
+          "format": "MPEG4",
+          "size": 387418514,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%2017.mp4"
+        },
+        {
+          "name": "The Wandering Automaton and the Enigmatic Green City observation passage 118.mp4",
+          "format": "MPEG4",
+          "size": 383037353,
+          "url": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%20118.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%208.mp4",
+      "validatedAt": "2026-12-11T23:35:42.913270+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
