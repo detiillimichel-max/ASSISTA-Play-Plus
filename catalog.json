@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-11T23:38:51.941508+00:00",
+  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
   "metadataChecksThisRun": 119,
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 2
+      "requestErrors": 3
     },
     "prelinger": {
       "requests": 1,
@@ -303,6 +303,10 @@
           },
           {
             "type": "request",
+            "error": "HTTP Error 525: <none>"
+          },
+          {
+            "type": "request",
             "error": "The read operation timed out"
           }
         ]
@@ -313,7 +317,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3874,
+  "count": 3883,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -43983,6 +43987,39 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "comic-toons-porky-pig",
+      "title": "ComicToons - Porky Pig",
+      "description": "<span style=\"color:rgb(3,3,3);font-family:Roboto, Arial, sans-serif;font-size:14px;white-space:pre-wrap;background-color:rgb(249,249,249);\">Dear Porky Pig is back in four cartoon adventures.:\nTHE TIMID TOREADOR:\nPorky fights a fierce bull in Old Mexico.\n\nALI-BABA BOUND:\nA battle in the desert with Porky as a member of the famous French Foreign Legion.\n\nWE, THE ANIMALS SQUEAK!:\nPorky becomes a radio presenter and introduces Kansas City Kitty, the best mouser in town to a spellbound audience - but there's a twist in her tale.\n\nNOTES TO YOU:\nWhen poor Porky Pig is tired and just wants to climb into bed and get some sleep, his local cat decides to be an opera singer and gives poor Porky terrible nightmares.\n\nBut Porky Pig takes it all in his stride and gives us a lot of laughs along the way.</span>",
+      "year": "1990",
+      "creator": "Philip L'Oro and ComicToons",
+      "subject": "warner bros. cartoons, looney tunes, merrie melodies, porky pig, public domain cartoons, public domain vhs, vhs, cartoons, redrawn cartoons, redrawn colorized cartoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/comic-toons-porky-pig",
+      "thumbnail": "https://archive.org/services/img/comic-toons-porky-pig",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "ComicToons - Porky Pig.mp4",
+          "format": "h.264",
+          "size": 168579279,
+          "url": "https://archive.org/download/comic-toons-porky-pig/ComicToons%20-%20Porky%20Pig.mp4"
+        },
+        {
+          "name": "ComicToons - Porky Pig.mpg",
+          "format": "MPEG2",
+          "size": 1558929408,
+          "url": "https://archive.org/download/comic-toons-porky-pig/ComicToons%20-%20Porky%20Pig.mpg"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/comic-toons-porky-pig/ComicToons%20-%20Porky%20Pig.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-12T22:14:50.378643+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "comic-toons-philip-loro-international-pictures",
       "title": "ComicToons - The Definitive VHS Collection of Public Domain Cartoons (Philip L'Oro International Pictures)",
       "description": "ComicToons was made in 1989 as a division of Philip L'Oro International Pictures. The company was known for releasing titles of public domain cartoons on videocassette in the United Kingdom at the time.<div><br /></div><div>These tapes were exclusively sold in every pound shop around the UK & Ireland way back in the early 1990's.</div><div><br /></div><div>The tapes also include cartoons dubbed in English from Russia and Ukraine. There were cartoons produced by many studios in America such as Warner Bros., Disney, MGM, Fleischer/Famous Studios, Walter Lantz, etc.</div><div><br /></div><div>UPDATED: 21st March 2022 - The Eastern Delight (Love Works Wonders & The Gingerbread Man)</div>",
@@ -56724,6 +56761,62 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "vts-01-1_20221001_1526",
+      "title": "Saturday Morning Cartoons (Feburary 12, 1989)",
+      "description": "<div>As promised last Sunday when I just dropped the ball on my newest \nstuff!! What's in this package? Make a wish, blow out your candles \ndownload and get ready for a Saturday morning party of surprises!</div><div><br /></div><div>Instead\n of blowing ALL of your money on bets/fantasy, how about helping our \nfellow human and furry friends down in Florida or anywhere Ian destroyed\n (yea, I know they are crazy down there but at least help the innocent \nfurry friends bot get eaten by alligators which you just know has \nalready happened. It will come back to you at least double! You can't expect it, it will just happen!<br /></div><div><br /></div><div><a href=\"https://www.humanesociety.org/\" rel=\"ugc nofollow\">https://www.humanesociety.org/</a> <br /></div><div><br /></div><div>THANK\n YOU AND ENJOY THESE MANY HOURS OF SATURDAY MORNING MEMORIES! SO GO GRAB\n THAT BOWL OF YOUR KIDS CEREAL (or at least that toast and WAY too much \njelly!</div><div></div><div>Read about me, Cosmicwheelz! If I can give, you can give</div><div><br /></div><div><a href=\"https://issuu.com/specialneedslivingindy/do\" rel=\"ugc nofollow\">https://issuu.com/specialneedslivingindy/do</a></div><div><br /></div><div><br /></div><div><br /><br /></div>",
+      "year": "1989",
+      "creator": "",
+      "subject": "80s, 90s, cartoons, woc",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/vts-01-1_20221001_1526",
+      "thumbnail": "https://archive.org/services/img/vts-01-1_20221001_1526",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VTS_01_3.mp4",
+          "format": "h.264",
+          "size": 183173468,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_3.mp4"
+        },
+        {
+          "name": "VTS_01_2.mp4",
+          "format": "h.264",
+          "size": 183120574,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_2.mp4"
+        },
+        {
+          "name": "VTS_01_1.mp4",
+          "format": "h.264",
+          "size": 181972139,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_1.mp4"
+        },
+        {
+          "name": "VTS_01_4.mp4",
+          "format": "h.264",
+          "size": 176976157,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_4.mp4"
+        },
+        {
+          "name": "VTS_01_5.mp4",
+          "format": "h.264",
+          "size": 35368445,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_5.mp4"
+        },
+        {
+          "name": "VIDEO_TS.mp4",
+          "format": "h.264",
+          "size": 8462,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VIDEO_TS.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_3.mp4",
+      "validatedAt": "2026-12-12T22:14:46.095962+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
       "title": "Saturday Morning Cartoons (September 6, 1992) Batman The Animated Series WOC 1992 09 12 The Cat And The Claw Part II [ DVD Source]",
       "description": "Starting off the Saturday Morning with some Batman!",
@@ -62134,6 +62227,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "toonami-dragon-ball",
+      "title": "Toonami Dragon Ball 2001 (W.O.C.)",
+      "description": "A VHS recording of some of the Toonami block of Cartoon Network in 2001, including an incomplete episode of Dragon Ball, a few episodes of Dragon Ball Z, and an incomplete episode of Reboot.  With original commercials included.",
+      "year": "2001",
+      "creator": "Cartoon Network",
+      "subject": "dragon ball, dragon ball z, dbz, anime, cartoons, cartoon network, toonami, reboot, 2001, 2000s tv, 2000s television, tv, television, woc, w.o.c., with original commercials, commercials",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/toonami-dragon-ball",
+      "thumbnail": "https://archive.org/services/img/toonami-dragon-ball",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Toonami Dragon Ball.mp4",
+          "format": "MPEG4",
+          "size": 6942009898,
+          "url": "https://archive.org/download/toonami-dragon-ball/Toonami%20Dragon%20Ball.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/toonami-dragon-ball/Toonami%20Dragon%20Ball.mp4",
+      "validatedAt": "2026-12-12T22:14:46.782372+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "toonheadsthewartimecartoons",
       "title": "ToonHeads - \"The Wartime Cartoons\" (Early Rerun, 5/29/2002 WOC)",
       "description": "From Animation World Network: \"<span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\">On Sunday, July 1 at 10 pm, Cartoon Network's TOONHEADS will look at the many Looney Tunes World War II cartoons. \"The Wartime Cartoons\" will feature clips from over 100 cartoons including the 26 episodes of PRIVATE SNAFU, which were written by Theodore Geisel, i.e. Dr. Seuss. Many of these cartoons show Porky Pig, Bugs Bunny, Daffy Duck, Tom and Jerry, Superman and Popeye heading into battle against the nation's enemies. The special presentation will also air four rarely seen classic examples of wartime cartoons in their entirety. \"Blitz Wolf,\" directed by Tex Avery, shows three little pigs facing off against a treaty-breaking, German-speaking wolf. \"Scrap Happy Daffy\" has Daffy Duck singing a hymn to recycling scrap metal after which he faces off against a goat that bears a striking resemblance to Adolf Hitler. \"Herr Meets Hare\" has Bugs Bunny tangling with Nazi minister Hermann Goring in the Black Forest. \"Russian Rhapsody,\" directed by Bob Clampett, features a plane full of \"gremlins from the Kremlin\" that attack a bomber piloted by Hitler. The show was written by Jerry Beck and George Klein.\"</span><div><span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\"><br /></span></div><div><span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\">This recording was from possibly the first rerun of the special, in mid-2002. Commercials are included, mostly for the PPG Movie and CN Primetime. Video & audio quality is excellent.</span></div><div><span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\"><br /></span></div><div><font color=\"#111111\" face=\"DroidSans\">Recording originally found by CAP! He's been a friend of mine for a while and I was excited to learn that he had this recording. If you want to give him a follow on Twitter: </font>https://twitter.com/C_A_P_</div>",
@@ -62498,6 +62617,75 @@
       ],
       "playbackUrl": "https://archive.org/download/van-beuren-cartoons/Toyland%20Capers.ia.mp4",
       "validatedAt": "2026-10-21T19:38:16.131862+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "van-beurens-rainbow-parade-the-complete-collection",
+      "title": "Van Beuren's Rainbow Parade - The Complete Collection (1934-1936)",
+      "description": "Welcome to the world of Rainbow Parade, a classic collection of animated shorts produced by the Van Beuren Corporation and directed by Burt Gillett, Ted Eshbaugh, Tom Palmer and Dan Gordon.<div><br /></div><div>Over 26 episodes with characters like the Parrotville folks, Molly Moo-Cow, and two comic-strip characters such as The Toonerville Folks by Fontaine Fox and Pat Sullivan's Felix the Cat.</div><div><br /></div><div>All 26 episodes from 1934 to 1936.</div>",
+      "year": "1934",
+      "creator": "Van Beuren Corporation",
+      "subject": "van beuren, van beuren cartoons, parrotville, toonerville trolley, toonerville folks, fontaine fox, pat sullivan, felix the cat, molly moo-cow, molly moo cow, 1930's cartoons, 30's cartoons",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/van-beurens-rainbow-parade-the-complete-collection",
+      "thumbnail": "https://archive.org/services/img/van-beurens-rainbow-parade-the-complete-collection",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Japanese Lanterns (1935) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 77343844,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Japanese%20Lanterns%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        },
+        {
+          "name": "Japanese Lanterns (1935) Van Beuren Studios Rainbow Parade Short Cartoon.mp4",
+          "format": "MPEG4",
+          "size": 77343844,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Japanese%20Lanterns%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.mp4"
+        },
+        {
+          "name": "The Hunting Season (1935).mp4",
+          "format": "h.264",
+          "size": 42552240,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/The%20Hunting%20Season%20%281935%29.mp4"
+        },
+        {
+          "name": "Felix the Cat in Bold King Cole (1936) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 39096722,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Felix%20the%20Cat%20in%20Bold%20King%20Cole%20%281936%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat in Bold King Cole (1936) Van Beuren Studios Rainbow Parade Short Cartoon.mp4",
+          "format": "MPEG4",
+          "size": 39096722,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Felix%20the%20Cat%20in%20Bold%20King%20Cole%20%281936%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.mp4"
+        },
+        {
+          "name": "A Picnic Panic (1935) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 37370532,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/A%20Picnic%20Panic%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        },
+        {
+          "name": "A Picnic Panic (1935) Van Beuren Studios Rainbow Parade Short Cartoon.mp4",
+          "format": "MPEG4",
+          "size": 37370532,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/A%20Picnic%20Panic%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.mp4"
+        },
+        {
+          "name": "The Sunshine Makers (1935) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 33989558,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/The%20Sunshine%20Makers%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Japanese%20Lanterns%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-12T22:14:56.483443+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -63979,6 +64167,32 @@
       "playbackUrl": "https://archive.org/download/videoplayback_20250815_1654/videoplayback.mp4",
       "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "validatedAt": "2026-11-27T16:42:30.752188+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wtbs-yabba-yabba-doo-day-june-1991-woc",
+      "title": "WTBS Yabba Yabba Doo Day (June 1991) Woc",
+      "description": "Over FOUR Hours of The Flinstones! I'm pretty sure this is new to circulation! FULL CONTENT!",
+      "year": "1991",
+      "creator": "",
+      "subject": "50s, 60s, 70s, 80s, 90s, cartoons, Superstation, kids, funny, woc",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/wtbs-yabba-yabba-doo-day-june-1991-woc",
+      "thumbnail": "https://archive.org/services/img/wtbs-yabba-yabba-doo-day-june-1991-woc",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "WTBS Yabba Yabba Doo Day (June 1991) woc.mp4",
+          "format": "MPEG4",
+          "size": 4530028568,
+          "url": "https://archive.org/download/wtbs-yabba-yabba-doo-day-june-1991-woc/WTBS%20Yabba%20Yabba%20Doo%20Day%20%28June%201991%29%20woc.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/wtbs-yabba-yabba-doo-day-june-1991-woc/WTBS%20Yabba%20Yabba%20Doo%20Day%20%28June%201991%29%20woc.mp4",
+      "validatedAt": "2026-12-12T22:14:45.764081+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -75725,6 +75939,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "youtube-SunnyV2",
+      "title": "SunnyV2 (@SunnyV2) [YouTube Channel Archive]",
+      "description": "<div>This is an YouTube channel archive of all videos uploaded by the YouTube user SunnyV2.</div><div><br /></div><div>Most of the thumbnails and descriptions files may be missing as a big part of the videos was downloaded from his Odysee channel as the original uploads on YouTube was either privated or deleted.</div>",
+      "year": "",
+      "creator": "SunnyV2",
+      "subject": "Youtube, video, sunnyv2, minecraft, documentary, biography, narration, twitch, entertainment, education, documentaries, a brief history, youtube documentary, rise and fall, where is, video essay, no swearing, family friendly, youtube documentaries, pvz",
+      "collection": "mirrortube, social-media-video, deemphasize",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/youtube-SunnyV2",
+      "thumbnail": "https://archive.org/services/img/youtube-SunnyV2",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "[2019-08-18] 🔴 LIVE： 2,200 wins, CUSTOMS OCEANIA [IIFthaem91I].mp4",
+          "format": "MPEG4",
+          "size": 1064502509,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2019-08-18%5D%20%F0%9F%94%B4%20LIVE%EF%BC%9A%202%2C200%20wins%2C%20CUSTOMS%20OCEANIA%20%5BIIFthaem91I%5D.mp4"
+        },
+        {
+          "name": "[2020-10-01] The Story of Lachlan [c4U5Xqs1gNk].mp4",
+          "format": "MPEG4",
+          "size": 890659691,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-10-01%5D%20The%20Story%20of%20Lachlan%20%5Bc4U5Xqs1gNk%5D.mp4"
+        },
+        {
+          "name": "[2020-05-04] 5000 cringe quotes for 5000 subscribers [Zhb1gFbAlmE].mp4",
+          "format": "MPEG4",
+          "size": 790708906,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-05-04%5D%205000%20cringe%20quotes%20for%205000%20subscribers%20%5BZhb1gFbAlmE%5D.mp4"
+        },
+        {
+          "name": "[2019-09-03] We met in playground fill, then went THICCO mode in duos [CC9Qu3fm3e0].mp4",
+          "format": "MPEG4",
+          "size": 776926050,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2019-09-03%5D%20We%20met%20in%20playground%20fill%2C%20then%20went%20THICCO%20mode%20in%20duos%20%5BCC9Qu3fm3e0%5D.mp4"
+        },
+        {
+          "name": "[2020-11-05] The Disheartening Downfall of H3H3 Productions [-86BFWhKupM].mp4",
+          "format": "MPEG4",
+          "size": 698036314,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-11-05%5D%20The%20Disheartening%20Downfall%20of%20H3H3%20Productions%20%5B-86BFWhKupM%5D.mp4"
+        },
+        {
+          "name": "[2020-08-06] The Downfall of Fortnite Battle Royale [-LGzBjFZJ3I].mp4",
+          "format": "MPEG4",
+          "size": 672795278,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-08-06%5D%20The%20Downfall%20of%20Fortnite%20Battle%20Royale%20%5B-LGzBjFZJ3I%5D.mp4"
+        },
+        {
+          "name": "[2020-11-25] The Downfall of The Call Of Duty Series [W0hhndhYofo].mp4",
+          "format": "MPEG4",
+          "size": 660034535,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-11-25%5D%20The%20Downfall%20of%20The%20Call%20Of%20Duty%20Series%20%5BW0hhndhYofo%5D.mp4"
+        },
+        {
+          "name": "[2019-08-20] Renegade VS Renegade - The Ultimate Showdown [UgKFDYc7VqM].mp4",
+          "format": "MPEG4",
+          "size": 634083140,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2019-08-20%5D%20Renegade%20VS%20Renegade%20-%20The%20Ultimate%20Showdown%20%5BUgKFDYc7VqM%5D.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/youtube-SunnyV2/%5B2019-08-18%5D%20%F0%9F%94%B4%20LIVE%EF%BC%9A%202%2C200%20wins%2C%20CUSTOMS%20OCEANIA%20%5BIIFthaem91I%5D.mp4",
+      "validatedAt": "2026-12-12T22:15:32.705052+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "praisethelordfebruary31993",
       "title": "TBN Praise the Lord Archive",
       "description": "TBN Praise the Lord Archive <br />",
@@ -78572,6 +78854,38 @@
       ],
       "playbackUrl": "https://archive.org/download/youtube-QePt6oA1m-Q/QePt6oA1m-Q.webm",
       "validatedAt": "2026-10-20T16:28:10.519803+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wild-side-paradise",
+      "title": "The Wild Side Of Paradise ★ Cuba and Hawaii in a Double Feature - with MKV",
+      "description": "<b>The Wild Side Of Paradise ★ Cuba and Hawaii in a Double Feature - with MKV</b><br /><br /> . _ .  <br /><br />I found the original DVD source materials here:<a href=\"https://archive.org/details/NatureISO\" rel=\"ugc nofollow\"> https://archive.org/details/NatureISO</a> I am grateful to RatterFat Video for posting this! <b>Thank you for sharing - RatterFat Video! </b><br /><br /><br /> Discover a Hawaii and Cuba that few tourists are privileged to see in two classic episodes of NATURE contained on one special DVD. Violent Hawaii reveals how the most brutal forces of the natural world created a tropical paradise. Breathtaking high-definition photography captures active volcanoes, monster waves, crushing rockslides, and even blinding blizzards! Cuba: Wild Island of the Caribbean is an astonishing and unprecedented look at Cubas wildlife. From coral reefs and swamps to forests and caves, see some of the worlds most unusual creatures virtually unknown to the outside world until now! <br /><br /><br /><br /><br /><b>If you like shows like this: you are highly encouraged to donate to your local PBS affiliate - now, more than ever, they need your help.<br /><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a></b> <br />\"<b>Urge Congress</b>: Protect PBS Funding. The federal funding that supports Public Media has been eliminated in July of 2025 by the Republicans. Your PBS viewing experience is going away. Now is a critical time to act.\"<br /><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a><br /><div><br /></div><div><br /></div><div><br /></div>(<i>See, you CAN give back something ... </i><b>you can pay \"Attention\"</b><i> … now a viable currency in 2026.</i>)<br /><br /><br /><br /><br /><br /><b>Episodes:</b><br />01 Violent Hawaii<br />02 Cuba: Wild Island Of The Caribbean<br /><br /><br /><br /><br /><b>You may download the ★ entire series - as MP4 ★ all at once, HERE (1.1 GB): <a href=\"https://archive.org/compress/wild-side-paradise/formats=MPEG4&amp;file=/wild-side-paradise.zip\" rel=\"ugc nofollow\">https://archive.org/compress/wild-side-paradise/formats=MPEG4&amp;file=/wild-side-paradise.zip</a> </b><br /><br /><br /><br /><b>You may download the ★ entire series - as MKV ★ all at once, HERE (1.1 GB): <a href=\"https://archive.org/compress/wild-side-paradise/formats=MATROSKA&amp;file=/wild-side-paradise.zip\" rel=\"ugc nofollow\">https://archive.org/compress/wild-side-paradise/formats=MATROSKA&amp;file=/wild-side-paradise.zip</a></b> <br /><br /><br /><br /><br /><b>____________________________________________________________________________________<br /><a href=\"https://archive.org/download/metadata-repo/Fair%20Use%20Notice.pdf\" rel=\"ugc nofollow\">Copyright Disclaimer</a>:</b><br />Under Section 107 of the Copyright Act 1976,<br />allowance is made for \"fair use\" for purposes such as criticism,<br />comment, news reporting, teaching, scholarship, and research. Fair use<br />is a use permitted by copyright statute that might otherwise be<br />infringing. Non-profit, educational or personal use tips the balance in<br />favor of fair use.<br /><br /><b>These videos are all to be used only for free, personal, educational purposes. No other use is authorized.<br />___________________________________________________________________________________<br /></b><br /><br /><br /><b>Episode Descriptions:</b><br /><br /><b>01 Violent Hawaii</b> <br />The Island whose spectacular beauty was forged in fire - and created by turbulent natural forces. Breathtaking HD photography captures a side of Hawaii that tourists rarely see. We accompany geologists as they study active volcanoes at close range, explore a stretch of coastline on the north shore of Maui where waves can rise to as much as 70 feet. Experience a blizzard at the summit of Mauna Kea. Venture into the Hawaiian Islands deep warm water which serves as a protective nursery for thousands of humpbacked whales. James Haughton narrates this riveting program that reveals how the most brutal forces of the natural world created a tropical paradise.<br /><br /><b>02 Cuba: Wild Island Of The Caribbean </b><br />Cubas political and economic isolation from the United States of America has afforded us little opportunity to see its wildlife until now. This astonishing program explores Cuba's coral reefs, swamps, forests and caves to reveal a wild and mysterious island teaming with some of the most unusual creatures on earth. Through a special arrangement with the Cuban government, unprecedented access was granted to film the astonishing diversity of life on the island, much of it virtually unknown until recently. From leaping crocodiles and bee hummingbirds to the largest colony of Caribbean flamingos in the world, each bizarre and exotic creature is a story of triumph against staggering odds.<br /><br /><br /><br /><br /><br /><br /><i>It took 10 minutes 28 seconds to upload files and create this page.</i><br />",
+      "year": "2005",
+      "creator": "WNET",
+      "subject": "Nature, Islands, Cuba, Hawaii, PBS, MKV, Chapter Markers, Entire Series Download Link, Entire Series, ALL Episodes, Complete Series, Educational, Documentary, Adult Learners, Home School",
+      "collection": "lost-telecourses, culturalandacademicfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/wild-side-paradise",
+      "thumbnail": "https://archive.org/services/img/wild-side-paradise",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "01 Violent Hawaii.mp4",
+          "format": "MPEG4",
+          "size": 597164723,
+          "url": "https://archive.org/download/wild-side-paradise/01%20Violent%20Hawaii.mp4"
+        },
+        {
+          "name": "02 Cuba Wild Island.mp4",
+          "format": "MPEG4",
+          "size": 568117585,
+          "url": "https://archive.org/download/wild-side-paradise/02%20Cuba%20Wild%20Island.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/wild-side-paradise/01%20Violent%20Hawaii.mp4",
+      "validatedAt": "2026-12-12T22:15:30.910419+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -107003,6 +107317,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "xd-38664-storyof-civilization-the-oceans-vwr",
+      "title": "\" STORY OF CIVILIZATION:  THE OCEANS \"  SWIMMING, FISHING, PANAMA CANAL, ATLANTIC CABLE     XD38664",
+      "description": "<div>Produced by M. Minter Culver in 1940-41,  the \"Story of Civilization\" was a series of educational films intended to tell the story of mankind through the use of stock footage culled from industrial films. This episode \"Story of the Oceans\" used material supplied by the Panama-Pacific Steamship Company and numerous other companies. </div><div><br /></div><div><br /></div><div>Film starts with shots of a globe turning, oceans marked (0:21–0:53). \"Chapter 1: Conquest of Fear\" (1:15–6:37). Happy toddler by pool. Mother swimming with young children (1:35), splashing / laughing. A line of swimmers stands poolside, elaborate architecture behind. A woman appears in foreground on diving board; she demonstrates breaststroke in air; students mimic. Students lie on ground and practice scissor kick—“land practice\" (1:42). Instructor jumps in pool, demonstrates breaststroke / breathing (2:07). Young boys swimming (2:21). Row of teenage boys dives from dock in sequence, arms linked (\"chain dive”) (2:27–2:45). Champion swimmers featured: Johnny Weismuller (2:45–3:23) including tandem swimming with Martha Norelius (3:46–4:24), diver Helen Meany (4:24-4:52), diver Pete Desjardins (4:52–5:15). A woman dives from board, then “underwater swimming” (underwater camera). People swim after each other / through underwater hoop (5:45). Women release turtle from underwater trunk (6:16). “Chapter II: Creatures of the Sea” (6:37–14:31). Goggle-eye fish (7:03), gills (7:09), fish eating coral (7:15). Large eel by reef, eating (7:21). Wide-mouth fish lies in wait (7:45). Shark with remora sucker fish (7:53). Porpoises (\"friends of the sailors\") dance near boat, clouds reflected (8:17). Tuna fishing boat (“chickens of the sea”): man throws bait, others use rods to yank in abundant fish, which pile on deck (8:39). Fisherman baits line with fish (9:45), catches giant sea bass. Fisherman holds open bass' jaws (10:28). Caught shark writhes in rope. Sharks pulled onboard with difficulty (twisting to get free) (10:41–11:36). Closeup of dead shark jaw / teeth. Sucker fish removed from shark (11:50). Man looks out from deck (12:16). Multiple whales surface nearby (blowhole) (12:30). Fishermen load harpoon gun (12:32). Whale swims in waves. Man readies to shoot. Whale with harpoon attached dragged through waves to ship. Fisherman at stern points to something (13:06). Seals on rocky shore, baby seals in shallows (13:13–14:24). Sea elephant (4:10). “Chapter III: Achievement of Engineering” (14:31–25:00). Map of Panama. Vasco Núñez de Balboa statue (14:53). Tourists traverse ruins of old Panama City (15:02). Kids in New Panama City. People at work, women hanging clothes, men (possibly of South Asian descent) in head wraps chat in park. (16:33). Rural, mountainous landscape (15:41). Couples dance outside to accordion and percussion (16:51). Man cuts coconut (17:06). Panama canal construction (17:33). Heavy machinery (17:55), hill removal by water (18:1). Concrete walls (18:20). Explosion of final canal barrier (18:28). Theodore Roosevelt (18:45). Ship passes through canal (18:53). Elevations (19:27), marked: Colon and Cristobal, gate locks. Ship at lock gate (20:00), engineer operates buttons to open gate (20:12). Electric mules tow ship (20:39).  Sped-up lock float process from ship's viewpoint (22:01). Diagram of canal with Gatun Lake, continental divide, Gold Hill, Galliard cut (22:14) Ship passing Gatun Lake scenery, women lounge, passengers dine (22:28–24:07). Ship passes gates into Pacific Ocean (24:07–25:00). “Chapter IV: Victory of Science” (25:00–35:20). Pod of dolphins surfaces (25:1). Map of Newfoundland / Azores / Atlantic Ocean (25:17), deep sea Atlantic Cable line marked. Robert Bay, Newfoundland (25:30). Workers begin cable installation (25:39). Halifax Western Union Cable Ship SS Cyrus Field with cable passing through spools, buoy (26:04). Illustration: C.S. Dominica (\"the largest cable-laying ship in the world\") in action. Cable spools, pay-off machine (26:00-29:23). Echo depth-finder (29:23), illustration: sound transmitter, sound waves, hydrophone.(30:03). Clouds gather (30:29), captain and first mate assess (30:34). Sailors awoken by \"all hands on deck\" (30:45–31:05). Ship workers climb ladders, work ropes, steer, tend engine; waves increase, cable is under stress (31:10–33:46). Captain smoking pipe (33:46). Windmill by rocky shore (34:00). Azores. Ship docks, cable prepared for onshore installation (34:17).  Diagram of ship / Horta / distance, cable dropping to ocean floor (35:12). Story of Civilization logo. </div><div><br /></div><div>This film is part of the Periscope Film LLC archive, one of the largest historic military, transportation, and aviation stock footage collections in the USA. Entirely film backed, this material is available for licensing in 24p HD, 2k and 4k. For more information visit http://www.PeriscopeFilm.com</div>",
+      "year": "",
+      "creator": "PeriscopeFilm",
+      "subject": "The Oceans, Panama Canal, Atlantic Cable, Story Of Civilization, Stock Footage, Periscope FIlm",
+      "collection": "PeriscopeFilm, ephemera",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/xd-38664-storyof-civilization-the-oceans-vwr",
+      "thumbnail": "https://archive.org/services/img/xd-38664-storyof-civilization-the-oceans-vwr",
+      "category": "historia",
+      "files": [
+        {
+          "name": "XD38664+Story+of+Civilization+The+Oceans_vwr.ia.mp4",
+          "format": "h.264 IA",
+          "size": 562917550,
+          "url": "https://archive.org/download/xd-38664-storyof-civilization-the-oceans-vwr/XD38664%2BStory%2Bof%2BCivilization%2BThe%2BOceans_vwr.ia.mp4"
+        },
+        {
+          "name": "XD38664+Story+of+Civilization+The+Oceans_vwr.mp4",
+          "format": "MPEG4",
+          "size": 562917550,
+          "url": "https://archive.org/download/xd-38664-storyof-civilization-the-oceans-vwr/XD38664%2BStory%2Bof%2BCivilization%2BThe%2BOceans_vwr.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/xd-38664-storyof-civilization-the-oceans-vwr/XD38664%2BStory%2Bof%2BCivilization%2BThe%2BOceans_vwr.ia.mp4",
+      "validatedAt": "2026-12-12T22:15:38.347718+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "32892WingsToGuatemala",
       "title": "\" WINGS TO GUATEMALA \" 1959 PAN AMERICAN AIRWAYS   GUATEMALA  CENTRAL AMERICA TRAVELOGUE  32892",
       "description": "<p class=\"p1\" style=\"margin:0px;font-size:12px;line-height:normal;font-family:Helvetica;color:rgb(185,185,185);\">\"Wings to Guatemala\" is a Pan Am travelogue dating to the 1950's. It is accompanied by beautiful rolling tunes from the Guatemalan Marimba Band. The film is directed by Jean Oser; known for the 1933 Don Quixote, and written by Robert Hertzberg. Viewers peak at a slice of Guatemala; its culture, people and lands touring locations such as Lake Atitlan, Guatemala City and the Tikal temple prior to the removal of foliage. The film opens with the Pan Am logo (:15). Guatemalans push a boat inland amid long palms (:27). It was produced and photographed by Stanley Toogood (:34). A long boat cuts free from foliage (:43). The narrator begins with a brief history of the Guatemalan people and lands (1:01). Guatemalan women scoop drinking water in ceramic pots (1:18), ring out hair (1:33) and wash clothing (1:35) on the shores of lake Atitlan. Boats push out on tranquil waters on Market day (2:22). A shot captures the attire of Guatemalan men as they push oar into water (2:13). Rolling waves lead to rolling Guatemalan countryside (2:40). White stucco buildings are capped with brown roofs (2:49). Market sellers cart furniture up cobblestone streets (3:11). Locals mill through the open air market in Chichicastenango as vendors set up (3:33). A sign notes the location of Abraham Lincoln School (3:39). A child blows a Guatemalan instrument (3:41); others bang on empty glass bottles (3:45). Back at the market, food plates thick with rice are passed out (4:26). Two men inspect new straw hats (4:40). A small white bird plays a small card trick (5:39). The Tikal temple appears under thick foliage (6:20). Ancient etchings line the stones (6:29). Rubber tipped sticks bounce against drum skins (6:39). Guatemalans in masks and festive attire perform a dance in the center of the marketplace (7:01). The stunning architecture of the Iglesias la Merced (7:47) is captured. Architectural ruins (8:54) dating to 1773 are viewed in Antigua known as the Old Capital (9:21). Girls jump rope (9:58) and play ball outside of school (10:05). The Metropolitan Cathedral of Santiago Guatemala (10:16) stands in Guatemala City. A 1950 Pan Am clipper wings in at Pan American Airways (10:36). Flowers bloom in the Antigua Garden (11:39). A local pushes across the lake (13:36). Others wash clothes along the shoreline (13:56). An aerial shot follows of small resident lake side villages (14:08). Female Guatemalans spin yarn and thread for clothing (14:34). Locals ground corn (16:23). Workers pray on the steps in Chichicastenango on market day (17:32). The film concludes with an aerial shot of a mass of worshipper’s practicing religion (18:40).<span class=\"Apple-converted-space\"> </span></p><p class=\"p2\" style=\"margin:0px;font-size:12px;line-height:normal;font-family:Helvetica;color:rgb(185,185,185);min-height:14px;\"><br /></p><p class=\"p1\" style=\"margin:0px;font-size:12px;line-height:normal;font-family:Helvetica;color:rgb(185,185,185);\">Motion picture films don't last forever; many have already been lost or destroyed. For almost two decades, we've worked to collect, scan and preserve the world as it was captured on 35mm, 16mm and 8mm movies -- including home movies, industrial films, and other non-fiction. If you have endangered films you'd like to have scanned, or wish to donate celluloid to Periscope Film so that we can share them with the world, we'd love to hear from you. Contact us via the weblink below.</p><p class=\"p2\" style=\"margin:0px;font-size:12px;line-height:normal;font-family:Helvetica;color:rgb(185,185,185);min-height:14px;\"><br /></p><p class=\"p1\" style=\"margin:0px;font-size:12px;line-height:normal;font-family:Helvetica;color:rgb(185,185,185);\">This film is part of the Periscope Film LLC archive, one of the largest historic military, transportation, and aviation stock footage collections in the USA. Entirely film backed, this material is available for licensing in 24p HD and 2k. For more information visit http://www.PeriscopeFilm.com</p>",
@@ -126822,6 +127168,38 @@
       ],
       "playbackUrl": "https://archive.org/download/Bullet1996FullPrimoEdition/bullet%201996%20full%20primo%20edition.webm",
       "validatedAt": "2026-10-20T16:40:02.008512+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "youtube--Y_qfHu1Tao",
+      "title": "BULLY",
+      "description": "CHANGELOG (3/31/2026)<br /><br />Replaced the stream with a 4K version courtesy of <a href=\"https://archive.org/details/@rippedpages\" rel=\"ugc nofollow\">Rippedpages</a><br /><br />You can find the original 1080p version <a href=\"https://archive.org/details/bully-lp-1080\" rel=\"ugc nofollow\">here</a>",
+      "year": "2026",
+      "creator": "Kanye West",
+      "subject": "Youtube;video;Music;",
+      "collection": "mirrortube, social-media-video, deemphasize",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/youtube--Y_qfHu1Tao",
+      "thumbnail": "https://archive.org/services/img/youtube--Y_qfHu1Tao",
+      "category": "musica",
+      "files": [
+        {
+          "name": "-Y_qfHu1Tao.webm",
+          "format": "WebM",
+          "size": 3025098619,
+          "url": "https://archive.org/download/youtube--Y_qfHu1Tao/-Y_qfHu1Tao.webm"
+        },
+        {
+          "name": "-Y_qfHu1Tao.mp4",
+          "format": "h.264",
+          "size": 333619103,
+          "url": "https://archive.org/download/youtube--Y_qfHu1Tao/-Y_qfHu1Tao.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/youtube--Y_qfHu1Tao/-Y_qfHu1Tao.webm",
+      "validatedAt": "2026-12-12T22:17:02.136433+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -163562,7 +163940,7 @@
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 581,
+      "count": 586,
       "path": "catalog/desenhos.json"
     },
     {
@@ -163574,7 +163952,7 @@
     {
       "key": "documentarios",
       "title": "Documentários",
-      "count": 397,
+      "count": 399,
       "path": "catalog/documentarios.json"
     },
     {
@@ -163586,7 +163964,7 @@
     {
       "key": "historia",
       "title": "História",
-      "count": 429,
+      "count": 430,
       "path": "catalog/historia.json"
     },
     {
@@ -163598,7 +163976,7 @@
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 460,
+      "count": 461,
       "path": "catalog/musica.json"
     }
   ],

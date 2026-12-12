@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-11T23:38:51.941508+00:00",
-  "count": 581,
+  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
+  "count": 586,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -7244,6 +7244,39 @@
       ],
       "playbackUrl": "https://archive.org/download/color-rhapsody/420324%20Concerto%20in%20B%20Flat%20Minor%20%28MeTV%29.mp4",
       "validatedAt": "2026-10-20T16:20:47.344277+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "comic-toons-porky-pig",
+      "title": "ComicToons - Porky Pig",
+      "description": "<span style=\"color:rgb(3,3,3);font-family:Roboto, Arial, sans-serif;font-size:14px;white-space:pre-wrap;background-color:rgb(249,249,249);\">Dear Porky Pig is back in four cartoon adventures.:\nTHE TIMID TOREADOR:\nPorky fights a fierce bull in Old Mexico.\n\nALI-BABA BOUND:\nA battle in the desert with Porky as a member of the famous French Foreign Legion.\n\nWE, THE ANIMALS SQUEAK!:\nPorky becomes a radio presenter and introduces Kansas City Kitty, the best mouser in town to a spellbound audience - but there's a twist in her tale.\n\nNOTES TO YOU:\nWhen poor Porky Pig is tired and just wants to climb into bed and get some sleep, his local cat decides to be an opera singer and gives poor Porky terrible nightmares.\n\nBut Porky Pig takes it all in his stride and gives us a lot of laughs along the way.</span>",
+      "year": "1990",
+      "creator": "Philip L'Oro and ComicToons",
+      "subject": "warner bros. cartoons, looney tunes, merrie melodies, porky pig, public domain cartoons, public domain vhs, vhs, cartoons, redrawn cartoons, redrawn colorized cartoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/comic-toons-porky-pig",
+      "thumbnail": "https://archive.org/services/img/comic-toons-porky-pig",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "ComicToons - Porky Pig.mp4",
+          "format": "h.264",
+          "size": 168579279,
+          "url": "https://archive.org/download/comic-toons-porky-pig/ComicToons%20-%20Porky%20Pig.mp4"
+        },
+        {
+          "name": "ComicToons - Porky Pig.mpg",
+          "format": "MPEG2",
+          "size": 1558929408,
+          "url": "https://archive.org/download/comic-toons-porky-pig/ComicToons%20-%20Porky%20Pig.mpg"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/comic-toons-porky-pig/ComicToons%20-%20Porky%20Pig.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-12T22:14:50.378643+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -19989,6 +20022,62 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "vts-01-1_20221001_1526",
+      "title": "Saturday Morning Cartoons (Feburary 12, 1989)",
+      "description": "<div>As promised last Sunday when I just dropped the ball on my newest \nstuff!! What's in this package? Make a wish, blow out your candles \ndownload and get ready for a Saturday morning party of surprises!</div><div><br /></div><div>Instead\n of blowing ALL of your money on bets/fantasy, how about helping our \nfellow human and furry friends down in Florida or anywhere Ian destroyed\n (yea, I know they are crazy down there but at least help the innocent \nfurry friends bot get eaten by alligators which you just know has \nalready happened. It will come back to you at least double! You can't expect it, it will just happen!<br /></div><div><br /></div><div><a href=\"https://www.humanesociety.org/\" rel=\"ugc nofollow\">https://www.humanesociety.org/</a> <br /></div><div><br /></div><div>THANK\n YOU AND ENJOY THESE MANY HOURS OF SATURDAY MORNING MEMORIES! SO GO GRAB\n THAT BOWL OF YOUR KIDS CEREAL (or at least that toast and WAY too much \njelly!</div><div></div><div>Read about me, Cosmicwheelz! If I can give, you can give</div><div><br /></div><div><a href=\"https://issuu.com/specialneedslivingindy/do\" rel=\"ugc nofollow\">https://issuu.com/specialneedslivingindy/do</a></div><div><br /></div><div><br /></div><div><br /><br /></div>",
+      "year": "1989",
+      "creator": "",
+      "subject": "80s, 90s, cartoons, woc",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/vts-01-1_20221001_1526",
+      "thumbnail": "https://archive.org/services/img/vts-01-1_20221001_1526",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VTS_01_3.mp4",
+          "format": "h.264",
+          "size": 183173468,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_3.mp4"
+        },
+        {
+          "name": "VTS_01_2.mp4",
+          "format": "h.264",
+          "size": 183120574,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_2.mp4"
+        },
+        {
+          "name": "VTS_01_1.mp4",
+          "format": "h.264",
+          "size": 181972139,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_1.mp4"
+        },
+        {
+          "name": "VTS_01_4.mp4",
+          "format": "h.264",
+          "size": 176976157,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_4.mp4"
+        },
+        {
+          "name": "VTS_01_5.mp4",
+          "format": "h.264",
+          "size": 35368445,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_5.mp4"
+        },
+        {
+          "name": "VIDEO_TS.mp4",
+          "format": "h.264",
+          "size": 8462,
+          "url": "https://archive.org/download/vts-01-1_20221001_1526/VIDEO_TS.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_3.mp4",
+      "validatedAt": "2026-12-12T22:14:46.095962+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "batman-the-animated-series-woc-1992-09-12-the-cat-and-the-claw-part-ii-dvd-source_202503",
       "title": "Saturday Morning Cartoons (September 6, 1992) Batman The Animated Series WOC 1992 09 12 The Cat And The Claw Part II [ DVD Source]",
       "description": "Starting off the Saturday Morning with some Batman!",
@@ -25399,6 +25488,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "toonami-dragon-ball",
+      "title": "Toonami Dragon Ball 2001 (W.O.C.)",
+      "description": "A VHS recording of some of the Toonami block of Cartoon Network in 2001, including an incomplete episode of Dragon Ball, a few episodes of Dragon Ball Z, and an incomplete episode of Reboot.  With original commercials included.",
+      "year": "2001",
+      "creator": "Cartoon Network",
+      "subject": "dragon ball, dragon ball z, dbz, anime, cartoons, cartoon network, toonami, reboot, 2001, 2000s tv, 2000s television, tv, television, woc, w.o.c., with original commercials, commercials",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/toonami-dragon-ball",
+      "thumbnail": "https://archive.org/services/img/toonami-dragon-ball",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Toonami Dragon Ball.mp4",
+          "format": "MPEG4",
+          "size": 6942009898,
+          "url": "https://archive.org/download/toonami-dragon-ball/Toonami%20Dragon%20Ball.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/toonami-dragon-ball/Toonami%20Dragon%20Ball.mp4",
+      "validatedAt": "2026-12-12T22:14:46.782372+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "toonheadsthewartimecartoons",
       "title": "ToonHeads - \"The Wartime Cartoons\" (Early Rerun, 5/29/2002 WOC)",
       "description": "From Animation World Network: \"<span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\">On Sunday, July 1 at 10 pm, Cartoon Network's TOONHEADS will look at the many Looney Tunes World War II cartoons. \"The Wartime Cartoons\" will feature clips from over 100 cartoons including the 26 episodes of PRIVATE SNAFU, which were written by Theodore Geisel, i.e. Dr. Seuss. Many of these cartoons show Porky Pig, Bugs Bunny, Daffy Duck, Tom and Jerry, Superman and Popeye heading into battle against the nation's enemies. The special presentation will also air four rarely seen classic examples of wartime cartoons in their entirety. \"Blitz Wolf,\" directed by Tex Avery, shows three little pigs facing off against a treaty-breaking, German-speaking wolf. \"Scrap Happy Daffy\" has Daffy Duck singing a hymn to recycling scrap metal after which he faces off against a goat that bears a striking resemblance to Adolf Hitler. \"Herr Meets Hare\" has Bugs Bunny tangling with Nazi minister Hermann Goring in the Black Forest. \"Russian Rhapsody,\" directed by Bob Clampett, features a plane full of \"gremlins from the Kremlin\" that attack a bomber piloted by Hitler. The show was written by Jerry Beck and George Klein.\"</span><div><span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\"><br /></span></div><div><span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\">This recording was from possibly the first rerun of the special, in mid-2002. Commercials are included, mostly for the PPG Movie and CN Primetime. Video & audio quality is excellent.</span></div><div><span style=\"font-size:16px;color:rgb(17,17,17);font-family:DroidSans;\"><br /></span></div><div><font color=\"#111111\" face=\"DroidSans\">Recording originally found by CAP! He's been a friend of mine for a while and I was excited to learn that he had this recording. If you want to give him a follow on Twitter: </font>https://twitter.com/C_A_P_</div>",
@@ -25763,6 +25878,75 @@
       ],
       "playbackUrl": "https://archive.org/download/van-beuren-cartoons/Toyland%20Capers.ia.mp4",
       "validatedAt": "2026-10-21T19:38:16.131862+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "van-beurens-rainbow-parade-the-complete-collection",
+      "title": "Van Beuren's Rainbow Parade - The Complete Collection (1934-1936)",
+      "description": "Welcome to the world of Rainbow Parade, a classic collection of animated shorts produced by the Van Beuren Corporation and directed by Burt Gillett, Ted Eshbaugh, Tom Palmer and Dan Gordon.<div><br /></div><div>Over 26 episodes with characters like the Parrotville folks, Molly Moo-Cow, and two comic-strip characters such as The Toonerville Folks by Fontaine Fox and Pat Sullivan's Felix the Cat.</div><div><br /></div><div>All 26 episodes from 1934 to 1936.</div>",
+      "year": "1934",
+      "creator": "Van Beuren Corporation",
+      "subject": "van beuren, van beuren cartoons, parrotville, toonerville trolley, toonerville folks, fontaine fox, pat sullivan, felix the cat, molly moo-cow, molly moo cow, 1930's cartoons, 30's cartoons",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/van-beurens-rainbow-parade-the-complete-collection",
+      "thumbnail": "https://archive.org/services/img/van-beurens-rainbow-parade-the-complete-collection",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Japanese Lanterns (1935) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 77343844,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Japanese%20Lanterns%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        },
+        {
+          "name": "Japanese Lanterns (1935) Van Beuren Studios Rainbow Parade Short Cartoon.mp4",
+          "format": "MPEG4",
+          "size": 77343844,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Japanese%20Lanterns%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.mp4"
+        },
+        {
+          "name": "The Hunting Season (1935).mp4",
+          "format": "h.264",
+          "size": 42552240,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/The%20Hunting%20Season%20%281935%29.mp4"
+        },
+        {
+          "name": "Felix the Cat in Bold King Cole (1936) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 39096722,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Felix%20the%20Cat%20in%20Bold%20King%20Cole%20%281936%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat in Bold King Cole (1936) Van Beuren Studios Rainbow Parade Short Cartoon.mp4",
+          "format": "MPEG4",
+          "size": 39096722,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Felix%20the%20Cat%20in%20Bold%20King%20Cole%20%281936%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.mp4"
+        },
+        {
+          "name": "A Picnic Panic (1935) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 37370532,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/A%20Picnic%20Panic%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        },
+        {
+          "name": "A Picnic Panic (1935) Van Beuren Studios Rainbow Parade Short Cartoon.mp4",
+          "format": "MPEG4",
+          "size": 37370532,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/A%20Picnic%20Panic%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.mp4"
+        },
+        {
+          "name": "The Sunshine Makers (1935) Van Beuren Studios Rainbow Parade Short Cartoon.ia.mp4",
+          "format": "h.264 IA",
+          "size": 33989558,
+          "url": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/The%20Sunshine%20Makers%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/van-beurens-rainbow-parade-the-complete-collection/Japanese%20Lanterns%20%281935%29%20Van%20Beuren%20Studios%20Rainbow%20Parade%20Short%20Cartoon.ia.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-12T22:14:56.483443+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -27244,6 +27428,32 @@
       "playbackUrl": "https://archive.org/download/videoplayback_20250815_1654/videoplayback.mp4",
       "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "validatedAt": "2026-11-27T16:42:30.752188+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wtbs-yabba-yabba-doo-day-june-1991-woc",
+      "title": "WTBS Yabba Yabba Doo Day (June 1991) Woc",
+      "description": "Over FOUR Hours of The Flinstones! I'm pretty sure this is new to circulation! FULL CONTENT!",
+      "year": "1991",
+      "creator": "",
+      "subject": "50s, 60s, 70s, 80s, 90s, cartoons, Superstation, kids, funny, woc",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/wtbs-yabba-yabba-doo-day-june-1991-woc",
+      "thumbnail": "https://archive.org/services/img/wtbs-yabba-yabba-doo-day-june-1991-woc",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "WTBS Yabba Yabba Doo Day (June 1991) woc.mp4",
+          "format": "MPEG4",
+          "size": 4530028568,
+          "url": "https://archive.org/download/wtbs-yabba-yabba-doo-day-june-1991-woc/WTBS%20Yabba%20Yabba%20Doo%20Day%20%28June%201991%29%20woc.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/wtbs-yabba-yabba-doo-day-june-1991-woc/WTBS%20Yabba%20Yabba%20Doo%20Day%20%28June%201991%29%20woc.mp4",
+      "validatedAt": "2026-12-12T22:14:45.764081+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

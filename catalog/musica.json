@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-11T23:38:51.941508+00:00",
-  "count": 460,
+  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
+  "count": 461,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -3217,6 +3217,38 @@
       ],
       "playbackUrl": "https://archive.org/download/Bullet1996FullPrimoEdition/bullet%201996%20full%20primo%20edition.webm",
       "validatedAt": "2026-10-20T16:40:02.008512+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "youtube--Y_qfHu1Tao",
+      "title": "BULLY",
+      "description": "CHANGELOG (3/31/2026)<br /><br />Replaced the stream with a 4K version courtesy of <a href=\"https://archive.org/details/@rippedpages\" rel=\"ugc nofollow\">Rippedpages</a><br /><br />You can find the original 1080p version <a href=\"https://archive.org/details/bully-lp-1080\" rel=\"ugc nofollow\">here</a>",
+      "year": "2026",
+      "creator": "Kanye West",
+      "subject": "Youtube;video;Music;",
+      "collection": "mirrortube, social-media-video, deemphasize",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/youtube--Y_qfHu1Tao",
+      "thumbnail": "https://archive.org/services/img/youtube--Y_qfHu1Tao",
+      "category": "musica",
+      "files": [
+        {
+          "name": "-Y_qfHu1Tao.webm",
+          "format": "WebM",
+          "size": 3025098619,
+          "url": "https://archive.org/download/youtube--Y_qfHu1Tao/-Y_qfHu1Tao.webm"
+        },
+        {
+          "name": "-Y_qfHu1Tao.mp4",
+          "format": "h.264",
+          "size": 333619103,
+          "url": "https://archive.org/download/youtube--Y_qfHu1Tao/-Y_qfHu1Tao.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/youtube--Y_qfHu1Tao/-Y_qfHu1Tao.webm",
+      "validatedAt": "2026-12-12T22:17:02.136433+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

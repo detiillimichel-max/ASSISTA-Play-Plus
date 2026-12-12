@@ -1,8 +1,8 @@
 {
   "category": "documentarios",
   "title": "Documentários",
-  "updatedAt": "2026-12-11T23:38:51.941508+00:00",
-  "count": 397,
+  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
+  "count": 399,
   "items": [
     {
       "identifier": "silverlake-life-ovid-on-vimeo",
@@ -11209,6 +11209,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "youtube-SunnyV2",
+      "title": "SunnyV2 (@SunnyV2) [YouTube Channel Archive]",
+      "description": "<div>This is an YouTube channel archive of all videos uploaded by the YouTube user SunnyV2.</div><div><br /></div><div>Most of the thumbnails and descriptions files may be missing as a big part of the videos was downloaded from his Odysee channel as the original uploads on YouTube was either privated or deleted.</div>",
+      "year": "",
+      "creator": "SunnyV2",
+      "subject": "Youtube, video, sunnyv2, minecraft, documentary, biography, narration, twitch, entertainment, education, documentaries, a brief history, youtube documentary, rise and fall, where is, video essay, no swearing, family friendly, youtube documentaries, pvz",
+      "collection": "mirrortube, social-media-video, deemphasize",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/youtube-SunnyV2",
+      "thumbnail": "https://archive.org/services/img/youtube-SunnyV2",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "[2019-08-18] 🔴 LIVE： 2,200 wins, CUSTOMS OCEANIA [IIFthaem91I].mp4",
+          "format": "MPEG4",
+          "size": 1064502509,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2019-08-18%5D%20%F0%9F%94%B4%20LIVE%EF%BC%9A%202%2C200%20wins%2C%20CUSTOMS%20OCEANIA%20%5BIIFthaem91I%5D.mp4"
+        },
+        {
+          "name": "[2020-10-01] The Story of Lachlan [c4U5Xqs1gNk].mp4",
+          "format": "MPEG4",
+          "size": 890659691,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-10-01%5D%20The%20Story%20of%20Lachlan%20%5Bc4U5Xqs1gNk%5D.mp4"
+        },
+        {
+          "name": "[2020-05-04] 5000 cringe quotes for 5000 subscribers [Zhb1gFbAlmE].mp4",
+          "format": "MPEG4",
+          "size": 790708906,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-05-04%5D%205000%20cringe%20quotes%20for%205000%20subscribers%20%5BZhb1gFbAlmE%5D.mp4"
+        },
+        {
+          "name": "[2019-09-03] We met in playground fill, then went THICCO mode in duos [CC9Qu3fm3e0].mp4",
+          "format": "MPEG4",
+          "size": 776926050,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2019-09-03%5D%20We%20met%20in%20playground%20fill%2C%20then%20went%20THICCO%20mode%20in%20duos%20%5BCC9Qu3fm3e0%5D.mp4"
+        },
+        {
+          "name": "[2020-11-05] The Disheartening Downfall of H3H3 Productions [-86BFWhKupM].mp4",
+          "format": "MPEG4",
+          "size": 698036314,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-11-05%5D%20The%20Disheartening%20Downfall%20of%20H3H3%20Productions%20%5B-86BFWhKupM%5D.mp4"
+        },
+        {
+          "name": "[2020-08-06] The Downfall of Fortnite Battle Royale [-LGzBjFZJ3I].mp4",
+          "format": "MPEG4",
+          "size": 672795278,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-08-06%5D%20The%20Downfall%20of%20Fortnite%20Battle%20Royale%20%5B-LGzBjFZJ3I%5D.mp4"
+        },
+        {
+          "name": "[2020-11-25] The Downfall of The Call Of Duty Series [W0hhndhYofo].mp4",
+          "format": "MPEG4",
+          "size": 660034535,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2020-11-25%5D%20The%20Downfall%20of%20The%20Call%20Of%20Duty%20Series%20%5BW0hhndhYofo%5D.mp4"
+        },
+        {
+          "name": "[2019-08-20] Renegade VS Renegade - The Ultimate Showdown [UgKFDYc7VqM].mp4",
+          "format": "MPEG4",
+          "size": 634083140,
+          "url": "https://archive.org/download/youtube-SunnyV2/%5B2019-08-20%5D%20Renegade%20VS%20Renegade%20-%20The%20Ultimate%20Showdown%20%5BUgKFDYc7VqM%5D.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/youtube-SunnyV2/%5B2019-08-18%5D%20%F0%9F%94%B4%20LIVE%EF%BC%9A%202%2C200%20wins%2C%20CUSTOMS%20OCEANIA%20%5BIIFthaem91I%5D.mp4",
+      "validatedAt": "2026-12-12T22:15:32.705052+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "praisethelordfebruary31993",
       "title": "TBN Praise the Lord Archive",
       "description": "TBN Praise the Lord Archive <br />",
@@ -14056,6 +14124,38 @@
       ],
       "playbackUrl": "https://archive.org/download/youtube-QePt6oA1m-Q/QePt6oA1m-Q.webm",
       "validatedAt": "2026-10-20T16:28:10.519803+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wild-side-paradise",
+      "title": "The Wild Side Of Paradise ★ Cuba and Hawaii in a Double Feature - with MKV",
+      "description": "<b>The Wild Side Of Paradise ★ Cuba and Hawaii in a Double Feature - with MKV</b><br /><br /> . _ .  <br /><br />I found the original DVD source materials here:<a href=\"https://archive.org/details/NatureISO\" rel=\"ugc nofollow\"> https://archive.org/details/NatureISO</a> I am grateful to RatterFat Video for posting this! <b>Thank you for sharing - RatterFat Video! </b><br /><br /><br /> Discover a Hawaii and Cuba that few tourists are privileged to see in two classic episodes of NATURE contained on one special DVD. Violent Hawaii reveals how the most brutal forces of the natural world created a tropical paradise. Breathtaking high-definition photography captures active volcanoes, monster waves, crushing rockslides, and even blinding blizzards! Cuba: Wild Island of the Caribbean is an astonishing and unprecedented look at Cubas wildlife. From coral reefs and swamps to forests and caves, see some of the worlds most unusual creatures virtually unknown to the outside world until now! <br /><br /><br /><br /><br /><b>If you like shows like this: you are highly encouraged to donate to your local PBS affiliate - now, more than ever, they need your help.<br /><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a></b> <br />\"<b>Urge Congress</b>: Protect PBS Funding. The federal funding that supports Public Media has been eliminated in July of 2025 by the Republicans. Your PBS viewing experience is going away. Now is a critical time to act.\"<br /><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a><br /><div><br /></div><div><br /></div><div><br /></div>(<i>See, you CAN give back something ... </i><b>you can pay \"Attention\"</b><i> … now a viable currency in 2026.</i>)<br /><br /><br /><br /><br /><br /><b>Episodes:</b><br />01 Violent Hawaii<br />02 Cuba: Wild Island Of The Caribbean<br /><br /><br /><br /><br /><b>You may download the ★ entire series - as MP4 ★ all at once, HERE (1.1 GB): <a href=\"https://archive.org/compress/wild-side-paradise/formats=MPEG4&amp;file=/wild-side-paradise.zip\" rel=\"ugc nofollow\">https://archive.org/compress/wild-side-paradise/formats=MPEG4&amp;file=/wild-side-paradise.zip</a> </b><br /><br /><br /><br /><b>You may download the ★ entire series - as MKV ★ all at once, HERE (1.1 GB): <a href=\"https://archive.org/compress/wild-side-paradise/formats=MATROSKA&amp;file=/wild-side-paradise.zip\" rel=\"ugc nofollow\">https://archive.org/compress/wild-side-paradise/formats=MATROSKA&amp;file=/wild-side-paradise.zip</a></b> <br /><br /><br /><br /><br /><b>____________________________________________________________________________________<br /><a href=\"https://archive.org/download/metadata-repo/Fair%20Use%20Notice.pdf\" rel=\"ugc nofollow\">Copyright Disclaimer</a>:</b><br />Under Section 107 of the Copyright Act 1976,<br />allowance is made for \"fair use\" for purposes such as criticism,<br />comment, news reporting, teaching, scholarship, and research. Fair use<br />is a use permitted by copyright statute that might otherwise be<br />infringing. Non-profit, educational or personal use tips the balance in<br />favor of fair use.<br /><br /><b>These videos are all to be used only for free, personal, educational purposes. No other use is authorized.<br />___________________________________________________________________________________<br /></b><br /><br /><br /><b>Episode Descriptions:</b><br /><br /><b>01 Violent Hawaii</b> <br />The Island whose spectacular beauty was forged in fire - and created by turbulent natural forces. Breathtaking HD photography captures a side of Hawaii that tourists rarely see. We accompany geologists as they study active volcanoes at close range, explore a stretch of coastline on the north shore of Maui where waves can rise to as much as 70 feet. Experience a blizzard at the summit of Mauna Kea. Venture into the Hawaiian Islands deep warm water which serves as a protective nursery for thousands of humpbacked whales. James Haughton narrates this riveting program that reveals how the most brutal forces of the natural world created a tropical paradise.<br /><br /><b>02 Cuba: Wild Island Of The Caribbean </b><br />Cubas political and economic isolation from the United States of America has afforded us little opportunity to see its wildlife until now. This astonishing program explores Cuba's coral reefs, swamps, forests and caves to reveal a wild and mysterious island teaming with some of the most unusual creatures on earth. Through a special arrangement with the Cuban government, unprecedented access was granted to film the astonishing diversity of life on the island, much of it virtually unknown until recently. From leaping crocodiles and bee hummingbirds to the largest colony of Caribbean flamingos in the world, each bizarre and exotic creature is a story of triumph against staggering odds.<br /><br /><br /><br /><br /><br /><br /><i>It took 10 minutes 28 seconds to upload files and create this page.</i><br />",
+      "year": "2005",
+      "creator": "WNET",
+      "subject": "Nature, Islands, Cuba, Hawaii, PBS, MKV, Chapter Markers, Entire Series Download Link, Entire Series, ALL Episodes, Complete Series, Educational, Documentary, Adult Learners, Home School",
+      "collection": "lost-telecourses, culturalandacademicfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/wild-side-paradise",
+      "thumbnail": "https://archive.org/services/img/wild-side-paradise",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "01 Violent Hawaii.mp4",
+          "format": "MPEG4",
+          "size": 597164723,
+          "url": "https://archive.org/download/wild-side-paradise/01%20Violent%20Hawaii.mp4"
+        },
+        {
+          "name": "02 Cuba Wild Island.mp4",
+          "format": "MPEG4",
+          "size": 568117585,
+          "url": "https://archive.org/download/wild-side-paradise/02%20Cuba%20Wild%20Island.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/wild-side-paradise/01%20Violent%20Hawaii.mp4",
+      "validatedAt": "2026-12-12T22:15:30.910419+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
