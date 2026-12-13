@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
-  "count": 477,
+  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
+  "count": 498,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -892,6 +892,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2022/11/07/138111-768324053_large.mp4",
       "validatedAt": "2026-11-23T18:18:53.870000+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:5157",
+      "source": "pixabay",
+      "source_id": "5157",
+      "title": "alphabet, letter, typography, font, text, writing, education, learning, school, literacy, language, symbol, capital-letter, lowercase-letter, animation, beautiful wallpaper, motion-graphic, background, abstract, gray, monochrome",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5157/",
+      "sourceUrl": "https://pixabay.com/videos/id-5157/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363117+00:00",
+      "files": [
+        {
+          "name": "alphabet, letter, typography, font, text, writing, education, learning, school, literacy, language, symbol, capital-letter, lowercase-letter, animation, beautiful wallpaper, motion-graphic, background, abstract, gray, monochrome",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/13/5157-183300197_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/13/5157-183300197_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056292+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -2053,6 +2081,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:8579",
+      "source": "pixabay",
+      "source_id": "8579",
+      "title": "atom, electron, nucleus, orbit, orbital, particle, physics, science, energy, atomic model, animation, motion graphics, glow, light flare, blue background, red light, white line, subatomic, quantum, 3D render",
+      "description": "",
+      "creator": "PIRO4D",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-8579/",
+      "sourceUrl": "https://pixabay.com/videos/id-8579/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711527+00:00",
+      "files": [
+        {
+          "name": "atom, electron, nucleus, orbit, orbital, particle, physics, science, energy, atomic model, animation, motion graphics, glow, light flare, blue background, red light, white line, subatomic, quantum, 3D render",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/04/05/8579-211655655_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/04/05/8579-211655655_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056098+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "AtomicEnergyForSpace",
       "title": "Atomic Energy For Space",
       "description": "The Magic Of The Atom, No. 031, Atomic Energy For Space.<div>Co-producer, Handel Film Corp./Atomic Energy Commission/National Aeronautics and Space Administration<br /><div>\nNo description at National Archives but listed in AEC <a href=\"https://archive.org/details/16mmfilmcombined00usatrich\" rel=\"ugc nofollow\">16mm film combined catalog (1966)</a>: \"Produced by the Handel Film Corporation with the cooperation  of the USAEC and the National Aeronautics and Space Administration. For sale by Handel Film Corporation at $195.00 per  print, F.O.B. Los Angeles. Available for loan (free) from AEC  Headquarters and field libraries. Permission for use of AEC  library prints for public service or educational telecasting must  be obtained from the Chief, Audio- Visual Branch, Division of  Public Information, U. S. Atomic Energy Commission, Washington, D. C. 20545.\n\nThe film explains why only atomic energy can satisfy some of the future power needs for the exploration of deep space. Nuclear energy for space is being developed through two basic applications: the nuclear rocket for space propulsion, and in isotopic or reactor power plants which can produce the electricity essential for spacecraft operations.\n\nIt is explained that the nuclear rocket being developed jointly by the  AEC and NASA in the Rover program, which will be essential for manned flights to the planets of our solar system and beyond, will use a nuclear reactor, or \"atomic furnace,\" to heat, vaporize and expand liquid hydrogen, and expel it from a nozzle to produce thrust.\n\nThe efficiency of nuclear and chemical rockets is compared, and it is noted that there will be a great reduction in the weight of the nuclear propulsion system as opposed to chemical rockets. The \"fission\" process to produce nuclear heat is explained with animation, as  well as how this heat is used to produce thrust in the versatile nuclear engine. Shown also are the KIWI and NERVA nuclear reactor systems during \"nozzle-up\" ground tests. Scientists look forward to nuclear  engines of the Phoebus series that will develop about 275,000 pounds of  thrust for deep space probes.\n\nThe film then turns to the SNAP devices Systems for Nuclear Auxiliary Power: devices that supply electricity for all the various housekeeping and operational sub-systems of spacecraft and satellites (radio, TV, transmitters, computers, etc.). There are two types: isotopic generators (atomic batteries) and the nuclear power reactor. The film shows the first isotopic space generator which went into orbit in a satellite in 1961. By animation, it is illustrated how the decay of radio-isotopic materials produces heat which is converted directly to electricity by thermocouples. Also explained and illustrated is the nuclear reactor for auxiliary power, with scenes of the 1965 launch of the first reactor into orbit. This SNAP-10A reactor produced a half million watt-hours of electricity during operation. Future astronauts will  travel in spacecraft propelled by nuclear rockets. The huge array of  instruments and control devices in their spacecraft and those they will leave on the moon and planets will receive electricity from nuclear  power generators.\"\nNational Archives Identifier:<a href=\"http://research.archives.gov/description/88102\" rel=\"ugc nofollow\">88102</a></div></div>",
@@ -2220,6 +2276,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:141519",
+      "source": "pixabay",
+      "source_id": "141519",
+      "title": "book, reading, page, literature, education, read, nature, viewpoint, sea, seaside, wind, cloudy",
+      "description": "",
+      "creator": "stefaniejockschat",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-141519/",
+      "sourceUrl": "https://pixabay.com/videos/id-141519/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363082+00:00",
+      "files": [
+        {
+          "name": "book, reading, page, literature, education, read, nature, viewpoint, sea, seaside, wind, cloudy",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056270+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:185092",
       "source": "pixabay",
       "source_id": "185092",
@@ -2273,6 +2357,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2024/03/15/204243-923909579_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484147+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:6840",
+      "source": "pixabay",
+      "source_id": "6840",
+      "title": "brain, education, science, mind, intelligence, human, medical, health, organ, medicine, memory, intellect, head, knowledge, learning, idea, genius, mental, cerebrum, cerebellum, psychology, creative, think, imagination, intellectual, cerebral, innovation, solution, anatomy, healthcare, 3d, body, pharmaceutical, doctor, medic, biology, scientific, research",
+      "description": "",
+      "creator": "sbtlneet",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-6840/",
+      "sourceUrl": "https://pixabay.com/videos/id-6840/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363167+00:00",
+      "files": [
+        {
+          "name": "brain, education, science, mind, intelligence, human, medical, health, organ, medicine, memory, intellect, head, knowledge, learning, idea, genius, mental, cerebrum, cerebellum, psychology, creative, think, imagination, intellectual, cerebr",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/12/20/6840-196573698_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/12/20/6840-196573698_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056317+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -2451,6 +2563,90 @@
       "playbackUrl": "https://archive.org/download/cbs-news-special-the-week-in-space-june-3-1966/CBS%20News%20Special%20The%20Week%20in%20Space-%20June%203-%201966.mp4",
       "validatedAt": "2026-10-20T16:35:47.717701+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:22182",
+      "source": "pixabay",
+      "source_id": "22182",
+      "title": "chalk-drawing, classroom, teacher, student, education, hand, chalk, blackboard, desk, chair, globe, clock, lesson, school, illustration, sketch, perspective, animation, eraser, learning",
+      "description": "",
+      "creator": "RaniRamli",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-22182/",
+      "sourceUrl": "https://pixabay.com/videos/id-22182/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363155+00:00",
+      "files": [
+        {
+          "name": "chalk-drawing, classroom, teacher, student, education, hand, chalk, blackboard, desk, chair, globe, clock, lesson, school, illustration, sketch, perspective, animation, eraser, learning",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/03/21/22182-325698769_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/03/21/22182-325698769_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056308+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:18400",
+      "source": "pixabay",
+      "source_id": "18400",
+      "title": "chalkboard, blackboard, chalk, light bulb, lightbulb, idea, inspiration, creativity, brainstorming, innovation, thought, solution, knowledge, education, school, learning, drawing, sketch, symbol, illumination",
+      "description": "",
+      "creator": "athree23",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-18400/",
+      "sourceUrl": "https://pixabay.com/videos/id-18400/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363141+00:00",
+      "files": [
+        {
+          "name": "chalkboard, blackboard, chalk, light bulb, lightbulb, idea, inspiration, creativity, brainstorming, innovation, thought, solution, knowledge, education, school, learning, drawing, sketch, symbol, illumination",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/09/24/18400-291585376_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/09/24/18400-291585376_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056301+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:18399",
+      "source": "pixabay",
+      "source_id": "18399",
+      "title": "chalkboard, chalk, head, profile, outline, drawing, animation, silhouette, education, school, teaching, learning, knowledge, idea, thinking, mind, concept, creativity, white, blackboard, hand-drawn, sketch",
+      "description": "",
+      "creator": "athree23",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-18399/",
+      "sourceUrl": "https://pixabay.com/videos/id-18399/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363190+00:00",
+      "files": [
+        {
+          "name": "chalkboard, chalk, head, profile, outline, drawing, animation, silhouette, education, school, teaching, learning, knowledge, idea, thinking, mind, concept, creativity, white, blackboard, hand-drawn, sketch",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/09/24/18399-291585366_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/09/24/18399-291585366_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056325+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -3332,6 +3528,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2022/10/22/135988-764371107_large.mp4",
       "validatedAt": "2026-11-09T16:29:11.555513+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:2118",
+      "source": "pixabay",
+      "source_id": "2118",
+      "title": "Earth, planet, globe, space, outer space, star, rotation, rotating, 3D animation, digital render, astronomy, cosmos, universe, blue planet, cloud, ocean, continent, Africa, Europe, North America",
+      "description": "",
+      "creator": "Osckar",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2118/",
+      "sourceUrl": "https://pixabay.com/videos/id-2118/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276980+00:00",
+      "files": [
+        {
+          "name": "Earth, planet, globe, space, outer space, star, rotation, rotating, 3D animation, digital render, astronomy, cosmos, universe, blue planet, cloud, ocean, continent, Africa, Europe, North America",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/02/10/2118-155244104_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/02/10/2118-155244104_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056172+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -4380,6 +4604,34 @@
       "playbackUrl": "https://archive.org/download/gaia_hypothesis/gaia_hypothesis.mp4",
       "validatedAt": "2026-10-20T16:36:20.668246+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:134308",
+      "source": "pixabay",
+      "source_id": "134308",
+      "title": "galaxy, Milky-Way, star, starfield, outer-space, universe, astronomy, cosmos, nebula, cosmic-dust, galactic-center, edge-on-galaxy, deep-space, celestial, space-animation, space-fly-through, zoom, star-trail, orange, brown",
+      "description": "",
+      "creator": "Ipolypoly",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-134308/",
+      "sourceUrl": "https://pixabay.com/videos/id-134308/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276834+00:00",
+      "files": [
+        {
+          "name": "galaxy, Milky-Way, star, starfield, outer-space, universe, astronomy, cosmos, nebula, cosmic-dust, galactic-center, edge-on-galaxy, deep-space, celestial, space-animation, space-fly-through, zoom, star-trail, orange, brown",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/10/10/134308-759254371_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/10/10/134308-759254371_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056143+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -6912,6 +7164,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:818",
+      "source": "pixabay",
+      "source_id": "818",
+      "title": "library, young woman, book, is reading, education, rack, shelves, the culture, reading",
+      "description": "",
+      "creator": "klimkin",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-818/",
+      "sourceUrl": "https://pixabay.com/videos/id-818/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363105+00:00",
+      "files": [
+        {
+          "name": "library, young woman, book, is reading, education, rack, shelves, the culture, reading",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056285+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:233599",
       "source": "pixabay",
       "source_id": "233599",
@@ -7449,6 +7729,34 @@
       "playbackUrl": "https://archive.org/download/mindthematrix/Mind%20the%20Matrix%20FULL%20FILM%20.mp4",
       "validatedAt": "2026-10-21T19:44:00.597096+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:141578",
+      "source": "pixabay",
+      "source_id": "141578",
+      "title": "moon, space, universe, astronomy, cosmos, science",
+      "description": "",
+      "creator": "Prxton",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-141578/",
+      "sourceUrl": "https://pixabay.com/videos/id-141578/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711539+00:00",
+      "files": [
+        {
+          "name": "moon, space, universe, astronomy, cosmos, science",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/12/04/141578-777930468_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/12/04/141578-777930468_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056106+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -14426,6 +14734,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:8256",
+      "source": "pixabay",
+      "source_id": "8256",
+      "title": "pencil, hand, paper, eraser, blank-page, writing, stationery, close-up, placing, release, education, school, office, study, desk, shallow-focus, natural-light, graphite, copy-space, human-hand",
+      "description": "",
+      "creator": "Coverr-Free-Footage",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-8256/",
+      "sourceUrl": "https://pixabay.com/videos/id-8256/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363094+00:00",
+      "files": [
+        {
+          "name": "pencil, hand, paper, eraser, blank-page, writing, stationery, close-up, placing, release, education, school, office, study, desk, shallow-focus, natural-light, graphite, copy-space, human-hand",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056278+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "nasaames-51O6AqeB1QQ",
       "title": "Perimeter Taxiways at DFW",
       "description": "In 2003, Dallas/Fort Worth International Airport (DFW) began real-time, human-in-the-loop simulations  that demonstrated the effect of adding perimeter taxiways. During the tests, air traffic controllers, pilots and officials from DWF, the FAA and NASA evaluated numerous scenarios at NASA Ames Research Center's  FutureFlight Central (FFC) and Crew Vehicle Systems Research Facility (CVSRF) to verify the cost benefit and paper studies on the perimeter taxiways. For more information about the simulation facilities at NASA Ames, please visit: http://www.simlabs.arc.nasa.gov/",
@@ -14483,6 +14819,34 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/854229/854229-hd_1280_720_29fps.mp4",
       "validatedAt": "2026-10-27T12:20:12.885153+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:11414",
+      "source": "pixabay",
+      "source_id": "11414",
+      "title": "plasma globe, plasma lamp, electric discharge, electricity, plasma, lightning, filament, electrode, glow, light, high voltage, energy, physics, science, experiment, darkness, close-up, electric arc, electrical current, abstract",
+      "description": "",
+      "creator": "anncapictures",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-11414/",
+      "sourceUrl": "https://pixabay.com/videos/id-11414/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711470+00:00",
+      "files": [
+        {
+          "name": "plasma globe, plasma lamp, electric discharge, electricity, plasma, lightning, filament, electrode, glow, light, high voltage, energy, physics, science, experiment, darkness, close-up, electric arc, electrical current, abstract",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/08/16/11414-230268465_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/08/16/11414-230268465_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056086+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -15647,6 +16011,34 @@
       "playbackUrl": "https://archive.org/download/RealWorldWhatIsSoilMoisture/RealWorld_SMAP_HD.mp4",
       "validatedAt": "2026-10-20T16:36:24.988171+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:26799",
+      "source": "pixabay",
+      "source_id": "26799",
+      "title": "red blood cells, biology, medical, science, veins, health",
+      "description": "",
+      "creator": "motionstock",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-26799/",
+      "sourceUrl": "https://pixabay.com/videos/id-26799/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711573+00:00",
+      "files": [
+        {
+          "name": "red blood cells, biology, medical, science, veins, health",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/09/12/26799-359604172_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/09/12/26799-359604172_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056116+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -17054,6 +17446,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:217994",
+      "source": "pixabay",
+      "source_id": "217994",
+      "title": "space station, space travel, space, future, science fiction",
+      "description": "",
+      "creator": "AdisResic",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-217994/",
+      "sourceUrl": "https://pixabay.com/videos/id-217994/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711584+00:00",
+      "files": [
+        {
+          "name": "space station, space travel, space, future, science fiction",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/06/24/217994_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/06/24/217994_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056124+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:189457",
       "source": "pixabay",
       "source_id": "189457",
@@ -17331,6 +17751,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:2381",
+      "source": "pixabay",
+      "source_id": "2381",
+      "title": "space, star, universe, galaxy, cosmos, night sky, starfield, Milky Way, nebula, beautiful wallpaper, astronomy, celestial, interstellar, deep space, dark blue, twinkle, cosmic dust, background, outer space, star cluster, space cloud",
+      "description": "",
+      "creator": "TH-DARK-Media",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2381/",
+      "sourceUrl": "https://pixabay.com/videos/id-2381/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276969+00:00",
+      "files": [
+        {
+          "name": "space, star, universe, galaxy, cosmos, night sky, starfield, Milky Way, nebula, beautiful wallpaper, astronomy, celestial, interstellar, deep space, dark blue, twinkle, cosmic dust, background, outer space, star cluster, space cloud",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/03/05/2381-157901992_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/03/05/2381-157901992_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056164+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:215694",
       "source": "pixabay",
       "source_id": "215694",
@@ -17568,6 +18016,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:129936",
+      "source": "pixabay",
+      "source_id": "129936",
+      "title": "spiral galaxy, nebula, outer space, universe, cosmos, astronomy, star, galaxy, deep space, cosmic dust, interstellar, celestial, galactic core, star field, space cloud, purple, blue, glowing, light beam, digital art, space background",
+      "description": "",
+      "creator": "AiVreaSaStii",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-129936/",
+      "sourceUrl": "https://pixabay.com/videos/id-129936/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276957+00:00",
+      "files": [
+        {
+          "name": "spiral galaxy, nebula, outer space, universe, cosmos, astronomy, star, galaxy, deep space, cosmic dust, interstellar, celestial, galactic core, star field, space cloud, purple, blue, glowing, light beam, digital art, space background",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/02/129936-745943770_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/02/129936-745943770_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056156+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:277042",
       "source": "pixabay",
       "source_id": "277042",
@@ -17652,6 +18128,34 @@
       "playbackUrl": "https://archive.org/download/star-trek-25th-anniversary-special/Star%20Trek%2025th%20Anniversary%20Special.mp4",
       "validatedAt": "2026-10-21T19:44:13.181092+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:238130",
+      "source": "pixabay",
+      "source_id": "238130",
+      "title": "star trek, spaceship, science fiction, space, futuristic, fantasy",
+      "description": "",
+      "creator": "AdisResic",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-238130/",
+      "sourceUrl": "https://pixabay.com/videos/id-238130/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711608+00:00",
+      "files": [
+        {
+          "name": "star trek, spaceship, science fiction, space, futuristic, fantasy",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/10/25/238130_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/10/25/238130_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056132+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -17752,6 +18256,62 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2025/08/08/296169_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484036+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:73007",
+      "source": "pixabay",
+      "source_id": "73007",
+      "title": "student, studies, smartphone, books, knowledge, the internet, teen, college, young, education",
+      "description": "",
+      "creator": "Tanya50",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-73007/",
+      "sourceUrl": "https://pixabay.com/videos/id-73007/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363060+00:00",
+      "files": [
+        {
+          "name": "student, studies, smartphone, books, knowledge, the internet, teen, college, young, education",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/05/03/73007-545277076_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/05/03/73007-545277076_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056263+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:159029",
+      "source": "pixabay",
+      "source_id": "159029",
+      "title": "student, study, book, notebook, paper, writing, reading, pen, desk, teamwork, collaboration, education, school, university, research, assignment, group project, concentration, learning, classroom",
+      "description": "",
+      "creator": "eloguers",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-159029/",
+      "sourceUrl": "https://pixabay.com/videos/id-159029/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.362988+00:00",
+      "files": [
+        {
+          "name": "student, study, book, notebook, paper, writing, reading, pen, desk, teamwork, collaboration, education, school, university, research, assignment, group project, concentration, learning, classroom",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/04/15/159029-818026300_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/04/15/159029-818026300_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056252+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -18889,6 +19449,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Transverse_Wave_Motion_inside_Science_City.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-21T19:48:33.485199+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:11753729",
+      "source": "pexels",
+      "source_id": "11753729",
+      "title": "TREEDEO.ST — vídeo 11753729",
+      "description": "",
+      "creator": "TREEDEO.ST",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/11753729/african-american-woman-african-laboratory-bioscience-health-laboratory-11753729.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/a-female-researcher-working-in-a-laboratory-11753729/",
+      "sourceUrl": "https://www.pexels.com/video/a-female-researcher-working-in-a-laboratory-11753729/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:10.961890+00:00",
+      "files": [
+        {
+          "name": "TREEDEO.ST — vídeo 11753729",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/11753729/11753729-hd_1366_720_60fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/11753729/11753729-hd_1366_720_60fps.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055868+00:00",
       "moderationPolicy": "paused"
     },
     {

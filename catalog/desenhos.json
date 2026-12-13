@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
-  "count": 586,
+  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
+  "count": 590,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -406,6 +406,44 @@
       "playbackUrl": "https://archive.org/download/1932PopeyePopeyeMeetsBettyBoop/1932%20%20Popeye%20-%20Popeye%20Meets%20Betty%20Boop.mp4",
       "licenseurl": "http://creativecommons.org/licenses/by-nd/3.0/",
       "validatedAt": "2026-10-21T19:37:49.801471+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1933FleischerScreenSongAintSheSweet",
+      "title": "1933 Fleischer Screen Song \"Ain't She Sweet\"",
+      "description": "<p class=\"MsoNormal\"><b><i><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">Screen Songs</span></i></b><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> are </span><a href=\"https://en.wikipedia.org/wiki/Animation\" title=\"Animation\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">animated\ncartoons</span></a> <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">featuring the famous “</span><a href=\"https://en.wikipedia.org/wiki/Bouncing_ball_(music)\" title=\"Bouncing ball (music)\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">bouncing ball</span></a>” <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">produced\nby Max </span><a href=\"https://en.wikipedia.org/wiki/Fleischer_Studios\" title=\"Fleischer Studios\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Fleischer</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> and\ndistributed by </span><a href=\"https://en.wikipedia.org/wiki/Paramount_Pictures\" title=\"Paramount Pictures\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Paramount Pictures</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> between\n1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the\nday along with the ethnic stereotypes and humor typical of the era in which\nthey were produced. In the 1930s, the series began to\nfeature current popular musical guest stars such as Cab Calloway, Rudy\nVallee and Ethel Merman. In the 1950s, the series was syndicated to television\nby UM&M/National Telefilm Associates.</span></p><p></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Max Fleischer, Bouncing Ball, Animated Cartoons, Screen Songs, Popular Songs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1933FleischerScreenSongAintSheSweet",
+      "thumbnail": "https://archive.org/services/img/1933FleischerScreenSongAintSheSweet",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1933 Fleischer Screen Song-Ain't She Sweet.mp4",
+          "format": "h.264",
+          "size": 45197842,
+          "url": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.mp4"
+        },
+        {
+          "name": "1933 Fleischer Screen Song-Ain't She Sweet.mpg",
+          "format": "MPEG2",
+          "size": 392863744,
+          "url": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.mpg"
+        },
+        {
+          "name": "1933 Fleischer Screen Song-Ain't She Sweet.ogv",
+          "format": "Ogg Video",
+          "size": 32162420,
+          "url": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.mp4",
+      "validatedAt": "2026-12-13T21:41:22.688072+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -9740,6 +9778,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:1992",
+      "source": "pixabay",
+      "source_id": "1992",
+      "title": "Earth, globe, planet, digital, technology, animation, three-dimensional, rotation, global, network, connection, data, communication, internet, world-map, orbit, futuristic, neon, blue, purple, light",
+      "description": "",
+      "creator": "bellergy",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1992/",
+      "sourceUrl": "https://pixabay.com/videos/id-1992/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:21.135429+00:00",
+      "files": [
+        {
+          "name": "Earth, globe, planet, digital, technology, animation, three-dimensional, rotation, global, network, connection, data, communication, internet, world-map, orbit, futuristic, neon, blue, purple, light",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/01/29/1992-153555258_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/01/29/1992-153555258_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056494+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "EarthwormJimCartoonDVD1",
       "title": "Earthworm Jim cartoon - DVD 1",
       "description": "",
@@ -12437,6 +12503,74 @@
       ],
       "playbackUrl": "https://archive.org/download/here_comes_peter_cottontail_1971/here_comes_peter_cottontail_1971___610a733206bd3.mp4",
       "validatedAt": "2026-10-21T19:37:33.422384+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv",
+      "title": "Hey Vern, It's Ernest! Complete Series from DVD",
+      "description": "<i style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><b>Hey Vern, It's Ernest!</b></i><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> is an American </span><a href=\"https://en.wikipedia.org/wiki/Children%27s_television_series\" title=\"Children's television series\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">children's television program</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. It aired on Saturday mornings on </span><a href=\"https://en.wikipedia.org/wiki/CBS\" title=\"CBS\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">CBS</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> for one season in 1988.</span><sup class=\"reference\" style=\"line-height:1;font-size:12.8px;color:rgb(32,33,34);font-family:sans-serif;background-color:rgb(255,255,255);\"><a href=\"https://en.wikipedia.org/wiki/Hey_Vern,_It%27s_Ernest!#cite_note-Daytime-1\" style=\"background:none;\" rel=\"ugc nofollow\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> Each episode involved short </span><a href=\"https://en.wikipedia.org/wiki/Sketch_comedy\" title=\"Sketch comedy\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">sketches</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> on a certain theme or scenario, featuring </span><a href=\"https://en.wikipedia.org/wiki/Ernest_P._Worrell\" title=\"Ernest P. Worrell\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Ernest P. Worrell</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> (</span><a href=\"https://en.wikipedia.org/wiki/Jim_Varney\" title=\"Jim Varney\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Jim Varney</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">), his </span><a href=\"https://en.wikipedia.org/wiki/Unseen_character\" title=\"Unseen character\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">unseen friend</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> Vern, and various others. The filming locations were in </span><a href=\"https://en.wikipedia.org/wiki/Nashville,_Tennessee\" title=\"Nashville, Tennessee\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Nashville, Tennessee</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">, and </span><a href=\"https://en.wikipedia.org/wiki/Burbank,_California\" title=\"Burbank, California\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Burbank, California</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. It was a production of Ernest creator </span><a href=\"https://en.wikipedia.org/wiki/John_R._Cherry_III\" title=\"John R. Cherry III\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">John Cherry</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">'s production company, The Emshell Producers' Group, in association with CBS, and was co-produced with </span><a href=\"https://en.wikipedia.org/wiki/DIC_Entertainment\" title=\"DIC Entertainment\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">DIC Enterprises</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. The series was later rerun on </span><a href=\"https://en.wikipedia.org/wiki/Television_networks_preceding_ABC_Family\" class=\"mw-redirect\" title=\"Television networks preceding ABC Family\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">The Family Channel</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> in the early 1990s.</span><br />",
+      "year": "1988",
+      "creator": "Jim Varney",
+      "subject": "Hey Vern It's Ernest, Children's Television, 1980s TV Shows, Comedy Series, Jim Varney, Saturday Morning Cartoons, Family Entertainment, Classic TV, 80s Kids Shows, Vern Character, Physical Comedy, Ernest P. Worrell, Retro TV, Vintage TV Shows, DVD Rip",
+      "collection": "childrenstelevision, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv",
+      "thumbnail": "https://archive.org/services/img/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Hey Vern, It's Ernest! - S01E05 - Hey Vern, It's Magic SDTV.mp4",
+          "format": "h.264",
+          "size": 134669492,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E05%20-%20Hey%20Vern%2C%20It%27s%20Magic%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E01 - Hey Vern, It's Outer Space SDTV.mp4",
+          "format": "h.264",
+          "size": 134501949,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E01%20-%20Hey%20Vern%2C%20It%27s%20Outer%20Space%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E07 - Hey Vern, It's Pets SDTV.mp4",
+          "format": "h.264",
+          "size": 134353184,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E07%20-%20Hey%20Vern%2C%20It%27s%20Pets%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E03 - Hey Vern, It's Scary Things SDTV.mp4",
+          "format": "h.264",
+          "size": 134298573,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E03%20-%20Hey%20Vern%2C%20It%27s%20Scary%20Things%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E06 - Hey Vern, It's Sports SDTV.mp4",
+          "format": "h.264",
+          "size": 134194277,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E06%20-%20Hey%20Vern%2C%20It%27s%20Sports%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E11 - Hey Vern, It's School SDTV.mp4",
+          "format": "h.264",
+          "size": 134059235,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E11%20-%20Hey%20Vern%2C%20It%27s%20School%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E08 - Hey Vern, It's Hobbies SDTV.mp4",
+          "format": "h.264",
+          "size": 133922228,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E08%20-%20Hey%20Vern%2C%20It%27s%20Hobbies%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E04 - Hey Vern, It's Movies SDTV.mp4",
+          "format": "h.264",
+          "size": 133816963,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E04%20-%20Hey%20Vern%2C%20It%27s%20Movies%20SDTV.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E05%20-%20Hey%20Vern%2C%20It%27s%20Magic%20SDTV.mp4",
+      "validatedAt": "2026-12-13T21:41:21.275574+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -25676,6 +25810,34 @@
       "playbackUrl": "https://archive.org/download/transformers-prime-complete-tv-series/Transformers%20Prime%20-%201x12%20-%20Predatory.mp4",
       "validatedAt": "2026-10-21T19:38:00.490783+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41565442",
+      "source": "pexels",
+      "source_id": "41565442",
+      "title": "tunnel motions — vídeo 41565442",
+      "description": "",
+      "creator": "tunnel motions",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41565442/3d-animation-cargo-handling-cargo-train-diorama-41565442.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/isometric-animation-of-freight-yard-operations-41565442/",
+      "sourceUrl": "https://www.pexels.com/video/isometric-animation-of-freight-yard-operations-41565442/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:16.449827+00:00",
+      "files": [
+        {
+          "name": "tunnel motions — vídeo 41565442",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41565442/17823602_640_360_60fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41565442/17823602_640_360_60fps.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055965+00:00",
       "moderationPolicy": "paused"
     },
     {

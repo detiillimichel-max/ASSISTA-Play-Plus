@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
+  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 119,
-  "multiSourceAcceptedThisRun": 0,
+  "metadataChecksThisRun": 114,
+  "multiSourceAcceptedThisRun": 60,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -18,7 +18,7 @@
     "pixabay": {
       "requests": 1,
       "found": 150,
-      "accepted": 144,
+      "accepted": 141,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 3
+      "requestErrors": 4
     },
     "prelinger": {
       "requests": 1,
@@ -145,7 +145,7 @@
     },
     "peertube:video.blender.org": {
       "requests": 25,
-      "found": 1242,
+      "found": 1244,
       "accepted": 0,
       "errors": 0,
       "status": "below_target_or_insufficient_results",
@@ -191,14 +191,20 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 227,
-      "cacheMisses": 23,
+      "cacheHits": 1,
+      "cacheMisses": 249,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
+        "pexels": 8,
+        "pixabay": 8,
+        "nasa": 134,
+        "wikimedia_commons": 7,
+        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 4
+        "library_of_congress": 5,
+        "internet_archive": 1
       },
       "apiBudgets": {
         "pexels": 60,
@@ -299,15 +305,19 @@
         "library_of_congress": [
           {
             "type": "request",
-            "error": "HTTP Error 525: <none>"
+            "error": "HTTP Error 503: Service Unavailable"
           },
           {
             "type": "request",
-            "error": "HTTP Error 525: <none>"
+            "error": "HTTP Error 503: Service Unavailable"
           },
           {
             "type": "request",
-            "error": "The read operation timed out"
+            "error": "HTTP Error 503: Service Unavailable"
+          },
+          {
+            "type": "request",
+            "error": "HTTP Error 503: Service Unavailable"
           }
         ]
       }
@@ -317,7 +327,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3883,
+  "count": 3947,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -1207,6 +1217,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2022/11/07/138111-768324053_large.mp4",
       "validatedAt": "2026-11-23T18:18:53.870000+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:5157",
+      "source": "pixabay",
+      "source_id": "5157",
+      "title": "alphabet, letter, typography, font, text, writing, education, learning, school, literacy, language, symbol, capital-letter, lowercase-letter, animation, beautiful wallpaper, motion-graphic, background, abstract, gray, monochrome",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5157/",
+      "sourceUrl": "https://pixabay.com/videos/id-5157/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363117+00:00",
+      "files": [
+        {
+          "name": "alphabet, letter, typography, font, text, writing, education, learning, school, literacy, language, symbol, capital-letter, lowercase-letter, animation, beautiful wallpaper, motion-graphic, background, abstract, gray, monochrome",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/13/5157-183300197_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/13/5157-183300197_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056292+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -2368,6 +2406,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:8579",
+      "source": "pixabay",
+      "source_id": "8579",
+      "title": "atom, electron, nucleus, orbit, orbital, particle, physics, science, energy, atomic model, animation, motion graphics, glow, light flare, blue background, red light, white line, subatomic, quantum, 3D render",
+      "description": "",
+      "creator": "PIRO4D",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-8579/",
+      "sourceUrl": "https://pixabay.com/videos/id-8579/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711527+00:00",
+      "files": [
+        {
+          "name": "atom, electron, nucleus, orbit, orbital, particle, physics, science, energy, atomic model, animation, motion graphics, glow, light flare, blue background, red light, white line, subatomic, quantum, 3D render",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/04/05/8579-211655655_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/04/05/8579-211655655_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056098+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "AtomicEnergyForSpace",
       "title": "Atomic Energy For Space",
       "description": "The Magic Of The Atom, No. 031, Atomic Energy For Space.<div>Co-producer, Handel Film Corp./Atomic Energy Commission/National Aeronautics and Space Administration<br /><div>\nNo description at National Archives but listed in AEC <a href=\"https://archive.org/details/16mmfilmcombined00usatrich\" rel=\"ugc nofollow\">16mm film combined catalog (1966)</a>: \"Produced by the Handel Film Corporation with the cooperation  of the USAEC and the National Aeronautics and Space Administration. For sale by Handel Film Corporation at $195.00 per  print, F.O.B. Los Angeles. Available for loan (free) from AEC  Headquarters and field libraries. Permission for use of AEC  library prints for public service or educational telecasting must  be obtained from the Chief, Audio- Visual Branch, Division of  Public Information, U. S. Atomic Energy Commission, Washington, D. C. 20545.\n\nThe film explains why only atomic energy can satisfy some of the future power needs for the exploration of deep space. Nuclear energy for space is being developed through two basic applications: the nuclear rocket for space propulsion, and in isotopic or reactor power plants which can produce the electricity essential for spacecraft operations.\n\nIt is explained that the nuclear rocket being developed jointly by the  AEC and NASA in the Rover program, which will be essential for manned flights to the planets of our solar system and beyond, will use a nuclear reactor, or \"atomic furnace,\" to heat, vaporize and expand liquid hydrogen, and expel it from a nozzle to produce thrust.\n\nThe efficiency of nuclear and chemical rockets is compared, and it is noted that there will be a great reduction in the weight of the nuclear propulsion system as opposed to chemical rockets. The \"fission\" process to produce nuclear heat is explained with animation, as  well as how this heat is used to produce thrust in the versatile nuclear engine. Shown also are the KIWI and NERVA nuclear reactor systems during \"nozzle-up\" ground tests. Scientists look forward to nuclear  engines of the Phoebus series that will develop about 275,000 pounds of  thrust for deep space probes.\n\nThe film then turns to the SNAP devices Systems for Nuclear Auxiliary Power: devices that supply electricity for all the various housekeeping and operational sub-systems of spacecraft and satellites (radio, TV, transmitters, computers, etc.). There are two types: isotopic generators (atomic batteries) and the nuclear power reactor. The film shows the first isotopic space generator which went into orbit in a satellite in 1961. By animation, it is illustrated how the decay of radio-isotopic materials produces heat which is converted directly to electricity by thermocouples. Also explained and illustrated is the nuclear reactor for auxiliary power, with scenes of the 1965 launch of the first reactor into orbit. This SNAP-10A reactor produced a half million watt-hours of electricity during operation. Future astronauts will  travel in spacecraft propelled by nuclear rockets. The huge array of  instruments and control devices in their spacecraft and those they will leave on the moon and planets will receive electricity from nuclear  power generators.\"\nNational Archives Identifier:<a href=\"http://research.archives.gov/description/88102\" rel=\"ugc nofollow\">88102</a></div></div>",
@@ -2535,6 +2601,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:141519",
+      "source": "pixabay",
+      "source_id": "141519",
+      "title": "book, reading, page, literature, education, read, nature, viewpoint, sea, seaside, wind, cloudy",
+      "description": "",
+      "creator": "stefaniejockschat",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-141519/",
+      "sourceUrl": "https://pixabay.com/videos/id-141519/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363082+00:00",
+      "files": [
+        {
+          "name": "book, reading, page, literature, education, read, nature, viewpoint, sea, seaside, wind, cloudy",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/12/03/141519-777930387_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056270+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:185092",
       "source": "pixabay",
       "source_id": "185092",
@@ -2588,6 +2682,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2024/03/15/204243-923909579_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484147+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:6840",
+      "source": "pixabay",
+      "source_id": "6840",
+      "title": "brain, education, science, mind, intelligence, human, medical, health, organ, medicine, memory, intellect, head, knowledge, learning, idea, genius, mental, cerebrum, cerebellum, psychology, creative, think, imagination, intellectual, cerebral, innovation, solution, anatomy, healthcare, 3d, body, pharmaceutical, doctor, medic, biology, scientific, research",
+      "description": "",
+      "creator": "sbtlneet",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-6840/",
+      "sourceUrl": "https://pixabay.com/videos/id-6840/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363167+00:00",
+      "files": [
+        {
+          "name": "brain, education, science, mind, intelligence, human, medical, health, organ, medicine, memory, intellect, head, knowledge, learning, idea, genius, mental, cerebrum, cerebellum, psychology, creative, think, imagination, intellectual, cerebr",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/12/20/6840-196573698_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/12/20/6840-196573698_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056317+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -2766,6 +2888,90 @@
       "playbackUrl": "https://archive.org/download/cbs-news-special-the-week-in-space-june-3-1966/CBS%20News%20Special%20The%20Week%20in%20Space-%20June%203-%201966.mp4",
       "validatedAt": "2026-10-20T16:35:47.717701+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:22182",
+      "source": "pixabay",
+      "source_id": "22182",
+      "title": "chalk-drawing, classroom, teacher, student, education, hand, chalk, blackboard, desk, chair, globe, clock, lesson, school, illustration, sketch, perspective, animation, eraser, learning",
+      "description": "",
+      "creator": "RaniRamli",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-22182/",
+      "sourceUrl": "https://pixabay.com/videos/id-22182/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363155+00:00",
+      "files": [
+        {
+          "name": "chalk-drawing, classroom, teacher, student, education, hand, chalk, blackboard, desk, chair, globe, clock, lesson, school, illustration, sketch, perspective, animation, eraser, learning",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/03/21/22182-325698769_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/03/21/22182-325698769_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056308+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:18400",
+      "source": "pixabay",
+      "source_id": "18400",
+      "title": "chalkboard, blackboard, chalk, light bulb, lightbulb, idea, inspiration, creativity, brainstorming, innovation, thought, solution, knowledge, education, school, learning, drawing, sketch, symbol, illumination",
+      "description": "",
+      "creator": "athree23",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-18400/",
+      "sourceUrl": "https://pixabay.com/videos/id-18400/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363141+00:00",
+      "files": [
+        {
+          "name": "chalkboard, blackboard, chalk, light bulb, lightbulb, idea, inspiration, creativity, brainstorming, innovation, thought, solution, knowledge, education, school, learning, drawing, sketch, symbol, illumination",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/09/24/18400-291585376_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/09/24/18400-291585376_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056301+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:18399",
+      "source": "pixabay",
+      "source_id": "18399",
+      "title": "chalkboard, chalk, head, profile, outline, drawing, animation, silhouette, education, school, teaching, learning, knowledge, idea, thinking, mind, concept, creativity, white, blackboard, hand-drawn, sketch",
+      "description": "",
+      "creator": "athree23",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-18399/",
+      "sourceUrl": "https://pixabay.com/videos/id-18399/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363190+00:00",
+      "files": [
+        {
+          "name": "chalkboard, chalk, head, profile, outline, drawing, animation, silhouette, education, school, teaching, learning, knowledge, idea, thinking, mind, concept, creativity, white, blackboard, hand-drawn, sketch",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/09/24/18399-291585366_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/09/24/18399-291585366_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056325+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -3647,6 +3853,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2022/10/22/135988-764371107_large.mp4",
       "validatedAt": "2026-11-09T16:29:11.555513+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:2118",
+      "source": "pixabay",
+      "source_id": "2118",
+      "title": "Earth, planet, globe, space, outer space, star, rotation, rotating, 3D animation, digital render, astronomy, cosmos, universe, blue planet, cloud, ocean, continent, Africa, Europe, North America",
+      "description": "",
+      "creator": "Osckar",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2118/",
+      "sourceUrl": "https://pixabay.com/videos/id-2118/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276980+00:00",
+      "files": [
+        {
+          "name": "Earth, planet, globe, space, outer space, star, rotation, rotating, 3D animation, digital render, astronomy, cosmos, universe, blue planet, cloud, ocean, continent, Africa, Europe, North America",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/02/10/2118-155244104_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/02/10/2118-155244104_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056172+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -4695,6 +4929,34 @@
       "playbackUrl": "https://archive.org/download/gaia_hypothesis/gaia_hypothesis.mp4",
       "validatedAt": "2026-10-20T16:36:20.668246+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:134308",
+      "source": "pixabay",
+      "source_id": "134308",
+      "title": "galaxy, Milky-Way, star, starfield, outer-space, universe, astronomy, cosmos, nebula, cosmic-dust, galactic-center, edge-on-galaxy, deep-space, celestial, space-animation, space-fly-through, zoom, star-trail, orange, brown",
+      "description": "",
+      "creator": "Ipolypoly",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-134308/",
+      "sourceUrl": "https://pixabay.com/videos/id-134308/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276834+00:00",
+      "files": [
+        {
+          "name": "galaxy, Milky-Way, star, starfield, outer-space, universe, astronomy, cosmos, nebula, cosmic-dust, galactic-center, edge-on-galaxy, deep-space, celestial, space-animation, space-fly-through, zoom, star-trail, orange, brown",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/10/10/134308-759254371_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/10/10/134308-759254371_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056143+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -7227,6 +7489,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:818",
+      "source": "pixabay",
+      "source_id": "818",
+      "title": "library, young woman, book, is reading, education, rack, shelves, the culture, reading",
+      "description": "",
+      "creator": "klimkin",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-818/",
+      "sourceUrl": "https://pixabay.com/videos/id-818/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363105+00:00",
+      "files": [
+        {
+          "name": "library, young woman, book, is reading, education, rack, shelves, the culture, reading",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056285+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:233599",
       "source": "pixabay",
       "source_id": "233599",
@@ -7764,6 +8054,34 @@
       "playbackUrl": "https://archive.org/download/mindthematrix/Mind%20the%20Matrix%20FULL%20FILM%20.mp4",
       "validatedAt": "2026-10-21T19:44:00.597096+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:141578",
+      "source": "pixabay",
+      "source_id": "141578",
+      "title": "moon, space, universe, astronomy, cosmos, science",
+      "description": "",
+      "creator": "Prxton",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-141578/",
+      "sourceUrl": "https://pixabay.com/videos/id-141578/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711539+00:00",
+      "files": [
+        {
+          "name": "moon, space, universe, astronomy, cosmos, science",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/12/04/141578-777930468_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/12/04/141578-777930468_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056106+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -14741,6 +15059,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:8256",
+      "source": "pixabay",
+      "source_id": "8256",
+      "title": "pencil, hand, paper, eraser, blank-page, writing, stationery, close-up, placing, release, education, school, office, study, desk, shallow-focus, natural-light, graphite, copy-space, human-hand",
+      "description": "",
+      "creator": "Coverr-Free-Footage",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-8256/",
+      "sourceUrl": "https://pixabay.com/videos/id-8256/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363094+00:00",
+      "files": [
+        {
+          "name": "pencil, hand, paper, eraser, blank-page, writing, stationery, close-up, placing, release, education, school, office, study, desk, shallow-focus, natural-light, graphite, copy-space, human-hand",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056278+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "nasaames-51O6AqeB1QQ",
       "title": "Perimeter Taxiways at DFW",
       "description": "In 2003, Dallas/Fort Worth International Airport (DFW) began real-time, human-in-the-loop simulations  that demonstrated the effect of adding perimeter taxiways. During the tests, air traffic controllers, pilots and officials from DWF, the FAA and NASA evaluated numerous scenarios at NASA Ames Research Center's  FutureFlight Central (FFC) and Crew Vehicle Systems Research Facility (CVSRF) to verify the cost benefit and paper studies on the perimeter taxiways. For more information about the simulation facilities at NASA Ames, please visit: http://www.simlabs.arc.nasa.gov/",
@@ -14798,6 +15144,34 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/854229/854229-hd_1280_720_29fps.mp4",
       "validatedAt": "2026-10-27T12:20:12.885153+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:11414",
+      "source": "pixabay",
+      "source_id": "11414",
+      "title": "plasma globe, plasma lamp, electric discharge, electricity, plasma, lightning, filament, electrode, glow, light, high voltage, energy, physics, science, experiment, darkness, close-up, electric arc, electrical current, abstract",
+      "description": "",
+      "creator": "anncapictures",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-11414/",
+      "sourceUrl": "https://pixabay.com/videos/id-11414/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711470+00:00",
+      "files": [
+        {
+          "name": "plasma globe, plasma lamp, electric discharge, electricity, plasma, lightning, filament, electrode, glow, light, high voltage, energy, physics, science, experiment, darkness, close-up, electric arc, electrical current, abstract",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/08/16/11414-230268465_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/08/16/11414-230268465_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056086+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -15962,6 +16336,34 @@
       "playbackUrl": "https://archive.org/download/RealWorldWhatIsSoilMoisture/RealWorld_SMAP_HD.mp4",
       "validatedAt": "2026-10-20T16:36:24.988171+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:26799",
+      "source": "pixabay",
+      "source_id": "26799",
+      "title": "red blood cells, biology, medical, science, veins, health",
+      "description": "",
+      "creator": "motionstock",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-26799/",
+      "sourceUrl": "https://pixabay.com/videos/id-26799/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711573+00:00",
+      "files": [
+        {
+          "name": "red blood cells, biology, medical, science, veins, health",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/09/12/26799-359604172_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/09/12/26799-359604172_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056116+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -17369,6 +17771,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:217994",
+      "source": "pixabay",
+      "source_id": "217994",
+      "title": "space station, space travel, space, future, science fiction",
+      "description": "",
+      "creator": "AdisResic",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-217994/",
+      "sourceUrl": "https://pixabay.com/videos/id-217994/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711584+00:00",
+      "files": [
+        {
+          "name": "space station, space travel, space, future, science fiction",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/06/24/217994_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/06/24/217994_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056124+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:189457",
       "source": "pixabay",
       "source_id": "189457",
@@ -17646,6 +18076,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:2381",
+      "source": "pixabay",
+      "source_id": "2381",
+      "title": "space, star, universe, galaxy, cosmos, night sky, starfield, Milky Way, nebula, beautiful wallpaper, astronomy, celestial, interstellar, deep space, dark blue, twinkle, cosmic dust, background, outer space, star cluster, space cloud",
+      "description": "",
+      "creator": "TH-DARK-Media",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2381/",
+      "sourceUrl": "https://pixabay.com/videos/id-2381/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276969+00:00",
+      "files": [
+        {
+          "name": "space, star, universe, galaxy, cosmos, night sky, starfield, Milky Way, nebula, beautiful wallpaper, astronomy, celestial, interstellar, deep space, dark blue, twinkle, cosmic dust, background, outer space, star cluster, space cloud",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/03/05/2381-157901992_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/03/05/2381-157901992_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056164+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:215694",
       "source": "pixabay",
       "source_id": "215694",
@@ -17883,6 +18341,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:129936",
+      "source": "pixabay",
+      "source_id": "129936",
+      "title": "spiral galaxy, nebula, outer space, universe, cosmos, astronomy, star, galaxy, deep space, cosmic dust, interstellar, celestial, galactic core, star field, space cloud, purple, blue, glowing, light beam, digital art, space background",
+      "description": "",
+      "creator": "AiVreaSaStii",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-129936/",
+      "sourceUrl": "https://pixabay.com/videos/id-129936/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.276957+00:00",
+      "files": [
+        {
+          "name": "spiral galaxy, nebula, outer space, universe, cosmos, astronomy, star, galaxy, deep space, cosmic dust, interstellar, celestial, galactic core, star field, space cloud, purple, blue, glowing, light beam, digital art, space background",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/02/129936-745943770_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/02/129936-745943770_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056156+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:277042",
       "source": "pixabay",
       "source_id": "277042",
@@ -17967,6 +18453,34 @@
       "playbackUrl": "https://archive.org/download/star-trek-25th-anniversary-special/Star%20Trek%2025th%20Anniversary%20Special.mp4",
       "validatedAt": "2026-10-21T19:44:13.181092+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:238130",
+      "source": "pixabay",
+      "source_id": "238130",
+      "title": "star trek, spaceship, science fiction, space, futuristic, fantasy",
+      "description": "",
+      "creator": "AdisResic",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-238130/",
+      "sourceUrl": "https://pixabay.com/videos/id-238130/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.711608+00:00",
+      "files": [
+        {
+          "name": "star trek, spaceship, science fiction, space, futuristic, fantasy",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/10/25/238130_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/10/25/238130_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056132+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -18067,6 +18581,62 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2025/08/08/296169_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484036+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:73007",
+      "source": "pixabay",
+      "source_id": "73007",
+      "title": "student, studies, smartphone, books, knowledge, the internet, teen, college, young, education",
+      "description": "",
+      "creator": "Tanya50",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-73007/",
+      "sourceUrl": "https://pixabay.com/videos/id-73007/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.363060+00:00",
+      "files": [
+        {
+          "name": "student, studies, smartphone, books, knowledge, the internet, teen, college, young, education",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/05/03/73007-545277076_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/05/03/73007-545277076_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056263+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:159029",
+      "source": "pixabay",
+      "source_id": "159029",
+      "title": "student, study, book, notebook, paper, writing, reading, pen, desk, teamwork, collaboration, education, school, university, research, assignment, group project, concentration, learning, classroom",
+      "description": "",
+      "creator": "eloguers",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-159029/",
+      "sourceUrl": "https://pixabay.com/videos/id-159029/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.362988+00:00",
+      "files": [
+        {
+          "name": "student, study, book, notebook, paper, writing, reading, pen, desk, teamwork, collaboration, education, school, university, research, assignment, group project, concentration, learning, classroom",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/04/15/159029-818026300_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/04/15/159029-818026300_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056252+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -19204,6 +19774,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Transverse_Wave_Motion_inside_Science_City.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-21T19:48:33.485199+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:11753729",
+      "source": "pexels",
+      "source_id": "11753729",
+      "title": "TREEDEO.ST — vídeo 11753729",
+      "description": "",
+      "creator": "TREEDEO.ST",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/11753729/african-american-woman-african-laboratory-bioscience-health-laboratory-11753729.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/a-female-researcher-working-in-a-laboratory-11753729/",
+      "sourceUrl": "https://www.pexels.com/video/a-female-researcher-working-in-a-laboratory-11753729/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:10.961890+00:00",
+      "files": [
+        {
+          "name": "TREEDEO.ST — vídeo 11753729",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/11753729/11753729-hd_1366_720_60fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/11753729/11753729-hd_1366_720_60fps.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055868+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -37149,6 +37747,44 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "1933FleischerScreenSongAintSheSweet",
+      "title": "1933 Fleischer Screen Song \"Ain't She Sweet\"",
+      "description": "<p class=\"MsoNormal\"><b><i><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">Screen Songs</span></i></b><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> are </span><a href=\"https://en.wikipedia.org/wiki/Animation\" title=\"Animation\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">animated\ncartoons</span></a> <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">featuring the famous “</span><a href=\"https://en.wikipedia.org/wiki/Bouncing_ball_(music)\" title=\"Bouncing ball (music)\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">bouncing ball</span></a>” <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">produced\nby Max </span><a href=\"https://en.wikipedia.org/wiki/Fleischer_Studios\" title=\"Fleischer Studios\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Fleischer</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> and\ndistributed by </span><a href=\"https://en.wikipedia.org/wiki/Paramount_Pictures\" title=\"Paramount Pictures\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Paramount Pictures</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> between\n1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the\nday along with the ethnic stereotypes and humor typical of the era in which\nthey were produced. In the 1930s, the series began to\nfeature current popular musical guest stars such as Cab Calloway, Rudy\nVallee and Ethel Merman. In the 1950s, the series was syndicated to television\nby UM&M/National Telefilm Associates.</span></p><p></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Max Fleischer, Bouncing Ball, Animated Cartoons, Screen Songs, Popular Songs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1933FleischerScreenSongAintSheSweet",
+      "thumbnail": "https://archive.org/services/img/1933FleischerScreenSongAintSheSweet",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1933 Fleischer Screen Song-Ain't She Sweet.mp4",
+          "format": "h.264",
+          "size": 45197842,
+          "url": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.mp4"
+        },
+        {
+          "name": "1933 Fleischer Screen Song-Ain't She Sweet.mpg",
+          "format": "MPEG2",
+          "size": 392863744,
+          "url": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.mpg"
+        },
+        {
+          "name": "1933 Fleischer Screen Song-Ain't She Sweet.ogv",
+          "format": "Ogg Video",
+          "size": 32162420,
+          "url": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1933FleischerScreenSongAintSheSweet/1933%20Fleischer%20Screen%20Song-Ain%27t%20She%20Sweet.mp4",
+      "validatedAt": "2026-12-13T21:41:22.688072+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "1933FleischerScreenSongPopularMelodies",
       "title": "1933 Fleischer Screen Song \"Popular Melodies\"",
       "description": "<p class=\"MsoNormal\"><b><i><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">Screen Songs</span></i></b><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> are </span><a href=\"https://en.wikipedia.org/wiki/Animation\" title=\"Animation\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">animated\ncartoons</span></a> <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">featuring the famous “</span><a href=\"https://en.wikipedia.org/wiki/Bouncing_ball_(music)\" title=\"Bouncing ball (music)\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">bouncing ball</span></a>” <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">produced\nby Max </span><a href=\"https://en.wikipedia.org/wiki/Fleischer_Studios\" title=\"Fleischer Studios\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Fleischer</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> and\ndistributed by </span><a href=\"https://en.wikipedia.org/wiki/Paramount_Pictures\" title=\"Paramount Pictures\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Paramount Pictures</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> between\n1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the\nday along with the ethnic stereotypes and humor typical of the era in which\nthey were produced. In the 1930s, the series began to\nfeature current popular musical guest stars such as Cab Calloway, Rudy\nVallee and Ethel Merman. In the 1950s, the series was syndicated to television\nby UM&M/National Telefilm Associates.</span></p>",
@@ -46479,6 +47115,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:1992",
+      "source": "pixabay",
+      "source_id": "1992",
+      "title": "Earth, globe, planet, digital, technology, animation, three-dimensional, rotation, global, network, connection, data, communication, internet, world-map, orbit, futuristic, neon, blue, purple, light",
+      "description": "",
+      "creator": "bellergy",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1992/",
+      "sourceUrl": "https://pixabay.com/videos/id-1992/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:21.135429+00:00",
+      "files": [
+        {
+          "name": "Earth, globe, planet, digital, technology, animation, three-dimensional, rotation, global, network, connection, data, communication, internet, world-map, orbit, futuristic, neon, blue, purple, light",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/01/29/1992-153555258_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/01/29/1992-153555258_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056494+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "EarthwormJimCartoonDVD1",
       "title": "Earthworm Jim cartoon - DVD 1",
       "description": "",
@@ -49176,6 +49840,74 @@
       ],
       "playbackUrl": "https://archive.org/download/here_comes_peter_cottontail_1971/here_comes_peter_cottontail_1971___610a733206bd3.mp4",
       "validatedAt": "2026-10-21T19:37:33.422384+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv",
+      "title": "Hey Vern, It's Ernest! Complete Series from DVD",
+      "description": "<i style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"><b>Hey Vern, It's Ernest!</b></i><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> is an American </span><a href=\"https://en.wikipedia.org/wiki/Children%27s_television_series\" title=\"Children's television series\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">children's television program</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. It aired on Saturday mornings on </span><a href=\"https://en.wikipedia.org/wiki/CBS\" title=\"CBS\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">CBS</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> for one season in 1988.</span><sup class=\"reference\" style=\"line-height:1;font-size:12.8px;color:rgb(32,33,34);font-family:sans-serif;background-color:rgb(255,255,255);\"><a href=\"https://en.wikipedia.org/wiki/Hey_Vern,_It%27s_Ernest!#cite_note-Daytime-1\" style=\"background:none;\" rel=\"ugc nofollow\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> Each episode involved short </span><a href=\"https://en.wikipedia.org/wiki/Sketch_comedy\" title=\"Sketch comedy\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">sketches</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> on a certain theme or scenario, featuring </span><a href=\"https://en.wikipedia.org/wiki/Ernest_P._Worrell\" title=\"Ernest P. Worrell\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Ernest P. Worrell</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> (</span><a href=\"https://en.wikipedia.org/wiki/Jim_Varney\" title=\"Jim Varney\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Jim Varney</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">), his </span><a href=\"https://en.wikipedia.org/wiki/Unseen_character\" title=\"Unseen character\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">unseen friend</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> Vern, and various others. The filming locations were in </span><a href=\"https://en.wikipedia.org/wiki/Nashville,_Tennessee\" title=\"Nashville, Tennessee\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Nashville, Tennessee</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">, and </span><a href=\"https://en.wikipedia.org/wiki/Burbank,_California\" title=\"Burbank, California\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">Burbank, California</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. It was a production of Ernest creator </span><a href=\"https://en.wikipedia.org/wiki/John_R._Cherry_III\" title=\"John R. Cherry III\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">John Cherry</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">'s production company, The Emshell Producers' Group, in association with CBS, and was co-produced with </span><a href=\"https://en.wikipedia.org/wiki/DIC_Entertainment\" title=\"DIC Entertainment\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">DIC Enterprises</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\">. The series was later rerun on </span><a href=\"https://en.wikipedia.org/wiki/Television_networks_preceding_ABC_Family\" class=\"mw-redirect\" title=\"Television networks preceding ABC Family\" style=\"background:rgb(255,255,255) none;font-family:sans-serif;font-size:16px;\" rel=\"ugc nofollow\">The Family Channel</a><span style=\"color:rgb(32,33,34);font-family:sans-serif;font-size:16px;background-color:rgb(255,255,255);\"> in the early 1990s.</span><br />",
+      "year": "1988",
+      "creator": "Jim Varney",
+      "subject": "Hey Vern It's Ernest, Children's Television, 1980s TV Shows, Comedy Series, Jim Varney, Saturday Morning Cartoons, Family Entertainment, Classic TV, 80s Kids Shows, Vern Character, Physical Comedy, Ernest P. Worrell, Retro TV, Vintage TV Shows, DVD Rip",
+      "collection": "childrenstelevision, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv",
+      "thumbnail": "https://archive.org/services/img/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Hey Vern, It's Ernest! - S01E05 - Hey Vern, It's Magic SDTV.mp4",
+          "format": "h.264",
+          "size": 134669492,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E05%20-%20Hey%20Vern%2C%20It%27s%20Magic%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E01 - Hey Vern, It's Outer Space SDTV.mp4",
+          "format": "h.264",
+          "size": 134501949,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E01%20-%20Hey%20Vern%2C%20It%27s%20Outer%20Space%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E07 - Hey Vern, It's Pets SDTV.mp4",
+          "format": "h.264",
+          "size": 134353184,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E07%20-%20Hey%20Vern%2C%20It%27s%20Pets%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E03 - Hey Vern, It's Scary Things SDTV.mp4",
+          "format": "h.264",
+          "size": 134298573,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E03%20-%20Hey%20Vern%2C%20It%27s%20Scary%20Things%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E06 - Hey Vern, It's Sports SDTV.mp4",
+          "format": "h.264",
+          "size": 134194277,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E06%20-%20Hey%20Vern%2C%20It%27s%20Sports%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E11 - Hey Vern, It's School SDTV.mp4",
+          "format": "h.264",
+          "size": 134059235,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E11%20-%20Hey%20Vern%2C%20It%27s%20School%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E08 - Hey Vern, It's Hobbies SDTV.mp4",
+          "format": "h.264",
+          "size": 133922228,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E08%20-%20Hey%20Vern%2C%20It%27s%20Hobbies%20SDTV.mp4"
+        },
+        {
+          "name": "Hey Vern, It's Ernest! - S01E04 - Hey Vern, It's Movies SDTV.mp4",
+          "format": "h.264",
+          "size": 133816963,
+          "url": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E04%20-%20Hey%20Vern%2C%20It%27s%20Movies%20SDTV.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/hey-vern-its-ernest-s-01-e-05-hey-vern-its-magic-sdtv/Hey%20Vern%2C%20It%27s%20Ernest%21%20-%20S01E05%20-%20Hey%20Vern%2C%20It%27s%20Magic%20SDTV.mp4",
+      "validatedAt": "2026-12-13T21:41:21.275574+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -62415,6 +63147,34 @@
       "playbackUrl": "https://archive.org/download/transformers-prime-complete-tv-series/Transformers%20Prime%20-%201x12%20-%20Predatory.mp4",
       "validatedAt": "2026-10-21T19:38:00.490783+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41565442",
+      "source": "pexels",
+      "source_id": "41565442",
+      "title": "tunnel motions — vídeo 41565442",
+      "description": "",
+      "creator": "tunnel motions",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41565442/3d-animation-cargo-handling-cargo-train-diorama-41565442.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/isometric-animation-of-freight-yard-operations-41565442/",
+      "sourceUrl": "https://www.pexels.com/video/isometric-animation-of-freight-yard-operations-41565442/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:16.449827+00:00",
+      "files": [
+        {
+          "name": "tunnel motions — vídeo 41565442",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41565442/17823602_640_360_60fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41565442/17823602_640_360_60fps.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055965+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -82493,6 +83253,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:389491",
+      "source": "pixabay",
+      "source_id": "389491",
+      "title": "autumn, umbrella, tree, plant, nature, landscape, sky, man, colonnade",
+      "description": "",
+      "creator": "Jangmose",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-389491/",
+      "sourceUrl": "https://pixabay.com/videos/id-389491/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065588+00:00",
+      "files": [
+        {
+          "name": "autumn, umbrella, tree, plant, nature, landscape, sky, man, colonnade",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/11/16/389491_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/11/16/389491_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056047+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:17644",
       "source": "pixabay",
       "source_id": "17644",
@@ -84237,6 +85025,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:17:19.399738+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:198126899",
+      "source": "wikimedia-commons",
+      "source_id": "198126899",
+      "title": "Campagne Wiki Loves Earth 2026 au Gabon.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:DiHM\" title=\"User:DiHM\">DiHM</a>",
+      "category": "filmes",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm/500px-Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ACampagne_Wiki_Loves_Earth_2026_au_Gabon.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACampagne_Wiki_Loves_Earth_2026_au_Gabon.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-13T21:44:57.519467+00:00",
+      "files": [
+        {
+          "name": "Campagne Wiki Loves Earth 2026 au Gabon.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-13T21:47:22.056551+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -87609,6 +88425,62 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:15305",
+      "source": "pixabay",
+      "source_id": "15305",
+      "title": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+      "description": "",
+      "creator": "moshehar",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-15305/",
+      "sourceUrl": "https://pixabay.com/videos/id-15305/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823398+00:00",
+      "files": [
+        {
+          "name": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056227+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:14869",
+      "source": "pixabay",
+      "source_id": "14869",
+      "title": "dog, pet, canine, long-haired, brown, furry, garden, backyard, grass, patio, standing, walking, turning, looking, tail, outdoors, domestic-animal, animal, flower, potted-plant, daylight, red",
+      "description": "",
+      "creator": "moshehar",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-14869/",
+      "sourceUrl": "https://pixabay.com/videos/id-14869/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823279+00:00",
+      "files": [
+        {
+          "name": "dog, pet, canine, long-haired, brown, furry, garden, backyard, grass, patio, standing, walking, turning, looking, tail, outdoors, domestic-animal, animal, flower, potted-plant, daylight, red",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056207+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "dororo_2007",
       "title": "Dororo (2007) Japanese with English Subtitles",
       "description": "<span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">A female warrior who was raised as a man joins a young samurai's quest to recover 48 of his body parts from 48 demons and to avenge her parents death.\nStaring Satoshi Tsumabuki as Hyakkimaru\nKo Shibasaki as Dororo and Mieko Harada as Yuri\nIn the year 3048, the wounded Lord Kagemitsu Daigo proposes a deal to rule the whole world to forty-eight demons in their sealed temple. In return, the demons ask forty-eight parts of the body of his unborn son. When the mutilated baby is born, his mother puts him in a basket in the river flow to save his life. The baby survives and becomes the demon slayer Hyakkimaru that slash demons to retrieve his body parts. During his journey, he meets the female thief Dororo, who was raised as a boy after the death of her parents by the evil Lord Daigo, in a small town and she befriends Hyakkimaru and joins him in his quest seeking revenge against the Daigo's clan. \nBest Movies Free on Youtube Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCia4EN1cDjguNhUJxtYHdzA</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nZatoichi Eng Sub Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCiylJitFx1uGWVcStOaMiFd</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nThe Silent Samurai Episode Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjtrUv_rbwJKSsPXOTCjCD6</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nJapan Entertainment (Music, Dance, Festivals, Sports, Anime, Movies, Destinations) Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCgEOjiBjpQ8eK0cs4zs6QHS</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nBABYMETAL KAWAII FAN MADE VIDEOS PLAYLIST </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jChbUN4PcBcqXVAkGtWeg0Mi</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nBest Babymetal Reactions Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjWrfMivGAYhe6_p1ReQIpF</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nWagakki Band Live in Concert and MV Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCiz9-DaKdTutzRNuoV6Z6z7</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nLiSA Live in Concert and MV Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjiZMlgj4B-tvfdgXLQf2DI</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nAlizee 4K HD Greatest Hits Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCiEcyfztmclHxfaacUxAmr4</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nEkaterina Gordeeva & Sergei Grinkov Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjQdQmubybieJrEghsNUzxK</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nPatriot Planning, Prepping and Survival Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCgG1ExvFSirUd29P8J1k6j_</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\n\nCopyright Disclaimer Under Section 107 of the Copyright Act 1976 Allowance is made for \"fair use\" for purposes such as criticism, comment, news reporting, Teaching, scholarship, and research. Fair use is a use Permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use. I do not own anything in this video. All rights respectively go to the Dororo and artists. This is for entertainment purposes only. I do not make any money from this video. I am not affiliated with Dororo.</span>",
@@ -89443,6 +90315,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:9734",
+      "source": "pixabay",
+      "source_id": "9734",
+      "title": "flower, nature, petals, plant, wind, garden",
+      "description": "",
+      "creator": "kieutruongphoto",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-9734/",
+      "sourceUrl": "https://pixabay.com/videos/id-9734/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065491+00:00",
+      "files": [
+        {
+          "name": "flower, nature, petals, plant, wind, garden",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/06/09/9734-221163205_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/06/09/9734-221163205_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055995+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:163869",
       "source": "pixabay",
       "source_id": "163869",
@@ -90200,6 +91100,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:66810",
+      "source": "pixabay",
+      "source_id": "66810",
+      "title": "grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water droplet, freshness, lawn, sunbeam, sparkle, grass blade, shallow depth of field, outdoors, serenity, sunrise, natural light, spring morning",
+      "description": "",
+      "creator": "JustYøu",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-66810/",
+      "sourceUrl": "https://pixabay.com/videos/id-66810/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065615+00:00",
+      "files": [
+        {
+          "name": "grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water droplet, freshness, lawn, sunbeam, sparkle, grass blade, shallow depth of field, outdoors, serenity, sunrise, natural light, spring morning",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/03/03/66810-520427372_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/03/03/66810-520427372_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056056+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:203923",
       "source": "pixabay",
       "source_id": "203923",
@@ -90938,6 +91866,34 @@
       "playbackUrl": "https://archive.org/download/hornblower-1998-hd-widescreen/Hornblower%20%281998%29/Season%2000/s00e03.ia.mp4",
       "validatedAt": "2026-10-20T16:18:44.359805+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:6574",
+      "source": "pixabay",
+      "source_id": "6574",
+      "title": "horse, animal, eye, head, close-up, chestnut, brown, white-blaze, equine, eyelid, blink, coat, calm, mammal, portrait, detail, gaze, domestic-animal, horse-eye, face, eye-contact, nature",
+      "description": "",
+      "creator": "Yoniteck",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-6574/",
+      "sourceUrl": "https://pixabay.com/videos/id-6574/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823240+00:00",
+      "files": [
+        {
+          "name": "horse, animal, eye, head, close-up, chestnut, brown, white-blaze, equine, eyelid, blink, coat, calm, mammal, portrait, detail, gaze, domestic-animal, horse-eye, face, eye-contact, nature",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056197+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -93974,6 +94930,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:110806",
+      "source": "pixabay",
+      "source_id": "110806",
+      "title": "lynx, Eurasian lynx, wild animal, wildlife, predator, mammal, feline, forest, coniferous forest, moss, rock, walking, movement, natural behavior, camouflage, brown fur, alertness, solitary animal, natural habitat, forest animal, natural history",
+      "description": "",
+      "creator": "Eaktas06",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-110806/",
+      "sourceUrl": "https://pixabay.com/videos/id-110806/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823424+00:00",
+      "files": [
+        {
+          "name": "lynx, Eurasian lynx, wild animal, wildlife, predator, mammal, feline, forest, coniferous forest, moss, rock, walking, movement, natural behavior, camouflage, brown fur, alertness, solitary animal, natural habitat, forest animal, natural his",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/03/15/110806-689510455_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/03/15/110806-689510455_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056242+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:14171186",
       "source": "pexels",
       "source_id": "14171186",
@@ -95000,6 +95984,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:347325",
+      "source": "pixabay",
+      "source_id": "347325",
+      "title": "mountain, peak, cloud, sunset, sky, landscape, aerial, golden-hour, mist, ridge, alpine, panorama, dramatic, orange, sun, mountain-range, summit, nature, cinematic, cloudscape",
+      "description": "",
+      "creator": "doktorkleinmusic",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-347325/",
+      "sourceUrl": "https://pixabay.com/videos/id-347325/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065656+00:00",
+      "files": [
+        {
+          "name": "mountain, peak, cloud, sunset, sky, landscape, aerial, golden-hour, mist, ridge, alpine, panorama, dramatic, orange, sun, mountain-range, summit, nature, cinematic, cloudscape",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/04/17/347325_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/04/17/347325_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056073+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-jDFCGbOSXoY",
       "title": "Mountains Camping Adventure",
       "description": "",
@@ -95731,6 +96743,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:354006",
+      "source": "pixabay",
+      "source_id": "354006",
+      "title": "nature, landscape, forest, wind, sky, weather, ecology, mountain",
+      "description": "",
+      "creator": "slava_film",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-354006/",
+      "sourceUrl": "https://pixabay.com/videos/id-354006/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065478+00:00",
+      "files": [
+        {
+          "name": "nature, landscape, forest, wind, sky, weather, ecology, mountain",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/05/21/354006_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/05/21/354006_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055987+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:371424",
       "source": "pixabay",
       "source_id": "371424",
@@ -95756,6 +96796,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2026/08/19/371424_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483334+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:370702",
+      "source": "pixabay",
+      "source_id": "370702",
+      "title": "netherlands, dwingeloo, autumn, nature, landscape",
+      "description": "",
+      "creator": "Matthias_Groeneveld",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-370702/",
+      "sourceUrl": "https://pixabay.com/videos/id-370702/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065505+00:00",
+      "files": [
+        {
+          "name": "netherlands, dwingeloo, autumn, nature, landscape",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/08/15/370702_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/08/15/370702_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056003+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -97984,6 +99052,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:10685",
+      "source": "pixabay",
+      "source_id": "10685",
+      "title": "rooster, hen, chicken, poultry, farm, farmyard, rural, backyard, grass, foraging, pecking, walking, flock, feather, comb, fence, livestock, agriculture, countryside, domestic-animal",
+      "description": "",
+      "creator": "klimkin",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-10685/",
+      "sourceUrl": "https://pixabay.com/videos/id-10685/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823411+00:00",
+      "files": [
+        {
+          "name": "rooster, hen, chicken, poultry, farm, farmyard, rural, backyard, grass, foraging, pecking, walking, flock, feather, comb, fence, livestock, agriculture, countryside, domestic-animal",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/07/16/10685-226624850_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/07/16/10685-226624850_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056235+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "RudolphAndFrostysChristmasInJuly1979",
       "title": "Rudolph And Frostys Christmas In July ( 1979)",
       "description": "<span style=\"color:rgb(51,51,51);font-family:Verdana, Arial, sans-serif;font-size:13px;background-color:rgb(251,251,251);\">Long ago the Lady Borealis placed the evil Winterbolt under a magic spell, and put the last of her magic into the nose of a newborn reindeer: Rudolph. But now Winterbolt's awake. He gives Frosty's family magic amulets to keep them from melting until the Fourth of July so that Frosty and Rudolph can help Lilly's circus and Milton can marry his girlfriend on the high-wire, and Santa will use his sleigh to make sure everybody gets back to the North Pole in time...which leaves Winterbolt alone at the North Pole on the Fourth...</span>",
@@ -98819,6 +99915,34 @@
       "playbackUrl": "https://archive.org/download/SherlockHolmesAndTheSecretWeapon720p1943/SherlockHolmesAndTheSecretWeapon.mp4",
       "validatedAt": "2026-10-21T19:37:19.863249+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:311",
+      "source": "pixabay",
+      "source_id": "311",
+      "title": "ship, ocean, sea, storm, pirates, sailing, waves, thunderstorm, lightning, boat, dangerous, force of nature, elements, nature, 135731672",
+      "description": "",
+      "creator": "Vimeo-Free-Videos",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-311/",
+      "sourceUrl": "https://pixabay.com/videos/id-311/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065547+00:00",
+      "files": [
+        {
+          "name": "ship, ocean, sea, storm, pirates, sailing, waves, thunderstorm, lightning, boat, dangerous, force of nature, elements, nature, 135731672",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/08/11/311-135956325_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/08/11/311-135956325_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056014+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -104875,6 +105999,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:145320",
+      "source": "pixabay",
+      "source_id": "145320",
+      "title": "tiger, big cat, predator, carnivore, wildlife, mammal, feline, stripe, orange fur, walking, close-up, portrait, whisker, forest, tree branch, rock, nature, wild animal, powerful, alert",
+      "description": "",
+      "creator": "NickyPe",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-145320/",
+      "sourceUrl": "https://pixabay.com/videos/id-145320/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823198+00:00",
+      "files": [
+        {
+          "name": "tiger, big cat, predator, carnivore, wildlife, mammal, feline, stripe, orange fur, walking, close-up, portrait, whisker, forest, tree branch, rock, nature, wild animal, powerful, alert",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/01/04/145320-786403437_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/01/04/145320-786403437_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056181+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:169070534",
       "source": "wikimedia-commons",
       "source_id": "169070534",
@@ -105100,6 +106252,34 @@
       "playbackUrl": "https://archive.org/download/tracesofdeath1_202009/Traces%20Of%20Death%201/VIDEO_TS/VTS_01_3.mp4",
       "validatedAt": "2026-10-16T03:51:46.306907+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:363550",
+      "source": "pixabay",
+      "source_id": "363550",
+      "title": "travel, nature, landscape, vacation, mountain, adventure, river",
+      "description": "",
+      "creator": "Hoangbuifilms",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-363550/",
+      "sourceUrl": "https://pixabay.com/videos/id-363550/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065561+00:00",
+      "files": [
+        {
+          "name": "travel, nature, landscape, vacation, mountain, adventure, river",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/07/12/363550_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/07/12/363550_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056030+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -105958,6 +107138,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:6998",
+      "source": "pixabay",
+      "source_id": "6998",
+      "title": "waterfall, iceland, water, landscape, nature, icelandic, travel, flow",
+      "description": "",
+      "creator": "Garyuk31",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-6998/",
+      "sourceUrl": "https://pixabay.com/videos/id-6998/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065575+00:00",
+      "files": [
+        {
+          "name": "waterfall, iceland, water, landscape, nature, icelandic, travel, flow",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/01/02/6998-197914451_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/01/02/6998-197914451_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056039+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:228847",
       "source": "pixabay",
       "source_id": "228847",
@@ -106099,6 +107307,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:199294",
+      "source": "pixabay",
+      "source_id": "199294",
+      "title": "wetland, marsh, heathland, forest, drone, aerial, autumn, landscape, water, reflection, pine, birch, tree, nature, overcast, tranquil, floodplain, moorland, flyover, nature reserve",
+      "description": "",
+      "creator": "eamonq",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-199294/",
+      "sourceUrl": "https://pixabay.com/videos/id-199294/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065629+00:00",
+      "files": [
+        {
+          "name": "wetland, marsh, heathland, forest, drone, aerial, autumn, landscape, water, reflection, pine, birch, tree, nature, overcast, tranquil, floodplain, moorland, flyover, nature reserve",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/02/04/199294-909903183_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/02/04/199294-909903183_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056064+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Whistle_Stop",
       "title": "Whistle Stop",
       "description": "When beautiful Mary (Ava Gardner) returns home to her \"whistle stop\" home town, long-standing feelings of animosity between two of her old boyfriends leads to robbery and murder.",
@@ -106193,6 +107429,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2025/03/16/265271_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483978+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:127475",
+      "source": "pixabay",
+      "source_id": "127475",
+      "title": "wildlife, wild animals, african animals, animals",
+      "description": "",
+      "creator": "Eaktas06",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-127475/",
+      "sourceUrl": "https://pixabay.com/videos/id-127475/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823227+00:00",
+      "files": [
+        {
+          "name": "wildlife, wild animals, african animals, animals",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/08/10/127475-743515470_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/08/10/127475-743515470_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056189+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -106378,6 +107642,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2023/01/30/148597-794221559_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483344+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:397",
+      "source": "pixabay",
+      "source_id": "397",
+      "title": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+      "description": "",
+      "creator": "FlickrVideos",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-397/",
+      "sourceUrl": "https://pixabay.com/videos/id-397/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823318+00:00",
+      "files": [
+        {
+          "name": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056216+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -107909,6 +109201,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:29722",
+      "source": "pixabay",
+      "source_id": "29722",
+      "title": "Africa, map, antique, vintage, cartography, geography, continent, atlas, paper, print, South Atlantic, ocean, country, border, label, close-up, sepia, warm-light, history, exploration",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-29722/",
+      "sourceUrl": "https://pixabay.com/videos/id-29722/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559685+00:00",
+      "files": [
+        {
+          "name": "Africa, map, antique, vintage, cartography, geography, continent, atlas, paper, print, South Atlantic, ocean, country, border, label, close-up, sepia, warm-light, history, exploration",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056417+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "africahistoricalheritage",
       "title": "Africa: Historical Heritage",
       "description": "Also issued in b&w, Adapted from the filmstrip of the same title in the series entitled A people uprooted, With teacher's guide, Collaborators, Benjamin Quarles, Sterling Stuckey, Presents a brief history of the Egyptian, Cushite, and Sudanese civilizations. Shows the prosperity and advanced civilization of many of the African nation states. Explains that after European colonization, few African kingdoms kept their national identity, but that emerging nations of modern Africa are returning to their deep roots",
@@ -109249,6 +110569,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:207982",
+      "source": "pixabay",
+      "source_id": "207982",
+      "title": "antique book, old book, page, paper, leather, hand, opening, page turning, bookbinding, manuscript, literature, vintage, wooden table, close-up, reading, history, hardcover, warm light, brown, archive",
+      "description": "",
+      "creator": "TungArt7",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-207982/",
+      "sourceUrl": "https://pixabay.com/videos/id-207982/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559527+00:00",
+      "files": [
+        {
+          "name": "antique book, old book, page, paper, leather, hand, opening, page turning, bookbinding, manuscript, literature, vintage, wooden table, close-up, reading, history, hardcover, warm light, brown, archive",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056371+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "aoe2civilizationoverviews",
       "title": "AoE2 Civilization Overviews",
       "description": "<span style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Link to YouTube playlist: </span><a href=\"https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V\" rel=\"ugc nofollow\">https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V</a><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><br /><div><div><span style=\"font-family:Roboto, arial, sans-serif;font-size:16px;\">Videos created by Spirit Of The Law. </span><font color=\"#333333\" face=\"Roboto, arial, sans-serif\"><span style=\"font-size:16px;\">Rights to the gameplay footage belongs to Microsoft Studios.</span></font></div></div></div>",
@@ -110125,6 +111473,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:3648",
+      "source": "pixabay",
+      "source_id": "3648",
+      "title": "cemetery, graveyard, gravestone, tombstone, headstone, grave, memorial, monument, cross, Christianity, burial, remembrance, history, weathered, stone, landscape, grass, tree, overcast, outdoors",
+      "description": "",
+      "creator": "chrisjmit",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-3648/",
+      "sourceUrl": "https://pixabay.com/videos/id-3648/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559708+00:00",
+      "files": [
+        {
+          "name": "cemetery, graveyard, gravestone, tombstone, headstone, grave, memorial, monument, cross, Christianity, burial, remembrance, history, weathered, stone, landscape, grass, tree, overcast, outdoors",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/06/28/3648-173062422_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/06/28/3648-173062422_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056433+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "centurions-of-imperial-rome",
       "title": "Centurions of Imperial Rome",
       "description": "Centurions of Imperial Rome",
@@ -110328,6 +111704,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2024/04/30/210104_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484400+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:46349",
+      "source": "pixabay",
+      "source_id": "46349",
+      "title": "church, stone, castle, wall, carving, religion, ancient, tomb, archaeology, ruin, europe, medieval, cathedral, knight, history, relic, templar, germany, travel, tourism",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-46349/",
+      "sourceUrl": "https://pixabay.com/videos/id-46349/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559660+00:00",
+      "files": [
+        {
+          "name": "church, stone, castle, wall, carving, religion, ancient, tomb, archaeology, ruin, europe, medieval, cathedral, knight, history, relic, templar, germany, travel, tourism",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/08/04/46349-447447979_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/08/04/46349-447447979_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056401+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -113191,6 +114595,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:267748",
+      "source": "pixabay",
+      "source_id": "267748",
+      "title": "Great Wall, China, landmark, ancient, stone wall, mountain, mountain range, aerial, drone, landscape, fortification, watchtower, rampart, architecture, travel, tourism, history, golden hour, sunset, forest, winding, stairway",
+      "description": "",
+      "creator": "TungArt7",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-267748/",
+      "sourceUrl": "https://pixabay.com/videos/id-267748/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559732+00:00",
+      "files": [
+        {
+          "name": "Great Wall, China, landmark, ancient, stone wall, mountain, mountain range, aerial, drone, landscape, fortification, watchtower, rampart, architecture, travel, tourism, history, golden hour, sunset, forest, winding, stairway",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2025/03/26/267748_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2025/03/26/267748_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056442+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "greecethegoldenage_201511",
       "title": "Greece the Golden Age (1962)",
       "description": "Greece the Golden Age (1962)\n\nStudies the growth of the fetus, from implantation to early overall development and through the development of fetal organ systems. Covers stages of growth through each month of pregnancy and discusses maternal subjective signs of fetal development. From the Nine to Get Ready series.",
@@ -114943,6 +116375,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:370145",
+      "source": "pixabay",
+      "source_id": "370145",
+      "title": "kelso, outdoor, travel, landscape, church, abbey, architecture, history, monastery, building, gothic, old, religion, historical, stone, scotland",
+      "description": "",
+      "creator": "Jacko-007",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-370145/",
+      "sourceUrl": "https://pixabay.com/videos/id-370145/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559781+00:00",
+      "files": [
+        {
+          "name": "kelso, outdoor, travel, landscape, church, abbey, architecture, history, monastery, building, gothic, old, religion, historical, stone, scotland",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/08/12/370145_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/08/12/370145_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056473+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:17843645",
       "source": "pexels",
       "source_id": "17843645",
@@ -114968,6 +116428,34 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/17843645/17843645-hd_1280_720_60fps.mp4",
       "validatedAt": "2026-10-21T19:48:33.483028+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41537386",
+      "source": "pexels",
+      "source_id": "41537386",
+      "title": "Kenan Turguç — vídeo 41537386",
+      "description": "",
+      "creator": "Kenan Turguç",
+      "category": "historia",
+      "thumbnail": "https://images.pexels.com/videos/41537386/pexels-photo-41537386.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+      "detailsUrl": "https://www.pexels.com/video/aerial-view-of-medieval-stone-tower-41537386/",
+      "sourceUrl": "https://www.pexels.com/video/aerial-view-of-medieval-stone-tower-41537386/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:15.499484+00:00",
+      "files": [
+        {
+          "name": "Kenan Turguç — vídeo 41537386",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41537386/17812522_720_1280_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41537386/17812522_720_1280_30fps.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055952+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -115933,6 +117421,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:122329",
+      "source": "pixabay",
+      "source_id": "122329",
+      "title": "maya, mexico, culture, aztecs, antique, civilized adj, civilization, pyramid, ancient, centuries old, mexicans, mexican, ethnic, narrative, story, historical science, history, course, religion",
+      "description": "",
+      "creator": "schamane27",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-122329/",
+      "sourceUrl": "https://pixabay.com/videos/id-122329/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559673+00:00",
+      "files": [
+        {
+          "name": "maya, mexico, culture, aztecs, antique, civilized adj, civilization, pyramid, ancient, centuries old, mexicans, mexican, ethnic, narrative, story, historical science, history, course, religion",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/06/28/122329-725513211_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/06/28/122329-725513211_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056409+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "medievalsocietythevillagers",
       "title": "Medieval Society: The Villagers",
       "description": "<div>Depicts life in the Middle Ages, showing medieval villagers, including a reeve and a serf, explaining something of their life and work</div><div><br /></div><div>This film isn't in the public domain. The copyright is owned by Phoenix Learning Group, Inc. For information on using footage of this film for your project, email us at footage@avgeeks.com<br /></div>",
@@ -115990,6 +117506,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2020/10/30/53835-475881681_large.mp4",
       "validatedAt": "2026-12-03T07:31:12.054962+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:117345",
+      "source": "pixabay",
+      "source_id": "117345",
+      "title": "medieval, man, cartoon, 3D animation, tooth, molar, smile, dental care, oral health, dentist, medieval history, history, Europe, peeking, character, blue background, white background, tooth model, dental hygiene, comedy",
+      "description": "",
+      "creator": "julientromeur",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-117345/",
+      "sourceUrl": "https://pixabay.com/videos/id-117345/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559648+00:00",
+      "files": [
+        {
+          "name": "medieval, man, cartoon, 3D animation, tooth, molar, smile, dental care, oral health, dentist, medieval history, history, Europe, peeking, character, blue background, white background, tooth model, dental hygiene, comedy",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/05/18/117345-711467313_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/05/18/117345-711467313_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056393+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -116475,6 +118019,90 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:378721",
+      "source": "pixabay",
+      "source_id": "378721",
+      "title": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+      "description": "",
+      "creator": "D-GM",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-378721/",
+      "sourceUrl": "https://pixabay.com/videos/id-378721/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559745+00:00",
+      "files": [
+        {
+          "name": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/09/25/378721_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/09/25/378721_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056450+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:378720",
+      "source": "pixabay",
+      "source_id": "378720",
+      "title": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+      "description": "",
+      "creator": "D-GM",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-378720/",
+      "sourceUrl": "https://pixabay.com/videos/id-378720/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559757+00:00",
+      "files": [
+        {
+          "name": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/09/25/378720_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/09/25/378720_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056458+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:378718",
+      "source": "pixabay",
+      "source_id": "378718",
+      "title": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+      "description": "",
+      "creator": "D-GM",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-378718/",
+      "sourceUrl": "https://pixabay.com/videos/id-378718/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559793+00:00",
+      "files": [
+        {
+          "name": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/09/25/378718_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/09/25/378718_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056481+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "newtechnologywhoseprogress",
       "title": "New Technology: Whose Progress?",
       "description": "\"Completed with the assistance of British Film Institute.\", Alternate title: New technology: whose progress?, Examines the impact of new computer technology - the chip and the microcomputer - on business and industry. Presents the conflicting views of management and workers on the advantages to be derived from the new technology and suggests that management benefits more through increased control over production and reduced labour costs. Includes footage of the promotional advertisements used by companies that supply and use the equipment, General",
@@ -116504,6 +118132,34 @@
       "playbackUrl": "https://archive.org/download/newtechnologywhoseprogress/newtechnologywhoseprogress.mp4",
       "validatedAt": "2026-10-20T16:31:56.188030+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:5398",
+      "source": "pixabay",
+      "source_id": "5398",
+      "title": "newspaper, article, headline, journalism, press, media, news, information, publication, print, text, typography, archive, collage, montage, animation, scrolling, black-and-white, blue, history, photograph, blur",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5398/",
+      "sourceUrl": "https://pixabay.com/videos/id-5398/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559697+00:00",
+      "files": [
+        {
+          "name": "newspaper, article, headline, journalism, press, media, news, information, publication, print, text, typography, archive, collage, montage, animation, scrolling, black-and-white, blue, history, photograph, blur",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/21/5398-183786939_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/21/5398-183786939_medium.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056425+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -117888,6 +119544,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:1565",
+      "source": "pixabay",
+      "source_id": "1565",
+      "title": "pyramid, Egypt, Giza, Cairo, ancient, landmark, architecture, monument, stone, desert, sunlight, shadow, lighting, sky, blue, time-lapse, animation, 3D-render, history, travel, silhouette",
+      "description": "",
+      "creator": "Peggy_Marco",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1565/",
+      "sourceUrl": "https://pixabay.com/videos/id-1565/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559769+00:00",
+      "files": [
+        {
+          "name": "pyramid, Egypt, Giza, Cairo, ancient, landmark, architecture, monument, stone, desert, sunlight, shadow, lighting, sky, blue, time-lapse, animation, 3D-render, history, travel, silhouette",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/12/04/1565-148219771_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/12/04/1565-148219771_medium.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056465+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-Zz-nEyo4ZN8",
       "title": "Red Ice Radio - Troy McLachlan - Hour 1 - The Saturn Death Cult: The Illuminated Ones",
       "description": "A British national brought up in New Zealand, Troy McLachlan earned a bachelor's degree in Asian and American politics before embarking on an advertising and television/film industry career. Inspired by the cosmology of the Electric Universe hypotheses and its ability to provide rational and natural explanations for the mythological record, Troy recognized that the god Saturn plays an important role in some of the world's more deviant esoteric traditions. He wrote the website and kindle-book \"The Saturn Death Cult\" as an attempt to forge a link between the implications of \"Saturn Theory\" and its detrimental effect on the beliefs of certain Saturnian-based occult groups and agendas. In the first hour, Troy summarizes his Saturn Death Cult theory and then discusses the \"illuminated ones,\" including their use of symbolism and the alchemical motives behind it. We'll discuss world government, wealth, collectivism and the rule of law. In hour two, Troy explains how the illuminated ones use archetypes to propagate their agenda. He'll talk about the German composer Richard Wagner, who Nietzsche accused of being a change agent. He'll also talk about Stanley Kubrick's use of Saturn symbolism. Later, we cover UFOs, breakaway civilization, Nazis and the agenda of the Saturn Death Cult. At the end, we touch upon the problem with democracy, the EU, collectivism and law.\n\nhttp://saturndeathcult.com/ <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=Zz-nEyo4ZN8\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=Zz-nEyo4ZN8</a><br />Uploader: <a href=\"http://www.youtube.com/user/RedIceRadio\" rel=\"ugc nofollow\">Red Ice TV</a>",
@@ -118089,6 +119773,34 @@
       "playbackUrl": "https://archive.org/download/romers-egypt-1-of-3/Romer%27s%20Egypt%201%20of%203.mp4",
       "validatedAt": "2026-10-22T11:57:10.858992+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:32248",
+      "source": "pixabay",
+      "source_id": "32248",
+      "title": "ruins, old, roman, europe, stone, bricks, ancient, abandoned, building, castle, architecture, history, wall",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-32248/",
+      "sourceUrl": "https://pixabay.com/videos/id-32248/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559635+00:00",
+      "files": [
+        {
+          "name": "ruins, old, roman, europe, stone, bricks, ancient, abandoned, building, castle, architecture, history, wall",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/02/11/32248-390923737_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/02/11/32248-390923737_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056385+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -125736,6 +127448,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:39:51.608243+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:202004",
+      "source": "pixabay",
+      "source_id": "202004",
+      "title": "ai generated, restaurant, cafe, jazz, music, rain",
+      "description": "",
+      "creator": "BackgroundsCHAIR",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-202004/",
+      "sourceUrl": "https://pixabay.com/videos/id-202004/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.934539+00:00",
+      "files": [
+        {
+          "name": "ai generated, restaurant, cafe, jazz, music, rain",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/02/26/202004-916894674_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/02/26/202004-916894674_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056364+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -135784,6 +137524,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "OldTimeMusicalsPart8Of8",
+      "title": "Old Time Musicals Part 8 Of 8",
+      "description": "<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">1.Raindrops Keep Fallin</span><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">'  on My Head - Butch\nCassidy and the Sundance Kid 1969 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">2.Shall We Dance - The King and I 1956\n</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">3.Sixteen Going on Seventeen - The\nSound of Music 1965</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">4.They Say It's Wonderful - Annie get\nyour gun 1950<b></b></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">5.I'd Do Anything – Oliver! 1968 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">6.Ol’ Man River - Show Boat 1936</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">7.As Time Goes By - Casablanca 1943 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">8.Big Spender - Sweet Charity 1969</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">9.Blue Skies - The Jazz singer 1927 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">10. I Only Have Eyes For You - Tea for\ntwo 1950 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">11.Sisters - White Christmas 1954</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">12.Don't Rain On My Parade - Funny\nGirl 1968 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">13.<span>Supercalifragilisticexpialidocious</span>-\nMary Poppins 1964 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">14.By the Light of the Silvery Moon\n1953 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">15.You'll Never Walk Alone - Carousel\n1956 <a rel=\"ugc nofollow\"></a></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">16.Climb Every Mountain - The Sound of\nMusic 1965</span></p><p></p>",
+      "year": "2014",
+      "creator": "Frank Baverstock",
+      "subject": "Old Time Music;  Music;  Musicals; 1920's; 1930's; 1940's; 1950's; 1960's; Compilation;  Raindrops Keep Fallin'  On My Head; Butch Cassidy And The Sundance Kid; Shall We Dance;  The King And I; Sixteen Going On Seventeen; The Sound Of Music; They Say It's Wonderful;  Annie Get Your Gun; I'd Do Anything;  Oliver!; Ol' Man River;  Show Boat; As Time Goes By; Casablanca; Big Spender;  Sweet Charity; Blue Skies; The Jazz Singer; I Only Have Eyes For You; Tea For Two; Sisters;  White Christmas; Don't Rain On My Parade; Funny Girl; Supercalifragilisticexpialidocious; Mary Poppins; By The Light Of The Silvery Moon; You'll Never Walk Alone; Carousel; Climb Every Mountain; The Sound Of Music",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/OldTimeMusicalsPart8Of8",
+      "thumbnail": "https://archive.org/services/img/OldTimeMusicalsPart8Of8",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Old Time Musicals Part 8 Of 8.mp4",
+          "format": "MPEG4",
+          "size": 436636528,
+          "url": "https://archive.org/download/OldTimeMusicalsPart8Of8/Old%20Time%20Musicals%20Part%208%20Of%208.mp4"
+        },
+        {
+          "name": "Old Time Musicals Part 8 Of 8.ogv",
+          "format": "Ogg Video",
+          "size": 230452972,
+          "url": "https://archive.org/download/OldTimeMusicalsPart8Of8/Old%20Time%20Musicals%20Part%208%20Of%208.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/OldTimeMusicalsPart8Of8/Old%20Time%20Musicals%20Part%208%20Of%208.mp4",
+      "validatedAt": "2026-12-13T21:44:09.053917+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "olivia-lmcconcerto",
       "title": "Olivia Ajero First Piano Concerto Performance",
       "description": "13-year-old Olivia Ajero performing the third movement of the Mozart Piano Concerto No. 20 in D Minor, K. 466 with the Luzerne Music Center Junior Orchestra conducted by Eliezer Gutman. Olivia earned the opportunity to perform by being one of the winners of Luzerne's 2022 Concerto Competition.",
@@ -137680,6 +139452,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:37:46.721822+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:175887",
+      "source": "pixabay",
+      "source_id": "175887",
+      "title": "sheet music, musical notation, music score, melody, music theory, music composition, musical note, treble clef, bass clef, musical staff, flat accidental, rhythm, harmony, written music, music manuscript, music arrangement, note value, musical symbol, scrolling score, music education",
+      "description": "",
+      "creator": "Nova2000",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-175887/",
+      "sourceUrl": "https://pixabay.com/videos/id-175887/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.934401+00:00",
+      "files": [
+        {
+          "name": "sheet music, musical notation, music score, melody, music theory, music composition, musical note, treble clef, bass clef, musical staff, flat accidental, rhythm, harmony, written music, music manuscript, music arrangement, note value, musi",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/08/13/175887-854230234_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/08/13/175887-854230234_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056340+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -142128,6 +143928,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:38:46.639642+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:65390",
+      "source": "pixabay",
+      "source_id": "65390",
+      "title": "vinyl record, turntable, record player, spinning, rotation, music, analog, audio, groove, record label, spindle, close-up, retro, vintage, nostalgia, playback, disc, warm light, blue, record platter",
+      "description": "",
+      "creator": "Matthias_Groeneveld",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-65390/",
+      "sourceUrl": "https://pixabay.com/videos/id-65390/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.934453+00:00",
+      "files": [
+        {
+          "name": "vinyl record, turntable, record player, spinning, rotation, music, analog, audio, groove, record label, spindle, close-up, retro, vintage, nostalgia, playback, disc, warm light, blue, record platter",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056351+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -160554,6 +162382,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "the-munsters-today-season-1-3-complete",
+      "title": "The Munsters Today Season 1-3 (complete)",
+      "description": "<b>The Munsters today  </b><div><u>Plot</u></div><div><div><div>The series concerns the day-to-day life of a family of benign monsters, with married couple Herman Munster and vampire Lily Munster. Lily's Father Grandpa, who is also a vampire, lives with the family. Herman and Lily have a son named Eddie, who is a werewolf, and their niece, Marilyn, whom the family deems as strange, but is the only “normal” member of the family, also lives with them.</div><div><br /></div><div>This sequel series starts with Grandpa creating \"Sleeping Chambers,\" coffins which make the user fall asleep for a selected amount of time, and insisting the entire family try them out. After Grandpa sets the dial for 30 minutes and shuts the door, a flash of light and a falling beam change the dial to \"Forever.\" 22 years later, a man named Mr. Prescott and his assistant explore the Munsters' house with plans to turn it into a parking lot when they unknowingly awaken the Munsters from their Sleeping Chambers. Finding themselves in the 1980s, the Munsters work to adjust themselves to the current time period.</div></div><div><br /></div><div><br /></div><div>The Munsters today  is an American sitcom and a revival of the original 1964–66 sitcom The Munsters that aired in syndication from October 8, 1988, to June 8, 1991.</div><div><br /></div><div>Casts</div><div><br /></div><div><div>John Schuck as Herman Munster</div><div>Lee Meriwether as Lily Munster</div><div>Jason Marsden as Edward \"Eddie\" Wolfgang Munster</div><div>Hilary Van Dyke as Marilyn Munster</div><div>Howard Morton as \"Grandpa\" Vladimir Dracula</div></div></div>",
+      "year": "1988",
+      "creator": "MCA TV",
+      "subject": "1980s, remake, sitcom, the munsters, obscure, 80's, obscure, 1990, tv series",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/the-munsters-today-season-1-3-complete",
+      "thumbnail": "https://archive.org/services/img/the-munsters-today-season-1-3-complete",
+      "category": "series",
+      "files": [
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E08 - Kiss, Kiss.ia.mp4",
+          "format": "h.264 IA",
+          "size": 148931938,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E08%20-%20Kiss%2C%20Kiss.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E08 - Kiss, Kiss.mp4",
+          "format": "MPEG4",
+          "size": 148931938,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E08%20-%20Kiss%2C%20Kiss.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E06 - Makin' Waves.ia.mp4",
+          "format": "h.264 IA",
+          "size": 147344996,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E06%20-%20Makin%27%20Waves.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E06 - Makin' Waves.mp4",
+          "format": "MPEG4",
+          "size": 147344996,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E06%20-%20Makin%27%20Waves.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E15 - Lotsa Luck.ia.mp4",
+          "format": "h.264 IA",
+          "size": 145852223,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E15%20-%20Lotsa%20Luck.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E15 - Lotsa Luck.mp4",
+          "format": "MPEG4",
+          "size": 145852223,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E15%20-%20Lotsa%20Luck.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E17 - Beating of Your Heart.ia.mp4",
+          "format": "h.264 IA",
+          "size": 142304958,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E17%20-%20Beating%20of%20Your%20Heart.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E17 - Beating of Your Heart.mp4",
+          "format": "MPEG4",
+          "size": 142304958,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E17%20-%20Beating%20of%20Your%20Heart.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E08%20-%20Kiss%2C%20Kiss.ia.mp4",
+      "validatedAt": "2026-12-13T21:41:31.724479+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "TheMysteryOfTheRiverboatall13Chapters",
       "title": "THE MYSTERY OF THE RIVERBOAT (all 13 chapters)",
       "description": "Universal failed to follow the cardinal rule -- keep it simple, stupid -- and the result was this serial with an unusually large cast, multiple competing villains and a plot that may have been too complex and too adult for Saturday matinee kids to follow. The actual riverboat visuals are provided by stock footage from an unnamed source. Mantan Moreland is on board for more than comedy relief. \n\nDirected by Lewis D Collins & Ray Taylor\nReleased in 1944\nComplete prints\na.k.a. \"The Mystery of the River Boat\"\n\nTRIVIA: Six film editors worked on this production. The car Marjorie Clements (Jenny Perrin) drives in the last few chapters is the Black Beauty from \"The Green Hornet\" (1940) and \"The Green Hornet Strikes Back\" (1940)\n\nCHAPTER TITLES: 1) The Tragic Crash 2) The Phantom Killer 3) The Flaming Inferno 4) The Brink of Doom 5) The Highway of Peril 6) The Fatal Plunge 7) Toll of the Storm 8) The Break in the Levee 9) Trapped in the Quicksands 10) Flaming Havoc 11) Electrocuted 12) Risking Death 13) The Boomerang",
@@ -163934,19 +165830,19 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 677,
+      "count": 696,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 586,
+      "count": 590,
       "path": "catalog/desenhos.json"
     },
     {
       "key": "series",
       "title": "Séries",
-      "count": 470,
+      "count": 471,
       "path": "catalog/series.json"
     },
     {
@@ -163964,19 +165860,19 @@
     {
       "key": "historia",
       "title": "História",
-      "count": 430,
+      "count": 445,
       "path": "catalog/historia.json"
     },
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 477,
+      "count": 498,
       "path": "catalog/ciencia.json"
     },
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 461,
+      "count": 465,
       "path": "catalog/musica.json"
     }
   ],

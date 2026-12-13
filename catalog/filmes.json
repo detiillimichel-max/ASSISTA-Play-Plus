@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
-  "count": 677,
+  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
+  "count": 696,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -1387,6 +1387,34 @@
       "playbackUrl": "https://archive.org/download/automan-complete-series-1983/Automan%20S01E01%20-%20Automan.mp4",
       "validatedAt": "2026-12-10T22:49:53.208197+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:389491",
+      "source": "pixabay",
+      "source_id": "389491",
+      "title": "autumn, umbrella, tree, plant, nature, landscape, sky, man, colonnade",
+      "description": "",
+      "creator": "Jangmose",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-389491/",
+      "sourceUrl": "https://pixabay.com/videos/id-389491/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065588+00:00",
+      "files": [
+        {
+          "name": "autumn, umbrella, tree, plant, nature, landscape, sky, man, colonnade",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/11/16/389491_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/11/16/389491_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056047+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -3134,6 +3162,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:17:19.399738+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:198126899",
+      "source": "wikimedia-commons",
+      "source_id": "198126899",
+      "title": "Campagne Wiki Loves Earth 2026 au Gabon.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:DiHM\" title=\"User:DiHM\">DiHM</a>",
+      "category": "filmes",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm/500px-Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ACampagne_Wiki_Loves_Earth_2026_au_Gabon.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACampagne_Wiki_Loves_Earth_2026_au_Gabon.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-13T21:44:57.519467+00:00",
+      "files": [
+        {
+          "name": "Campagne Wiki Loves Earth 2026 au Gabon.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Campagne_Wiki_Loves_Earth_2026_au_Gabon.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-13T21:47:22.056551+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -6506,6 +6562,62 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:15305",
+      "source": "pixabay",
+      "source_id": "15305",
+      "title": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+      "description": "",
+      "creator": "moshehar",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-15305/",
+      "sourceUrl": "https://pixabay.com/videos/id-15305/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823398+00:00",
+      "files": [
+        {
+          "name": "dog, pet, animal, canine, lying, resting, couch, portrait, close-up, brown, golden, fur, paw, eye, looking, relaxed, indoors, companion, cute, blue",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056227+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:14869",
+      "source": "pixabay",
+      "source_id": "14869",
+      "title": "dog, pet, canine, long-haired, brown, furry, garden, backyard, grass, patio, standing, walking, turning, looking, tail, outdoors, domestic-animal, animal, flower, potted-plant, daylight, red",
+      "description": "",
+      "creator": "moshehar",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-14869/",
+      "sourceUrl": "https://pixabay.com/videos/id-14869/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823279+00:00",
+      "files": [
+        {
+          "name": "dog, pet, canine, long-haired, brown, furry, garden, backyard, grass, patio, standing, walking, turning, looking, tail, outdoors, domestic-animal, animal, flower, potted-plant, daylight, red",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056207+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "dororo_2007",
       "title": "Dororo (2007) Japanese with English Subtitles",
       "description": "<span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">A female warrior who was raised as a man joins a young samurai's quest to recover 48 of his body parts from 48 demons and to avenge her parents death.\nStaring Satoshi Tsumabuki as Hyakkimaru\nKo Shibasaki as Dororo and Mieko Harada as Yuri\nIn the year 3048, the wounded Lord Kagemitsu Daigo proposes a deal to rule the whole world to forty-eight demons in their sealed temple. In return, the demons ask forty-eight parts of the body of his unborn son. When the mutilated baby is born, his mother puts him in a basket in the river flow to save his life. The baby survives and becomes the demon slayer Hyakkimaru that slash demons to retrieve his body parts. During his journey, he meets the female thief Dororo, who was raised as a boy after the death of her parents by the evil Lord Daigo, in a small town and she befriends Hyakkimaru and joins him in his quest seeking revenge against the Daigo's clan. \nBest Movies Free on Youtube Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCia4EN1cDjguNhUJxtYHdzA</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nZatoichi Eng Sub Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCiylJitFx1uGWVcStOaMiFd</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nThe Silent Samurai Episode Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjtrUv_rbwJKSsPXOTCjCD6</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nJapan Entertainment (Music, Dance, Festivals, Sports, Anime, Movies, Destinations) Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCgEOjiBjpQ8eK0cs4zs6QHS</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nBABYMETAL KAWAII FAN MADE VIDEOS PLAYLIST </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jChbUN4PcBcqXVAkGtWeg0Mi</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nBest Babymetal Reactions Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjWrfMivGAYhe6_p1ReQIpF</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nWagakki Band Live in Concert and MV Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCiz9-DaKdTutzRNuoV6Z6z7</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nLiSA Live in Concert and MV Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjiZMlgj4B-tvfdgXLQf2DI</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nAlizee 4K HD Greatest Hits Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCiEcyfztmclHxfaacUxAmr4</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nEkaterina Gordeeva & Sergei Grinkov Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCjQdQmubybieJrEghsNUzxK</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\nPatriot Planning, Prepping and Survival Playlist </span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">https://www.youtube.com/playlist?list=PL5j2vgP2_jCgG1ExvFSirUd29P8J1k6j_</span><span style=\"font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;\">\n\nCopyright Disclaimer Under Section 107 of the Copyright Act 1976 Allowance is made for \"fair use\" for purposes such as criticism, comment, news reporting, Teaching, scholarship, and research. Fair use is a use Permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use. I do not own anything in this video. All rights respectively go to the Dororo and artists. This is for entertainment purposes only. I do not make any money from this video. I am not affiliated with Dororo.</span>",
@@ -8340,6 +8452,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:9734",
+      "source": "pixabay",
+      "source_id": "9734",
+      "title": "flower, nature, petals, plant, wind, garden",
+      "description": "",
+      "creator": "kieutruongphoto",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-9734/",
+      "sourceUrl": "https://pixabay.com/videos/id-9734/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065491+00:00",
+      "files": [
+        {
+          "name": "flower, nature, petals, plant, wind, garden",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/06/09/9734-221163205_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/06/09/9734-221163205_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055995+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:163869",
       "source": "pixabay",
       "source_id": "163869",
@@ -9097,6 +9237,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:66810",
+      "source": "pixabay",
+      "source_id": "66810",
+      "title": "grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water droplet, freshness, lawn, sunbeam, sparkle, grass blade, shallow depth of field, outdoors, serenity, sunrise, natural light, spring morning",
+      "description": "",
+      "creator": "JustYøu",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-66810/",
+      "sourceUrl": "https://pixabay.com/videos/id-66810/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065615+00:00",
+      "files": [
+        {
+          "name": "grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water droplet, freshness, lawn, sunbeam, sparkle, grass blade, shallow depth of field, outdoors, serenity, sunrise, natural light, spring morning",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/03/03/66810-520427372_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/03/03/66810-520427372_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056056+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:203923",
       "source": "pixabay",
       "source_id": "203923",
@@ -9835,6 +10003,34 @@
       "playbackUrl": "https://archive.org/download/hornblower-1998-hd-widescreen/Hornblower%20%281998%29/Season%2000/s00e03.ia.mp4",
       "validatedAt": "2026-10-20T16:18:44.359805+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:6574",
+      "source": "pixabay",
+      "source_id": "6574",
+      "title": "horse, animal, eye, head, close-up, chestnut, brown, white-blaze, equine, eyelid, blink, coat, calm, mammal, portrait, detail, gaze, domestic-animal, horse-eye, face, eye-contact, nature",
+      "description": "",
+      "creator": "Yoniteck",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-6574/",
+      "sourceUrl": "https://pixabay.com/videos/id-6574/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823240+00:00",
+      "files": [
+        {
+          "name": "horse, animal, eye, head, close-up, chestnut, brown, white-blaze, equine, eyelid, blink, coat, calm, mammal, portrait, detail, gaze, domestic-animal, horse-eye, face, eye-contact, nature",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/11/27/6574-193379308_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056197+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -12871,6 +13067,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:110806",
+      "source": "pixabay",
+      "source_id": "110806",
+      "title": "lynx, Eurasian lynx, wild animal, wildlife, predator, mammal, feline, forest, coniferous forest, moss, rock, walking, movement, natural behavior, camouflage, brown fur, alertness, solitary animal, natural habitat, forest animal, natural history",
+      "description": "",
+      "creator": "Eaktas06",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-110806/",
+      "sourceUrl": "https://pixabay.com/videos/id-110806/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823424+00:00",
+      "files": [
+        {
+          "name": "lynx, Eurasian lynx, wild animal, wildlife, predator, mammal, feline, forest, coniferous forest, moss, rock, walking, movement, natural behavior, camouflage, brown fur, alertness, solitary animal, natural habitat, forest animal, natural his",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/03/15/110806-689510455_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/03/15/110806-689510455_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056242+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:14171186",
       "source": "pexels",
       "source_id": "14171186",
@@ -13897,6 +14121,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:347325",
+      "source": "pixabay",
+      "source_id": "347325",
+      "title": "mountain, peak, cloud, sunset, sky, landscape, aerial, golden-hour, mist, ridge, alpine, panorama, dramatic, orange, sun, mountain-range, summit, nature, cinematic, cloudscape",
+      "description": "",
+      "creator": "doktorkleinmusic",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-347325/",
+      "sourceUrl": "https://pixabay.com/videos/id-347325/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065656+00:00",
+      "files": [
+        {
+          "name": "mountain, peak, cloud, sunset, sky, landscape, aerial, golden-hour, mist, ridge, alpine, panorama, dramatic, orange, sun, mountain-range, summit, nature, cinematic, cloudscape",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/04/17/347325_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/04/17/347325_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056073+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-jDFCGbOSXoY",
       "title": "Mountains Camping Adventure",
       "description": "",
@@ -14628,6 +14880,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:354006",
+      "source": "pixabay",
+      "source_id": "354006",
+      "title": "nature, landscape, forest, wind, sky, weather, ecology, mountain",
+      "description": "",
+      "creator": "slava_film",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-354006/",
+      "sourceUrl": "https://pixabay.com/videos/id-354006/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065478+00:00",
+      "files": [
+        {
+          "name": "nature, landscape, forest, wind, sky, weather, ecology, mountain",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/05/21/354006_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/05/21/354006_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055987+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:371424",
       "source": "pixabay",
       "source_id": "371424",
@@ -14653,6 +14933,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2026/08/19/371424_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483334+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:370702",
+      "source": "pixabay",
+      "source_id": "370702",
+      "title": "netherlands, dwingeloo, autumn, nature, landscape",
+      "description": "",
+      "creator": "Matthias_Groeneveld",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-370702/",
+      "sourceUrl": "https://pixabay.com/videos/id-370702/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065505+00:00",
+      "files": [
+        {
+          "name": "netherlands, dwingeloo, autumn, nature, landscape",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/08/15/370702_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/08/15/370702_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056003+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -16881,6 +17189,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:10685",
+      "source": "pixabay",
+      "source_id": "10685",
+      "title": "rooster, hen, chicken, poultry, farm, farmyard, rural, backyard, grass, foraging, pecking, walking, flock, feather, comb, fence, livestock, agriculture, countryside, domestic-animal",
+      "description": "",
+      "creator": "klimkin",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-10685/",
+      "sourceUrl": "https://pixabay.com/videos/id-10685/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823411+00:00",
+      "files": [
+        {
+          "name": "rooster, hen, chicken, poultry, farm, farmyard, rural, backyard, grass, foraging, pecking, walking, flock, feather, comb, fence, livestock, agriculture, countryside, domestic-animal",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/07/16/10685-226624850_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/07/16/10685-226624850_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056235+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "RudolphAndFrostysChristmasInJuly1979",
       "title": "Rudolph And Frostys Christmas In July ( 1979)",
       "description": "<span style=\"color:rgb(51,51,51);font-family:Verdana, Arial, sans-serif;font-size:13px;background-color:rgb(251,251,251);\">Long ago the Lady Borealis placed the evil Winterbolt under a magic spell, and put the last of her magic into the nose of a newborn reindeer: Rudolph. But now Winterbolt's awake. He gives Frosty's family magic amulets to keep them from melting until the Fourth of July so that Frosty and Rudolph can help Lilly's circus and Milton can marry his girlfriend on the high-wire, and Santa will use his sleigh to make sure everybody gets back to the North Pole in time...which leaves Winterbolt alone at the North Pole on the Fourth...</span>",
@@ -17716,6 +18052,34 @@
       "playbackUrl": "https://archive.org/download/SherlockHolmesAndTheSecretWeapon720p1943/SherlockHolmesAndTheSecretWeapon.mp4",
       "validatedAt": "2026-10-21T19:37:19.863249+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:311",
+      "source": "pixabay",
+      "source_id": "311",
+      "title": "ship, ocean, sea, storm, pirates, sailing, waves, thunderstorm, lightning, boat, dangerous, force of nature, elements, nature, 135731672",
+      "description": "",
+      "creator": "Vimeo-Free-Videos",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-311/",
+      "sourceUrl": "https://pixabay.com/videos/id-311/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065547+00:00",
+      "files": [
+        {
+          "name": "ship, ocean, sea, storm, pirates, sailing, waves, thunderstorm, lightning, boat, dangerous, force of nature, elements, nature, 135731672",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/08/11/311-135956325_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/08/11/311-135956325_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056014+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -23772,6 +24136,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:145320",
+      "source": "pixabay",
+      "source_id": "145320",
+      "title": "tiger, big cat, predator, carnivore, wildlife, mammal, feline, stripe, orange fur, walking, close-up, portrait, whisker, forest, tree branch, rock, nature, wild animal, powerful, alert",
+      "description": "",
+      "creator": "NickyPe",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-145320/",
+      "sourceUrl": "https://pixabay.com/videos/id-145320/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823198+00:00",
+      "files": [
+        {
+          "name": "tiger, big cat, predator, carnivore, wildlife, mammal, feline, stripe, orange fur, walking, close-up, portrait, whisker, forest, tree branch, rock, nature, wild animal, powerful, alert",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/01/04/145320-786403437_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/01/04/145320-786403437_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056181+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:169070534",
       "source": "wikimedia-commons",
       "source_id": "169070534",
@@ -23997,6 +24389,34 @@
       "playbackUrl": "https://archive.org/download/tracesofdeath1_202009/Traces%20Of%20Death%201/VIDEO_TS/VTS_01_3.mp4",
       "validatedAt": "2026-10-16T03:51:46.306907+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:363550",
+      "source": "pixabay",
+      "source_id": "363550",
+      "title": "travel, nature, landscape, vacation, mountain, adventure, river",
+      "description": "",
+      "creator": "Hoangbuifilms",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-363550/",
+      "sourceUrl": "https://pixabay.com/videos/id-363550/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065561+00:00",
+      "files": [
+        {
+          "name": "travel, nature, landscape, vacation, mountain, adventure, river",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/07/12/363550_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/07/12/363550_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056030+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -24855,6 +25275,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:6998",
+      "source": "pixabay",
+      "source_id": "6998",
+      "title": "waterfall, iceland, water, landscape, nature, icelandic, travel, flow",
+      "description": "",
+      "creator": "Garyuk31",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-6998/",
+      "sourceUrl": "https://pixabay.com/videos/id-6998/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065575+00:00",
+      "files": [
+        {
+          "name": "waterfall, iceland, water, landscape, nature, icelandic, travel, flow",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/01/02/6998-197914451_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/01/02/6998-197914451_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056039+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:228847",
       "source": "pixabay",
       "source_id": "228847",
@@ -24996,6 +25444,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:199294",
+      "source": "pixabay",
+      "source_id": "199294",
+      "title": "wetland, marsh, heathland, forest, drone, aerial, autumn, landscape, water, reflection, pine, birch, tree, nature, overcast, tranquil, floodplain, moorland, flyover, nature reserve",
+      "description": "",
+      "creator": "eamonq",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-199294/",
+      "sourceUrl": "https://pixabay.com/videos/id-199294/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:17.065629+00:00",
+      "files": [
+        {
+          "name": "wetland, marsh, heathland, forest, drone, aerial, autumn, landscape, water, reflection, pine, birch, tree, nature, overcast, tranquil, floodplain, moorland, flyover, nature reserve",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/02/04/199294-909903183_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/02/04/199294-909903183_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056064+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Whistle_Stop",
       "title": "Whistle Stop",
       "description": "When beautiful Mary (Ava Gardner) returns home to her \"whistle stop\" home town, long-standing feelings of animosity between two of her old boyfriends leads to robbery and murder.",
@@ -25090,6 +25566,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2025/03/16/265271_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483978+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:127475",
+      "source": "pixabay",
+      "source_id": "127475",
+      "title": "wildlife, wild animals, african animals, animals",
+      "description": "",
+      "creator": "Eaktas06",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-127475/",
+      "sourceUrl": "https://pixabay.com/videos/id-127475/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823227+00:00",
+      "files": [
+        {
+          "name": "wildlife, wild animals, african animals, animals",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/08/10/127475-743515470_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/08/10/127475-743515470_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056189+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -25275,6 +25779,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2023/01/30/148597-794221559_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483344+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:397",
+      "source": "pixabay",
+      "source_id": "397",
+      "title": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+      "description": "",
+      "creator": "FlickrVideos",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-397/",
+      "sourceUrl": "https://pixabay.com/videos/id-397/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:18.823318+00:00",
+      "files": [
+        {
+          "name": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056216+00:00",
       "moderationPolicy": "paused"
     },
     {

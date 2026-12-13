@@ -1,8 +1,8 @@
 {
   "category": "series",
   "title": "Séries",
-  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
-  "count": 470,
+  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
+  "count": 471,
   "items": [
     {
       "identifier": "cvvo8T7hAc31jvkxuVHPZMz26JKKOu",
@@ -17311,6 +17311,74 @@
       "playbackUrl": "https://archive.org/download/TheMetryWrecks-AlienLoveSmugglersFromOuterSpace/TheMetryWrecks-AlienLoveSmugglersFromOuterspace2008_512kb.mp4",
       "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/us/",
       "validatedAt": "2026-10-20T16:22:01.241546+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "the-munsters-today-season-1-3-complete",
+      "title": "The Munsters Today Season 1-3 (complete)",
+      "description": "<b>The Munsters today  </b><div><u>Plot</u></div><div><div><div>The series concerns the day-to-day life of a family of benign monsters, with married couple Herman Munster and vampire Lily Munster. Lily's Father Grandpa, who is also a vampire, lives with the family. Herman and Lily have a son named Eddie, who is a werewolf, and their niece, Marilyn, whom the family deems as strange, but is the only “normal” member of the family, also lives with them.</div><div><br /></div><div>This sequel series starts with Grandpa creating \"Sleeping Chambers,\" coffins which make the user fall asleep for a selected amount of time, and insisting the entire family try them out. After Grandpa sets the dial for 30 minutes and shuts the door, a flash of light and a falling beam change the dial to \"Forever.\" 22 years later, a man named Mr. Prescott and his assistant explore the Munsters' house with plans to turn it into a parking lot when they unknowingly awaken the Munsters from their Sleeping Chambers. Finding themselves in the 1980s, the Munsters work to adjust themselves to the current time period.</div></div><div><br /></div><div><br /></div><div>The Munsters today  is an American sitcom and a revival of the original 1964–66 sitcom The Munsters that aired in syndication from October 8, 1988, to June 8, 1991.</div><div><br /></div><div>Casts</div><div><br /></div><div><div>John Schuck as Herman Munster</div><div>Lee Meriwether as Lily Munster</div><div>Jason Marsden as Edward \"Eddie\" Wolfgang Munster</div><div>Hilary Van Dyke as Marilyn Munster</div><div>Howard Morton as \"Grandpa\" Vladimir Dracula</div></div></div>",
+      "year": "1988",
+      "creator": "MCA TV",
+      "subject": "1980s, remake, sitcom, the munsters, obscure, 80's, obscure, 1990, tv series",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/the-munsters-today-season-1-3-complete",
+      "thumbnail": "https://archive.org/services/img/the-munsters-today-season-1-3-complete",
+      "category": "series",
+      "files": [
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E08 - Kiss, Kiss.ia.mp4",
+          "format": "h.264 IA",
+          "size": 148931938,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E08%20-%20Kiss%2C%20Kiss.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E08 - Kiss, Kiss.mp4",
+          "format": "MPEG4",
+          "size": 148931938,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E08%20-%20Kiss%2C%20Kiss.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E06 - Makin' Waves.ia.mp4",
+          "format": "h.264 IA",
+          "size": 147344996,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E06%20-%20Makin%27%20Waves.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E06 - Makin' Waves.mp4",
+          "format": "MPEG4",
+          "size": 147344996,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E06%20-%20Makin%27%20Waves.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E15 - Lotsa Luck.ia.mp4",
+          "format": "h.264 IA",
+          "size": 145852223,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E15%20-%20Lotsa%20Luck.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E15 - Lotsa Luck.mp4",
+          "format": "MPEG4",
+          "size": 145852223,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E15%20-%20Lotsa%20Luck.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E17 - Beating of Your Heart.ia.mp4",
+          "format": "h.264 IA",
+          "size": 142304958,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E17%20-%20Beating%20of%20Your%20Heart.ia.mp4"
+        },
+        {
+          "name": "The Munsters Today (1987) S01-S03 Complete/The Munsters Today - S03E17 - Beating of Your Heart.mp4",
+          "format": "MPEG4",
+          "size": 142304958,
+          "url": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E17%20-%20Beating%20of%20Your%20Heart.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/the-munsters-today-season-1-3-complete/The%20Munsters%20Today%20%281987%29%20S01-S03%20Complete/The%20Munsters%20Today%20-%20S03E08%20-%20Kiss%2C%20Kiss.ia.mp4",
+      "validatedAt": "2026-12-13T21:41:31.724479+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

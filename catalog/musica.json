@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
-  "count": 461,
+  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
+  "count": 465,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -1785,6 +1785,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:39:51.608243+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:202004",
+      "source": "pixabay",
+      "source_id": "202004",
+      "title": "ai generated, restaurant, cafe, jazz, music, rain",
+      "description": "",
+      "creator": "BackgroundsCHAIR",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-202004/",
+      "sourceUrl": "https://pixabay.com/videos/id-202004/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.934539+00:00",
+      "files": [
+        {
+          "name": "ai generated, restaurant, cafe, jazz, music, rain",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/02/26/202004-916894674_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/02/26/202004-916894674_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056364+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -11833,6 +11861,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "OldTimeMusicalsPart8Of8",
+      "title": "Old Time Musicals Part 8 Of 8",
+      "description": "<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">1.Raindrops Keep Fallin</span><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">'  on My Head - Butch\nCassidy and the Sundance Kid 1969 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">2.Shall We Dance - The King and I 1956\n</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">3.Sixteen Going on Seventeen - The\nSound of Music 1965</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">4.They Say It's Wonderful - Annie get\nyour gun 1950<b></b></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">5.I'd Do Anything – Oliver! 1968 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">6.Ol’ Man River - Show Boat 1936</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">7.As Time Goes By - Casablanca 1943 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">8.Big Spender - Sweet Charity 1969</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">9.Blue Skies - The Jazz singer 1927 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">10. I Only Have Eyes For You - Tea for\ntwo 1950 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">11.Sisters - White Christmas 1954</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">12.Don't Rain On My Parade - Funny\nGirl 1968 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">13.<span>Supercalifragilisticexpialidocious</span>-\nMary Poppins 1964 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">14.By the Light of the Silvery Moon\n1953 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">15.You'll Never Walk Alone - Carousel\n1956 <a rel=\"ugc nofollow\"></a></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">16.Climb Every Mountain - The Sound of\nMusic 1965</span></p><p></p>",
+      "year": "2014",
+      "creator": "Frank Baverstock",
+      "subject": "Old Time Music;  Music;  Musicals; 1920's; 1930's; 1940's; 1950's; 1960's; Compilation;  Raindrops Keep Fallin'  On My Head; Butch Cassidy And The Sundance Kid; Shall We Dance;  The King And I; Sixteen Going On Seventeen; The Sound Of Music; They Say It's Wonderful;  Annie Get Your Gun; I'd Do Anything;  Oliver!; Ol' Man River;  Show Boat; As Time Goes By; Casablanca; Big Spender;  Sweet Charity; Blue Skies; The Jazz Singer; I Only Have Eyes For You; Tea For Two; Sisters;  White Christmas; Don't Rain On My Parade; Funny Girl; Supercalifragilisticexpialidocious; Mary Poppins; By The Light Of The Silvery Moon; You'll Never Walk Alone; Carousel; Climb Every Mountain; The Sound Of Music",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/OldTimeMusicalsPart8Of8",
+      "thumbnail": "https://archive.org/services/img/OldTimeMusicalsPart8Of8",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Old Time Musicals Part 8 Of 8.mp4",
+          "format": "MPEG4",
+          "size": 436636528,
+          "url": "https://archive.org/download/OldTimeMusicalsPart8Of8/Old%20Time%20Musicals%20Part%208%20Of%208.mp4"
+        },
+        {
+          "name": "Old Time Musicals Part 8 Of 8.ogv",
+          "format": "Ogg Video",
+          "size": 230452972,
+          "url": "https://archive.org/download/OldTimeMusicalsPart8Of8/Old%20Time%20Musicals%20Part%208%20Of%208.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/OldTimeMusicalsPart8Of8/Old%20Time%20Musicals%20Part%208%20Of%208.mp4",
+      "validatedAt": "2026-12-13T21:44:09.053917+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "olivia-lmcconcerto",
       "title": "Olivia Ajero First Piano Concerto Performance",
       "description": "13-year-old Olivia Ajero performing the third movement of the Mozart Piano Concerto No. 20 in D Minor, K. 466 with the Luzerne Music Center Junior Orchestra conducted by Eliezer Gutman. Olivia earned the opportunity to perform by being one of the winners of Luzerne's 2022 Concerto Competition.",
@@ -13729,6 +13789,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:37:46.721822+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:175887",
+      "source": "pixabay",
+      "source_id": "175887",
+      "title": "sheet music, musical notation, music score, melody, music theory, music composition, musical note, treble clef, bass clef, musical staff, flat accidental, rhythm, harmony, written music, music manuscript, music arrangement, note value, musical symbol, scrolling score, music education",
+      "description": "",
+      "creator": "Nova2000",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-175887/",
+      "sourceUrl": "https://pixabay.com/videos/id-175887/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.934401+00:00",
+      "files": [
+        {
+          "name": "sheet music, musical notation, music score, melody, music theory, music composition, musical note, treble clef, bass clef, musical staff, flat accidental, rhythm, harmony, written music, music manuscript, music arrangement, note value, musi",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/08/13/175887-854230234_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/08/13/175887-854230234_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056340+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -18177,6 +18265,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:38:46.639642+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:65390",
+      "source": "pixabay",
+      "source_id": "65390",
+      "title": "vinyl record, turntable, record player, spinning, rotation, music, analog, audio, groove, record label, spindle, close-up, retro, vintage, nostalgia, playback, disc, warm light, blue, record platter",
+      "description": "",
+      "creator": "Matthias_Groeneveld",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-65390/",
+      "sourceUrl": "https://pixabay.com/videos/id-65390/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:19.934453+00:00",
+      "files": [
+        {
+          "name": "vinyl record, turntable, record player, spinning, rotation, music, analog, audio, groove, record label, spindle, close-up, retro, vintage, nostalgia, playback, disc, warm light, blue, record platter",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056351+00:00",
       "moderationPolicy": "paused"
     },
     {

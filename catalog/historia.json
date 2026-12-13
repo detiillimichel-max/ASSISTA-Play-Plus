@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-12T22:18:34.751812+00:00",
-  "count": 430,
+  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
+  "count": 445,
   "items": [
     {
       "identifier": "xd-38664-storyof-civilization-the-oceans-vwr",
@@ -594,6 +594,34 @@
       "playbackUrl": "https://archive.org/download/TGSNTtvPart01/TGSNTtvPart01.mp4",
       "validatedAt": "2026-10-20T16:30:54.879764+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:29722",
+      "source": "pixabay",
+      "source_id": "29722",
+      "title": "Africa, map, antique, vintage, cartography, geography, continent, atlas, paper, print, South Atlantic, ocean, country, border, label, close-up, sepia, warm-light, history, exploration",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-29722/",
+      "sourceUrl": "https://pixabay.com/videos/id-29722/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559685+00:00",
+      "files": [
+        {
+          "name": "Africa, map, antique, vintage, cartography, geography, continent, atlas, paper, print, South Atlantic, ocean, country, border, label, close-up, sepia, warm-light, history, exploration",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056417+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -1937,6 +1965,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:207982",
+      "source": "pixabay",
+      "source_id": "207982",
+      "title": "antique book, old book, page, paper, leather, hand, opening, page turning, bookbinding, manuscript, literature, vintage, wooden table, close-up, reading, history, hardcover, warm light, brown, archive",
+      "description": "",
+      "creator": "TungArt7",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-207982/",
+      "sourceUrl": "https://pixabay.com/videos/id-207982/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559527+00:00",
+      "files": [
+        {
+          "name": "antique book, old book, page, paper, leather, hand, opening, page turning, bookbinding, manuscript, literature, vintage, wooden table, close-up, reading, history, hardcover, warm light, brown, archive",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/04/14/207982_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056371+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "aoe2civilizationoverviews",
       "title": "AoE2 Civilization Overviews",
       "description": "<span style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Link to YouTube playlist: </span><a href=\"https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V\" rel=\"ugc nofollow\">https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V</a><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><br /><div><div><span style=\"font-family:Roboto, arial, sans-serif;font-size:16px;\">Videos created by Spirit Of The Law. </span><font color=\"#333333\" face=\"Roboto, arial, sans-serif\"><span style=\"font-size:16px;\">Rights to the gameplay footage belongs to Microsoft Studios.</span></font></div></div></div>",
@@ -2813,6 +2869,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:3648",
+      "source": "pixabay",
+      "source_id": "3648",
+      "title": "cemetery, graveyard, gravestone, tombstone, headstone, grave, memorial, monument, cross, Christianity, burial, remembrance, history, weathered, stone, landscape, grass, tree, overcast, outdoors",
+      "description": "",
+      "creator": "chrisjmit",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-3648/",
+      "sourceUrl": "https://pixabay.com/videos/id-3648/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559708+00:00",
+      "files": [
+        {
+          "name": "cemetery, graveyard, gravestone, tombstone, headstone, grave, memorial, monument, cross, Christianity, burial, remembrance, history, weathered, stone, landscape, grass, tree, overcast, outdoors",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/06/28/3648-173062422_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/06/28/3648-173062422_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056433+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "centurions-of-imperial-rome",
       "title": "Centurions of Imperial Rome",
       "description": "Centurions of Imperial Rome",
@@ -3016,6 +3100,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2024/04/30/210104_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484400+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:46349",
+      "source": "pixabay",
+      "source_id": "46349",
+      "title": "church, stone, castle, wall, carving, religion, ancient, tomb, archaeology, ruin, europe, medieval, cathedral, knight, history, relic, templar, germany, travel, tourism",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-46349/",
+      "sourceUrl": "https://pixabay.com/videos/id-46349/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559660+00:00",
+      "files": [
+        {
+          "name": "church, stone, castle, wall, carving, religion, ancient, tomb, archaeology, ruin, europe, medieval, cathedral, knight, history, relic, templar, germany, travel, tourism",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/08/04/46349-447447979_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/08/04/46349-447447979_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056401+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -5879,6 +5991,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:267748",
+      "source": "pixabay",
+      "source_id": "267748",
+      "title": "Great Wall, China, landmark, ancient, stone wall, mountain, mountain range, aerial, drone, landscape, fortification, watchtower, rampart, architecture, travel, tourism, history, golden hour, sunset, forest, winding, stairway",
+      "description": "",
+      "creator": "TungArt7",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-267748/",
+      "sourceUrl": "https://pixabay.com/videos/id-267748/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559732+00:00",
+      "files": [
+        {
+          "name": "Great Wall, China, landmark, ancient, stone wall, mountain, mountain range, aerial, drone, landscape, fortification, watchtower, rampart, architecture, travel, tourism, history, golden hour, sunset, forest, winding, stairway",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2025/03/26/267748_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2025/03/26/267748_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056442+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "greecethegoldenage_201511",
       "title": "Greece the Golden Age (1962)",
       "description": "Greece the Golden Age (1962)\n\nStudies the growth of the fetus, from implantation to early overall development and through the development of fetal organ systems. Covers stages of growth through each month of pregnancy and discusses maternal subjective signs of fetal development. From the Nine to Get Ready series.",
@@ -7631,6 +7771,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:370145",
+      "source": "pixabay",
+      "source_id": "370145",
+      "title": "kelso, outdoor, travel, landscape, church, abbey, architecture, history, monastery, building, gothic, old, religion, historical, stone, scotland",
+      "description": "",
+      "creator": "Jacko-007",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-370145/",
+      "sourceUrl": "https://pixabay.com/videos/id-370145/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559781+00:00",
+      "files": [
+        {
+          "name": "kelso, outdoor, travel, landscape, church, abbey, architecture, history, monastery, building, gothic, old, religion, historical, stone, scotland",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/08/12/370145_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/08/12/370145_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056473+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pexels:17843645",
       "source": "pexels",
       "source_id": "17843645",
@@ -7656,6 +7824,34 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/17843645/17843645-hd_1280_720_60fps.mp4",
       "validatedAt": "2026-10-21T19:48:33.483028+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41537386",
+      "source": "pexels",
+      "source_id": "41537386",
+      "title": "Kenan Turguç — vídeo 41537386",
+      "description": "",
+      "creator": "Kenan Turguç",
+      "category": "historia",
+      "thumbnail": "https://images.pexels.com/videos/41537386/pexels-photo-41537386.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+      "detailsUrl": "https://www.pexels.com/video/aerial-view-of-medieval-stone-tower-41537386/",
+      "sourceUrl": "https://www.pexels.com/video/aerial-view-of-medieval-stone-tower-41537386/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:15.499484+00:00",
+      "files": [
+        {
+          "name": "Kenan Turguç — vídeo 41537386",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41537386/17812522_720_1280_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41537386/17812522_720_1280_30fps.mp4",
+      "validatedAt": "2026-12-13T21:47:22.055952+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -8621,6 +8817,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:122329",
+      "source": "pixabay",
+      "source_id": "122329",
+      "title": "maya, mexico, culture, aztecs, antique, civilized adj, civilization, pyramid, ancient, centuries old, mexicans, mexican, ethnic, narrative, story, historical science, history, course, religion",
+      "description": "",
+      "creator": "schamane27",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-122329/",
+      "sourceUrl": "https://pixabay.com/videos/id-122329/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559673+00:00",
+      "files": [
+        {
+          "name": "maya, mexico, culture, aztecs, antique, civilized adj, civilization, pyramid, ancient, centuries old, mexicans, mexican, ethnic, narrative, story, historical science, history, course, religion",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/06/28/122329-725513211_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/06/28/122329-725513211_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056409+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "medievalsocietythevillagers",
       "title": "Medieval Society: The Villagers",
       "description": "<div>Depicts life in the Middle Ages, showing medieval villagers, including a reeve and a serf, explaining something of their life and work</div><div><br /></div><div>This film isn't in the public domain. The copyright is owned by Phoenix Learning Group, Inc. For information on using footage of this film for your project, email us at footage@avgeeks.com<br /></div>",
@@ -8678,6 +8902,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2020/10/30/53835-475881681_large.mp4",
       "validatedAt": "2026-12-03T07:31:12.054962+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:117345",
+      "source": "pixabay",
+      "source_id": "117345",
+      "title": "medieval, man, cartoon, 3D animation, tooth, molar, smile, dental care, oral health, dentist, medieval history, history, Europe, peeking, character, blue background, white background, tooth model, dental hygiene, comedy",
+      "description": "",
+      "creator": "julientromeur",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-117345/",
+      "sourceUrl": "https://pixabay.com/videos/id-117345/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559648+00:00",
+      "files": [
+        {
+          "name": "medieval, man, cartoon, 3D animation, tooth, molar, smile, dental care, oral health, dentist, medieval history, history, Europe, peeking, character, blue background, white background, tooth model, dental hygiene, comedy",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/05/18/117345-711467313_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/05/18/117345-711467313_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056393+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -9163,6 +9415,90 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:378721",
+      "source": "pixabay",
+      "source_id": "378721",
+      "title": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+      "description": "",
+      "creator": "D-GM",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-378721/",
+      "sourceUrl": "https://pixabay.com/videos/id-378721/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559745+00:00",
+      "files": [
+        {
+          "name": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/09/25/378721_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/09/25/378721_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056450+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:378720",
+      "source": "pixabay",
+      "source_id": "378720",
+      "title": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+      "description": "",
+      "creator": "D-GM",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-378720/",
+      "sourceUrl": "https://pixabay.com/videos/id-378720/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559757+00:00",
+      "files": [
+        {
+          "name": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/09/25/378720_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/09/25/378720_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056458+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:378718",
+      "source": "pixabay",
+      "source_id": "378718",
+      "title": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+      "description": "",
+      "creator": "D-GM",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-378718/",
+      "sourceUrl": "https://pixabay.com/videos/id-378718/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559793+00:00",
+      "files": [
+        {
+          "name": "nature, history, heritage, kanchanaburi, thailand, trees, tropical, kwai, forest, river, peace, architecture, monastery, bridge, ww2, war, railway, railroad, train, rails",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/09/25/378718_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/09/25/378718_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056481+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "newtechnologywhoseprogress",
       "title": "New Technology: Whose Progress?",
       "description": "\"Completed with the assistance of British Film Institute.\", Alternate title: New technology: whose progress?, Examines the impact of new computer technology - the chip and the microcomputer - on business and industry. Presents the conflicting views of management and workers on the advantages to be derived from the new technology and suggests that management benefits more through increased control over production and reduced labour costs. Includes footage of the promotional advertisements used by companies that supply and use the equipment, General",
@@ -9192,6 +9528,34 @@
       "playbackUrl": "https://archive.org/download/newtechnologywhoseprogress/newtechnologywhoseprogress.mp4",
       "validatedAt": "2026-10-20T16:31:56.188030+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:5398",
+      "source": "pixabay",
+      "source_id": "5398",
+      "title": "newspaper, article, headline, journalism, press, media, news, information, publication, print, text, typography, archive, collage, montage, animation, scrolling, black-and-white, blue, history, photograph, blur",
+      "description": "",
+      "creator": "tommyvideo",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-5398/",
+      "sourceUrl": "https://pixabay.com/videos/id-5398/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559697+00:00",
+      "files": [
+        {
+          "name": "newspaper, article, headline, journalism, press, media, news, information, publication, print, text, typography, archive, collage, montage, animation, scrolling, black-and-white, blue, history, photograph, blur",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/09/21/5398-183786939_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/09/21/5398-183786939_medium.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056425+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -10576,6 +10940,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:1565",
+      "source": "pixabay",
+      "source_id": "1565",
+      "title": "pyramid, Egypt, Giza, Cairo, ancient, landmark, architecture, monument, stone, desert, sunlight, shadow, lighting, sky, blue, time-lapse, animation, 3D-render, history, travel, silhouette",
+      "description": "",
+      "creator": "Peggy_Marco",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1565/",
+      "sourceUrl": "https://pixabay.com/videos/id-1565/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559769+00:00",
+      "files": [
+        {
+          "name": "pyramid, Egypt, Giza, Cairo, ancient, landmark, architecture, monument, stone, desert, sunlight, shadow, lighting, sky, blue, time-lapse, animation, 3D-render, history, travel, silhouette",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/12/04/1565-148219771_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/12/04/1565-148219771_medium.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056465+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-Zz-nEyo4ZN8",
       "title": "Red Ice Radio - Troy McLachlan - Hour 1 - The Saturn Death Cult: The Illuminated Ones",
       "description": "A British national brought up in New Zealand, Troy McLachlan earned a bachelor's degree in Asian and American politics before embarking on an advertising and television/film industry career. Inspired by the cosmology of the Electric Universe hypotheses and its ability to provide rational and natural explanations for the mythological record, Troy recognized that the god Saturn plays an important role in some of the world's more deviant esoteric traditions. He wrote the website and kindle-book \"The Saturn Death Cult\" as an attempt to forge a link between the implications of \"Saturn Theory\" and its detrimental effect on the beliefs of certain Saturnian-based occult groups and agendas. In the first hour, Troy summarizes his Saturn Death Cult theory and then discusses the \"illuminated ones,\" including their use of symbolism and the alchemical motives behind it. We'll discuss world government, wealth, collectivism and the rule of law. In hour two, Troy explains how the illuminated ones use archetypes to propagate their agenda. He'll talk about the German composer Richard Wagner, who Nietzsche accused of being a change agent. He'll also talk about Stanley Kubrick's use of Saturn symbolism. Later, we cover UFOs, breakaway civilization, Nazis and the agenda of the Saturn Death Cult. At the end, we touch upon the problem with democracy, the EU, collectivism and law.\n\nhttp://saturndeathcult.com/ <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=Zz-nEyo4ZN8\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=Zz-nEyo4ZN8</a><br />Uploader: <a href=\"http://www.youtube.com/user/RedIceRadio\" rel=\"ugc nofollow\">Red Ice TV</a>",
@@ -10777,6 +11169,34 @@
       "playbackUrl": "https://archive.org/download/romers-egypt-1-of-3/Romer%27s%20Egypt%201%20of%203.mp4",
       "validatedAt": "2026-10-22T11:57:10.858992+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:32248",
+      "source": "pixabay",
+      "source_id": "32248",
+      "title": "ruins, old, roman, europe, stone, bricks, ancient, abandoned, building, castle, architecture, history, wall",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-32248/",
+      "sourceUrl": "https://pixabay.com/videos/id-32248/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-13T21:44:20.559635+00:00",
+      "files": [
+        {
+          "name": "ruins, old, roman, europe, stone, bricks, ancient, abandoned, building, castle, architecture, history, wall",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/02/11/32248-390923737_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/02/11/32248-390923737_large.mp4",
+      "validatedAt": "2026-12-13T21:47:22.056385+00:00",
       "moderationPolicy": "paused"
     },
     {
