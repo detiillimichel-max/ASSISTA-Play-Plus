@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
-  "count": 696,
+  "updatedAt": "2026-12-15T01:54:18.117783+00:00",
+  "count": 697,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -1672,6 +1672,39 @@
       "playbackUrl": "https://archive.org/download/barefoot_boy_1938/barefoot_boy.mp4",
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:17:24.489240+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "in-shot-20230820-121521488_202404",
+      "title": "Barney's Great Adventure The Movie VHS 1998 (Disney Version)",
+      "description": "In 1998",
+      "year": "1998",
+      "creator": "Walt Disney Home Video",
+      "subject": "Barney's Great Adventure Lyrick Studios",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/in-shot-20230820-121521488_202404",
+      "thumbnail": "https://archive.org/services/img/in-shot-20230820-121521488_202404",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "InShot_20230820_121521488.ia.mp4",
+          "format": "h.264 IA",
+          "size": 1180996210,
+          "url": "https://archive.org/download/in-shot-20230820-121521488_202404/InShot_20230820_121521488.ia.mp4"
+        },
+        {
+          "name": "InShot_20230820_121521488.mp4",
+          "format": "MPEG4",
+          "size": 1180996210,
+          "url": "https://archive.org/download/in-shot-20230820-121521488_202404/InShot_20230820_121521488.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/in-shot-20230820-121521488_202404/InShot_20230820_121521488.ia.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-15T01:49:25.357225+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

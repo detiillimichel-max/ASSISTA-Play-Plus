@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-13T21:47:22.060566+00:00",
+  "updatedAt": "2026-12-15T01:54:18.117783+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 114,
-  "multiSourceAcceptedThisRun": 60,
+  "metadataChecksThisRun": 111,
+  "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 4
+      "requestErrors": 2
     },
     "prelinger": {
       "requests": 1,
@@ -191,20 +191,14 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 1,
-      "cacheMisses": 249,
+      "cacheHits": 227,
+      "cacheMisses": 23,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
-        "pexels": 8,
-        "pixabay": 8,
-        "nasa": 134,
-        "wikimedia_commons": 7,
-        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 5,
-        "internet_archive": 1
+        "library_of_congress": 4
       },
       "apiBudgets": {
         "pexels": 60,
@@ -305,19 +299,11 @@
         "library_of_congress": [
           {
             "type": "request",
-            "error": "HTTP Error 503: Service Unavailable"
+            "error": "The read operation timed out"
           },
           {
             "type": "request",
-            "error": "HTTP Error 503: Service Unavailable"
-          },
-          {
-            "type": "request",
-            "error": "HTTP Error 503: Service Unavailable"
-          },
-          {
-            "type": "request",
-            "error": "HTTP Error 503: Service Unavailable"
+            "error": "The read operation timed out"
           }
         ]
       }
@@ -327,7 +313,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3947,
+  "count": 3948,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -83539,6 +83525,39 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "in-shot-20230820-121521488_202404",
+      "title": "Barney's Great Adventure The Movie VHS 1998 (Disney Version)",
+      "description": "In 1998",
+      "year": "1998",
+      "creator": "Walt Disney Home Video",
+      "subject": "Barney's Great Adventure Lyrick Studios",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/in-shot-20230820-121521488_202404",
+      "thumbnail": "https://archive.org/services/img/in-shot-20230820-121521488_202404",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "InShot_20230820_121521488.ia.mp4",
+          "format": "h.264 IA",
+          "size": 1180996210,
+          "url": "https://archive.org/download/in-shot-20230820-121521488_202404/InShot_20230820_121521488.ia.mp4"
+        },
+        {
+          "name": "InShot_20230820_121521488.mp4",
+          "format": "MPEG4",
+          "size": 1180996210,
+          "url": "https://archive.org/download/in-shot-20230820-121521488_202404/InShot_20230820_121521488.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/in-shot-20230820-121521488_202404/InShot_20230820_121521488.ia.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-15T01:49:25.357225+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "batteriesnotincluded_2009",
       "title": "Batteries not Included \"a Collection of Vintage Toy Commercials",
       "description": "Batteries Not Included is a film that I put together early this year, after I made the film I did not know what to do with it because it is so much different than the Experimental art films that I am most known for doing. I decided to release this film on the internet and I thought the best place to do this would be right here on the Internet Archives. About the Film: Almost as long as I have been a filmmaker I have also been a film collector. I have for many years wanted to assemble a collection of vintage toy commercials into a flowing little feature length film, that feature all of these wonderful toys from 1950's 1960's and 1970's all of the major toy companies are represented in this film. Matel, Ideal, Hasbro, Marx, Aurora and many many others. So strap your self in and take a trip back through your childhood and you may discover a commercial for a toy that had a kid and my hope is that it will spark pleasant memory's from those days. Enjoy and Best Regards Jon Behrens",
@@ -165830,7 +165849,7 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 696,
+      "count": 697,
       "path": "catalog/filmes.json"
     },
     {
