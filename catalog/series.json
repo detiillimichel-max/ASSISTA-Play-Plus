@@ -1,8 +1,8 @@
 {
   "category": "series",
   "title": "Séries",
-  "updatedAt": "2026-12-15T01:54:18.117783+00:00",
-  "count": 471,
+  "updatedAt": "2026-12-16T02:35:40.297722+00:00",
+  "count": 472,
   "items": [
     {
       "identifier": "cvvo8T7hAc31jvkxuVHPZMz26JKKOu",
@@ -6071,6 +6071,74 @@
       ],
       "playbackUrl": "https://archive.org/download/HaveITol1958/HaveITol1958_edit.mp4",
       "validatedAt": "2026-10-16T11:38:46.442953+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "hawaiian-heat-complete-series",
+      "title": "Hawaiian Heat (1984) - Complete Series",
+      "description": "<span class=\"sc-f32a8e1e-2 AYGYy\"><span lang=\"en-us\" class=\"duration-200\" xml:lang=\"en-us\"><span>After leaving their jobs in Chicago, two former police officers relocate to Hawaii for new positions with the Honolulu Police Department.</span></span></span>",
+      "year": "1984",
+      "creator": "",
+      "subject": "80s, action series, Robert Ginty, Jeff McCracken, Tracy Scoggins, Branscombe Richmond, Mako, Cindy Morgan, Charles Rocket, Kimberlin Brown, Shelley Winters, David Hemmings, Donna Dixon",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/hawaiian-heat-complete-series",
+      "thumbnail": "https://archive.org/services/img/hawaiian-heat-complete-series",
+      "category": "series",
+      "files": [
+        {
+          "name": "00 Pilot.mp4",
+          "format": "h.264",
+          "size": 560754000,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/00%20Pilot.mp4"
+        },
+        {
+          "name": "08 Old Dues.mp4",
+          "format": "h.264",
+          "size": 295022953,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/08%20Old%20Dues.mp4"
+        },
+        {
+          "name": "01 Ice Cream Men.mp4",
+          "format": "h.264",
+          "size": 285141552,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/01%20Ice%20Cream%20Men.mp4"
+        },
+        {
+          "name": "10 Picture Imperfect.mp4",
+          "format": "h.264",
+          "size": 281318189,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/10%20Picture%20Imperfect.mp4"
+        },
+        {
+          "name": "07 Ancient Fires.mp4",
+          "format": "h.264",
+          "size": 280848859,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/07%20Ancient%20Fires.mp4"
+        },
+        {
+          "name": "06 Yankees vs the Cubs.mp4",
+          "format": "h.264",
+          "size": 280683975,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/06%20Yankees%20vs%20the%20Cubs.mp4"
+        },
+        {
+          "name": "09 Andy's Mom.mp4",
+          "format": "h.264",
+          "size": 277480632,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/09%20Andy%27s%20Mom.mp4"
+        },
+        {
+          "name": "05 Missing In Hawaii.mp4",
+          "format": "h.264",
+          "size": 277038197,
+          "url": "https://archive.org/download/hawaiian-heat-complete-series/05%20Missing%20In%20Hawaii.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/hawaiian-heat-complete-series/00%20Pilot.mp4",
+      "validatedAt": "2026-12-16T02:26:59.663607+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
