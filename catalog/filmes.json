@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-16T02:35:40.297722+00:00",
-  "count": 697,
+  "updatedAt": "2026-12-16T17:20:29.964895+00:00",
+  "count": 698,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -7821,6 +7821,56 @@
       ],
       "playbackUrl": "https://archive.org/download/flash_gordon_ep1/flash_gordon_chapter_01_512kb.mp4",
       "validatedAt": "2026-10-20T16:17:48.602135+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "flash_gordon10",
+      "title": "Flash Gordon Conquers the Universe: Chapter 10",
+      "description": "Flash, Dale, and Zarkov return to Planet Mongo to find an antidote for the Purple Death.",
+      "year": "1940",
+      "creator": "",
+      "subject": "Action;Adventure;Sci-Fi;Serial;Flash Gordon",
+      "collection": "short_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/flash_gordon10",
+      "thumbnail": "https://archive.org/services/img/flash_gordon10",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "flash_gordon_ep10_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 75892929,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_512kb.mp4"
+        },
+        {
+          "name": "flash_gordon_ep10_256kb.mp4",
+          "format": "256Kb MPEG4",
+          "size": 36105978,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_256kb.mp4"
+        },
+        {
+          "name": "flash_gordon_ep10_64kb.mp4",
+          "format": "64Kb MPEG4",
+          "size": 13304826,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_64kb.mp4"
+        },
+        {
+          "name": "flash_gordon_ep10.mpeg",
+          "format": "MPEG2",
+          "size": 691974148,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10.mpeg"
+        },
+        {
+          "name": "flash_gordon_ep10.ogv",
+          "format": "Ogg Video",
+          "size": 73881116,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_512kb.mp4",
+      "validatedAt": "2026-12-16T17:16:53.943076+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

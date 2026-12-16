@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-16T02:35:40.297722+00:00",
+  "updatedAt": "2026-12-16T17:20:29.964895+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
   "metadataChecksThisRun": 112,
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 4
+      "requestErrors": 3
     },
     "prelinger": {
       "requests": 1,
@@ -308,10 +308,6 @@
           {
             "type": "request",
             "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
           }
         ]
       }
@@ -321,7 +317,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3949,
+  "count": 3950,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -32605,6 +32601,45 @@
       "playbackUrl": "https://archive.org/download/SteptoeAndSon1x03/Steptoe%20And%20Son_%20S1E3%20-%20The%20Economist.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:39:23.651847+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "SteptoeAndSon1x04",
+      "title": "Steptoe and Son - 1x04 - The Diploma",
+      "description": "Harold decides to get out of the rag and bone trade, and get a diploma \nin TV repair, only for Albert to prove that he knows more about it than \nHarold. <br />",
+      "year": "1962",
+      "creator": "BBC",
+      "subject": "classic tv, british, 1960s, bbc, funny, hilrious, sitcom, steptoe and son, steptoe, sanford and son, humour, humor",
+      "collection": "classic_tv_1960s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x04",
+      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x04",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Steptoe And Son_ S1E4 - The Diploma.mp4",
+          "format": "h.264",
+          "size": 177461835,
+          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4"
+        },
+        {
+          "name": "Steptoe And Son_ S1E4 - The Diploma.ogv",
+          "format": "Ogg Video",
+          "size": 127249780,
+          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.ogv"
+        },
+        {
+          "name": "Steptoe And Son_ S1E4 - The Diploma.avi",
+          "format": "Cinepack",
+          "size": 105498350,
+          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.avi"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-10-21T19:39:23.377411+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -89678,6 +89713,56 @@
       ],
       "playbackUrl": "https://archive.org/download/flash_gordon_ep1/flash_gordon_chapter_01_512kb.mp4",
       "validatedAt": "2026-10-20T16:17:48.602135+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "flash_gordon10",
+      "title": "Flash Gordon Conquers the Universe: Chapter 10",
+      "description": "Flash, Dale, and Zarkov return to Planet Mongo to find an antidote for the Purple Death.",
+      "year": "1940",
+      "creator": "",
+      "subject": "Action;Adventure;Sci-Fi;Serial;Flash Gordon",
+      "collection": "short_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/flash_gordon10",
+      "thumbnail": "https://archive.org/services/img/flash_gordon10",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "flash_gordon_ep10_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 75892929,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_512kb.mp4"
+        },
+        {
+          "name": "flash_gordon_ep10_256kb.mp4",
+          "format": "256Kb MPEG4",
+          "size": 36105978,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_256kb.mp4"
+        },
+        {
+          "name": "flash_gordon_ep10_64kb.mp4",
+          "format": "64Kb MPEG4",
+          "size": 13304826,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_64kb.mp4"
+        },
+        {
+          "name": "flash_gordon_ep10.mpeg",
+          "format": "MPEG2",
+          "size": 691974148,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10.mpeg"
+        },
+        {
+          "name": "flash_gordon_ep10.ogv",
+          "format": "Ogg Video",
+          "size": 73881116,
+          "url": "https://archive.org/download/flash_gordon10/flash_gordon_ep10.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/flash_gordon10/flash_gordon_ep10_512kb.mp4",
+      "validatedAt": "2026-12-16T17:16:53.943076+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -160442,45 +160527,6 @@
       "moderationPolicy": "paused"
     },
     {
-      "identifier": "SteptoeAndSon1x04",
-      "title": "Steptoe and Son - 1x04 - The Diploma",
-      "description": "Harold decides to get out of the rag and bone trade, and get a diploma \nin TV repair, only for Albert to prove that he knows more about it than \nHarold. <br />",
-      "year": "1962",
-      "creator": "BBC",
-      "subject": "classic tv, british, 1960s, bbc, funny, hilrious, sitcom, steptoe and son, steptoe, sanford and son, humour, humor",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x04",
-      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x04",
-      "category": "series",
-      "files": [
-        {
-          "name": "Steptoe And Son_ S1E4 - The Diploma.mp4",
-          "format": "h.264",
-          "size": 177461835,
-          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4"
-        },
-        {
-          "name": "Steptoe And Son_ S1E4 - The Diploma.ogv",
-          "format": "Ogg Video",
-          "size": 127249780,
-          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.ogv"
-        },
-        {
-          "name": "Steptoe And Son_ S1E4 - The Diploma.avi",
-          "format": "Cinepack",
-          "size": 105498350,
-          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.avi"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-21T19:39:23.377411+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
       "identifier": "SteptoeAndSon1x05",
       "title": "Steptoe and Son - 1x05 - The Holiday",
       "description": "For the first time in his life, Harold plans to go on holiday abroad, and not to Bognor with his dad. However, Albert fakes a heart attack to stop him going, and the doctor recommends they holiday together.<br />",
@@ -165925,7 +165971,7 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 697,
+      "count": 698,
       "path": "catalog/filmes.json"
     },
     {
@@ -165937,7 +165983,7 @@
     {
       "key": "series",
       "title": "Séries",
-      "count": 472,
+      "count": 471,
       "path": "catalog/series.json"
     },
     {
@@ -165949,7 +165995,7 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 383,
+      "count": 384,
       "path": "catalog/comedia.json"
     },
     {

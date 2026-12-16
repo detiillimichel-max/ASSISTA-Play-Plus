@@ -1,8 +1,8 @@
 {
   "category": "series",
   "title": "Séries",
-  "updatedAt": "2026-12-16T02:35:40.297722+00:00",
-  "count": 472,
+  "updatedAt": "2026-12-16T17:20:29.964895+00:00",
+  "count": 471,
   "items": [
     {
       "identifier": "cvvo8T7hAc31jvkxuVHPZMz26JKKOu",
@@ -15344,45 +15344,6 @@
       "playbackUrl": "https://archive.org/download/SteptoeAndSonS1xE1TheBird/Steptoe%20And%20Son_%20S1E1%20-%20The%20Bird.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-20T16:30:08.818164+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
-      "identifier": "SteptoeAndSon1x04",
-      "title": "Steptoe and Son - 1x04 - The Diploma",
-      "description": "Harold decides to get out of the rag and bone trade, and get a diploma \nin TV repair, only for Albert to prove that he knows more about it than \nHarold. <br />",
-      "year": "1962",
-      "creator": "BBC",
-      "subject": "classic tv, british, 1960s, bbc, funny, hilrious, sitcom, steptoe and son, steptoe, sanford and son, humour, humor",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/SteptoeAndSon1x04",
-      "thumbnail": "https://archive.org/services/img/SteptoeAndSon1x04",
-      "category": "series",
-      "files": [
-        {
-          "name": "Steptoe And Son_ S1E4 - The Diploma.mp4",
-          "format": "h.264",
-          "size": 177461835,
-          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4"
-        },
-        {
-          "name": "Steptoe And Son_ S1E4 - The Diploma.ogv",
-          "format": "Ogg Video",
-          "size": 127249780,
-          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.ogv"
-        },
-        {
-          "name": "Steptoe And Son_ S1E4 - The Diploma.avi",
-          "format": "Cinepack",
-          "size": 105498350,
-          "url": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.avi"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-21T19:39:23.377411+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
