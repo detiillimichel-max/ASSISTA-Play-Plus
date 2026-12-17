@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-16T17:20:29.964895+00:00",
+  "updatedAt": "2026-12-17T13:13:40.472385+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 112,
+  "metadataChecksThisRun": 111,
   "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 3
+      "requestErrors": 2
     },
     "prelinger": {
       "requests": 1,
@@ -304,10 +304,6 @@
           {
             "type": "request",
             "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
           }
         ]
       }
@@ -317,7 +313,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3950,
+  "count": 3951,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -21766,6 +21762,32 @@
       "playbackUrl": "https://archive.org/download/AtWarWithTheArmy/AtWarWithTheArmy.mp4",
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:28:34.541343+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pardi-gras",
+      "title": "B.E.T. Comic View - 10th Anniversary Pardi Gras",
+      "description": "A VHS recording of the 10th Anniversary Comic View Pardi Gras celebration.  Featuring stand-up comedy from Bruce Bruce, <span class=\"aCOpRe ljeAnf\"><span>Mark Si</span></span>mmons, Cocoa Brown, Barbara Carlyle, Simply Shanell, and Black Kasper.<br />",
+      "year": "2003",
+      "creator": "B.E.T.",
+      "subject": "b.e.t., bet, black entertainment television, comic view, stand up, stand up comic, stand up comics, stand up comedy, stand up comedian, stand up comedians, pardi gras, mardi gras, bruce bruce, mark simmons, cocoa brown, barbara carlyle, simply shanell, black kasper, comedy, tv, television, 2000s tv, 2000s television",
+      "collection": "vhsmisc, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/pardi-gras",
+      "thumbnail": "https://archive.org/services/img/pardi-gras",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "pardi gras.mp4",
+          "format": "MPEG4",
+          "size": 678824930,
+          "url": "https://archive.org/download/pardi-gras/pardi%20gras.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/pardi-gras/pardi%20gras.mp4",
+      "validatedAt": "2026-12-17T13:10:45.655593+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -165995,7 +166017,7 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 384,
+      "count": 385,
       "path": "catalog/comedia.json"
     },
     {
