@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-17T13:13:40.472385+00:00",
+  "updatedAt": "2026-12-18T12:52:15.868273+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 111,
+  "metadataChecksThisRun": 117,
   "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
@@ -91,9 +91,8 @@
       "found": 0,
       "accepted": 0,
       "errors": 0,
-      "status": "unavailable",
-      "partialResultsKept": true,
-      "requestErrors": 2
+      "status": "no_results",
+      "partialResultsKept": true
     },
     "prelinger": {
       "requests": 1,
@@ -295,16 +294,6 @@
             "type": "request",
             "error": "HTTP Error 404: Not Found"
           }
-        ],
-        "library_of_congress": [
-          {
-            "type": "request",
-            "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
-          }
         ]
       }
     }
@@ -313,7 +302,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 3951,
+  "count": 3958,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -30127,6 +30116,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "nbc-1986-01-16",
+      "title": "NBC Thursday Night Prime Time WBZ Boston (January 16, 1986) WOC",
+      "description": "<div>Ah! Thursday Night in 1986! THE VERY BEST! Sorry, no Cosby here!<br /></div><div><br /></div><div>1- Family Ties</div><div>2- Cheers</div><div>3- Night Court</div><div>4- Hill Street Blues</div><div><br /></div><div><br /></div><div>5- WBZ 11pm News</div><div><br /></div><div>6- The Tonight Show Starring Johnny Carson JOHN has a great human Halley's Comet Michael Douglas Joanna Kearns and the New York Saxophone Quartet with Dick Hymen.</div><div><br /></div><div>7 Late Night with David Letterman NFK Great Art Donovan a REAK NFK Player who has GREAT STORIES! Don King and Elaine Boosler a TRUE legend but doesn't make this clip....sorry! Oh and last but not least Eddie Cohen who owns a novelties store the legendary 'The Funny Store'<br /></div><div><br /></div><div><br /></div>",
+      "year": "1986",
+      "creator": "",
+      "subject": "80s, late night, tv, comedy, music, variety, woc",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/nbc-1986-01-16",
+      "thumbnail": "https://archive.org/services/img/nbc-1986-01-16",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "NBC 1986-01-16.mp4",
+          "format": "MPEG4",
+          "size": 6650511583,
+          "url": "https://archive.org/download/nbc-1986-01-16/NBC%201986-01-16.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/nbc-1986-01-16/NBC%201986-01-16.mp4",
+      "validatedAt": "2026-12-18T12:50:13.197982+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-8rQYE-JXmss",
       "title": "Nickelodeon Commercial Breaks (April 1998)",
       "description": "It's the mother load for 90's Nick fans, and probably my proudest eBay acquisition to date. Most of these ads come from episodes of Rugrats, but there's a Little Bear break somewhere in the middle and some commercials leading in to an episode of What Would You Do? at the very end. <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=8rQYE-JXmss\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=8rQYE-JXmss</a><br />Uploader: <a href=\"http://www.youtube.com/user/CDCB2\" rel=\"ugc nofollow\">CDCB2</a><br />Upload date: 2017-03-07",
@@ -37663,6 +37678,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "150-cartoon-classics_202608",
+      "title": "150 Cartoon Classics",
+      "description": "<div>A compilation of classic cartoons on 3 DVDs. </div><div>Includes:<br /><br />Casper -<br />Boo Moon<br />The Friendly Ghost<br />There's Good Boos To-nite<br /><br />Gabby -<br />All's Well<br />Fire Cheese<br />Gabby Goes Fishing<br />King for a Day<br /><br />Herman -<br /><br />Cheese Burglar<br />Naughty But Mice<br />The Hen Pecked Rooster<br /> <br />Little Audrey -<br />Goofy Goofy Gander<br />Tarts and Flowers<br />The Lost Dream<br /><br />Little Lulu -<br />April Maze<br />Bargain Counter Attack<br />Cad and Caddy<br />The Goose That Laid the Golden Egg<br /><br />Mr. Bang, Katrinka, and The Skipper -<br />Toonerville Picnic<br />Toonerville Trolley<br />Trolley Ahoy<br /><br />Pied Piper -<br />Ali Baba<br />Brave Molly<br />Hasty and the Princess<br />The Kindhearted Girl<br />The Magic Horn<br />The Proud Princess<br />The Three Sisters<br /><br />Popeye -<br />A Date to Skate<br />A Haul in One<br />Aladdin and His Wonderful Lamp<br />Ancient Fishtory<br />Assault and Flattery<br />Big Bad Sinbad<br />Bride and Gloom<br />Cookin with Gags<br />Customers Wanted<br />Floor Flusher<br />Fright to the Finish<br />Gopher Spinache<br />Greek Mirthology<br />I Don't Scare<br />Insect to Injury<br />Let's Sing with Popeye<br />Me Musical Nephews<br />Nearlyweds<br />Out to Punch<br />Parlez Vous Woo<br />Popeye for President<br />Popeye Meets Ali Baba and His 40 Thieves<br />Popeye's 20th Anniversary<br />Private Eye Popeye<br />Shut Eye Popeye<br />Spooky Swabs<br />Spree Lunch<br />Taxi Turvey<br />The Crystal Brawl<br /><br />The Three Stooges -<br />Bee My Honey<br />Behind the 8 Ball Express<br />Dizzy Doodlers<br />Flat Heads<br />Flycycle Built For Two<br />Get That Snack Shack Off the Track<br />Goldriggers of '49<br />Hairbrained Barbers<br />Litter Bear<br />The Little Martian<br />The Noisy Silent Movie<br />The Tree Nuts<br />Tin Horn Dude<br />Turnabout is Bearplay<br /><br />Tom &amp; Jerry -<br />A Spanish Twist<br />Barnyard Bunk<br />Jolly Fishmp4<br />Pencil Mania<br />The Tuba Tooter<br /><br />Betty Boop -<br />A  Language All My Own<br />A Little Soap and Water<br />Betty Boop and Little Jimmy<br />Betty Boop and the Little King<br />Betty Boop's Ker-Choo<br />Betty Boop's Rise to Fame<br />Betty Boop with Henry<br />Betty in Blunderland<br />Ding Dong Doggy<br />Grampy's Indoor Outing<br />Hot Air Salesman<br />Is My Palm Read<br />Judge for a Day<br />Little Nobody<br />Making Friends<br />My Friend the Monkey<br />On With the New<br />Pudgy Picks a Fight<br />Pudgy Takes a Bow-Wow<br />So Does an Automobile<br />The Candid Candidate<br /><br />AND MORE -<br />A Car-Tune Portrait<br />All's Fair at the Fair<br />Along Came a Duck<br />A Mutt in a Rut<br />Ants in the Plants<br />Boy Meets Dog<br />Circus Capers<br />Comin' Round the Mountain<br />Crazy Town<br />Cupid Gets His Man<br />Goofy Goat Antics<br />Hawaiian Birds<br />Hector's Hectic Life<br />In The Museum<br />It's a Greek Life<br />Jingles<br />Les Escargots<br />Little Brown Jug<br />Little Hawk<br />Marriage Vows<br />Music Academy<br />Nursery Scandal<br />Once Upon a Time<br />Palm Court Orchestra<br />Pantry Panic<br />Parrotville Old Folks<br />Parrotville Post-Office<br />Peeping Penguins<br />Picnic Panic<br />Play Safe<br />Professor YaYa's Memoirsmp4<br />Quack-A-Doodle-Doo<br />Red Riding Hood<br />Scotty Finds a Home<br />Snow Foolin'<br />Spinning Mice<br />Sultan Pepper<br />The Cobweb Hotel<br />The Enchanted Square<br />The Fresh Vegetable Mystery<br />The Golden State<br />The Little Stranger<br />The Queen of Hearts<br />The Snow Man<br />The Story of Time<br />The Sunshine Makers<br />The Talking Magpies<br />Time for Love<br />Vacuum Cleaner<br />Westward Whoa<br />Winter Draws On<br />Wolf! Wolf!<br />You Can't Shoe a Horse Fly<br /><br /></div>",
+      "year": "",
+      "creator": "Mill Creek Entertainment",
+      "subject": "cartoon, classic cartoons, betty boop, popeye, gabby, herman, the three stooges, woody woodpecker",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/150-cartoon-classics_202608",
+      "thumbnail": "https://archive.org/services/img/150-cartoon-classics_202608",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VOL1_DISC3.mp4",
+          "format": "h.264",
+          "size": 2315729678,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC3.mp4"
+        },
+        {
+          "name": "VOL1_DISC1.mp4",
+          "format": "h.264",
+          "size": 2152735917,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC1.mp4"
+        },
+        {
+          "name": "VOL1_DISC2.mp4",
+          "format": "h.264",
+          "size": 1757188105,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC2.mp4"
+        },
+        {
+          "name": "VOL1_DISC13.mp4",
+          "format": "h.264",
+          "size": 1322197482,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC13.mp4"
+        },
+        {
+          "name": "VOL1_DISC14.mp4",
+          "format": "h.264",
+          "size": 838271576,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC14.mp4"
+        },
+        {
+          "name": "Popeye/Aladdin and His Wonderful Lamp.ia.mp4",
+          "format": "h.264 IA",
+          "size": 489783200,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/Popeye/Aladdin%20and%20His%20Wonderful%20Lamp.ia.mp4"
+        },
+        {
+          "name": "Popeye/Aladdin and His Wonderful Lamp.mp4",
+          "format": "MPEG4",
+          "size": 489783200,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/Popeye/Aladdin%20and%20His%20Wonderful%20Lamp.mp4"
+        },
+        {
+          "name": "VOL1_DISC25.mp4",
+          "format": "h.264",
+          "size": 444355871,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC25.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC3.mp4",
+      "validatedAt": "2026-12-18T12:49:52.230436+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:82402036",
       "source": "wikimedia-commons",
       "source_id": "82402036",
@@ -37755,6 +37838,44 @@
       ],
       "playbackUrl": "https://archive.org/download/1930VintageCartoons/090030SinkinInTheBathtubLt.mp4",
       "validatedAt": "2026-10-21T19:38:28.338123+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin",
+      "title": "1932 Fleischer Screen Song \"When the Red Red Robin Comes Bob Bob Bobbin' Along\"",
+      "description": "<p class=\"MsoNormal\"><b><i><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">Screen Songs</span></i></b><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> are </span><a href=\"https://en.wikipedia.org/wiki/Animation\" title=\"Animation\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">animated\ncartoons</span></a> <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">featuring the famous “</span><a href=\"https://en.wikipedia.org/wiki/Bouncing_ball_(music)\" title=\"Bouncing ball (music)\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">bouncing ball</span></a>” <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">produced\nby Max </span><a href=\"https://en.wikipedia.org/wiki/Fleischer_Studios\" title=\"Fleischer Studios\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Fleischer</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> and\ndistributed by </span><a href=\"https://en.wikipedia.org/wiki/Paramount_Pictures\" title=\"Paramount Pictures\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Paramount Pictures</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> between\n1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the\nday along with the ethnic stereotypes and humor typical of the era in which\nthey were produced. In the 1930s, the series began to\nfeature current popular musical guest stars such as Cab Calloway, Rudy\nVallee and Ethel Merman. In the 1950s, the series was syndicated to television\nby UM&M/National Telefilm Associates.</span></p><p></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Max Fleischer, Bouncing Ball, Animated Cartoons, Screen Songs, Popular Songs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin",
+      "thumbnail": "https://archive.org/services/img/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1932 Fleischer Screen Song-When the Red Red Robin Comes Bob Bob Bobbin.mp4",
+          "format": "h.264",
+          "size": 41231068,
+          "url": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.mp4"
+        },
+        {
+          "name": "1932 Fleischer Screen Song-When the Red Red Robin Comes Bob Bob Bobbin.mpg",
+          "format": "MPEG2",
+          "size": 358457344,
+          "url": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.mpg"
+        },
+        {
+          "name": "1932 Fleischer Screen Song-When the Red Red Robin Comes Bob Bob Bobbin.ogv",
+          "format": "Ogg Video",
+          "size": 29599925,
+          "url": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.mp4",
+      "validatedAt": "2026-12-18T12:49:51.824678+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -48115,6 +48236,75 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "felix-the-cat-1990s-tv-prints",
+      "title": "Felix the Cat: Season 2 (1960) (1990's TV prints)",
+      "description": "<div><div><div><i><b>Felix the Cat</b></i> is an \nAmerican animated series by <b>Trans-Lux</b>, which aired in syndication from \n1958-10-02 – 1960-05-13. The series was syndicated again by <b>Broadway \nVideo</b> in the 1990s. The series was a revival of the <i><b>\"Felix the Cat\"</b></i> \nfranchise, and introduced many well-known aspects of the franchise, such\n as Felix's \"Magic Bag of Tricks\".</div><div><br /></div><div>The series \ncenters around <b>Felix the Cat</b>, who goes on many adventures with his Magic\n Bag of Tricks, a satchel that can turn into anything. Most of the \nepisodes feature The Professor, who tries to seize the bag, only to fail\n against Felix's use of the bag.</div>\n</div>\n</div>",
+      "year": "1960",
+      "creator": "Trans-Lux, Paramount Cartoon Studios, Joe Oriolo, NBCUniversal and Broadway Video",
+      "subject": "felix the cat, trans-lux, paramount cartoons, famous studios, joe oriolo, cat, cats, cartoons, 1958, 50's cartoons, 1950's cartoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "detailsUrl": "https://archive.org/details/felix-the-cat-1990s-tv-prints",
+      "thumbnail": "https://archive.org/services/img/felix-the-cat-1990s-tv-prints",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Felix the Cat - Vavoom Learns How to Fish (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 93797279,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Vavoom%20Learns%20How%20to%20Fish%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Vavoom Learns How to Fish (1960).mp4",
+          "format": "MPEG4",
+          "size": 93797279,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Vavoom%20Learns%20How%20to%20Fish%20%281960%29.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix the Cat and the Golden Bug (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 86845489,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20the%20Cat%20and%20the%20Golden%20Bug%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix the Cat and the Golden Bug (1960).mp4",
+          "format": "MPEG4",
+          "size": 86845489,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20the%20Cat%20and%20the%20Golden%20Bug%20%281960%29.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix and the Mid-Evil Ages (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 76421816,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20and%20the%20Mid-Evil%20Ages%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix and the Mid-Evil Ages (1960).mp4",
+          "format": "MPEG4",
+          "size": 76421816,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20and%20the%20Mid-Evil%20Ages%20%281960%29.mp4"
+        },
+        {
+          "name": "Felix the Cat - Out West with Big Brownie (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 64293653,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Out%20West%20with%20Big%20Brownie%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Out West with Big Brownie (1960).mp4",
+          "format": "MPEG4",
+          "size": 64293653,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Out%20West%20with%20Big%20Brownie%20%281960%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Vavoom%20Learns%20How%20to%20Fish%20%281960%29.ia.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "validatedAt": "2026-12-18T12:49:51.175779+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "FifthColumnMouse19431",
       "title": "Fifth Column Mouse ( 1943) 1",
       "description": "CARTOONS",
@@ -51920,6 +52110,39 @@
       ],
       "playbackUrl": "https://archive.org/download/PBSKidsKCPT201801070219/PBS-Kids-KCPT-2018-01-07-02-19.mp4",
       "validatedAt": "2026-10-21T19:38:05.188708+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1960KelloggsOKsCerealWithYogiBear",
+      "title": "Kellogg's OK's Cereal with Yogi Bear",
+      "description": "Yogi Bear endorses a defunct cereal in this black-and-white 1960 commercial.<br />",
+      "year": "1960",
+      "creator": "Kellogg's",
+      "subject": "classic tv commercial; cereal; Yogi Bear; cartoons; animated mascot; animation; Kellogg's Cereal; celebrities; 1960; 1960s;",
+      "collection": "vinnierattolle, classic_tv_commercials, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/1960KelloggsOKsCerealWithYogiBear",
+      "thumbnail": "https://archive.org/services/img/1960KelloggsOKsCerealWithYogiBear",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1960 Kellogg's OK's Cereal with Yogi Bear.mp4",
+          "format": "MPEG4",
+          "size": 16295541,
+          "url": "https://archive.org/download/1960KelloggsOKsCerealWithYogiBear/1960%20Kellogg%27s%20OK%27s%20Cereal%20with%20Yogi%20Bear.mp4"
+        },
+        {
+          "name": "1960 Kellogg's OK's Cereal with Yogi Bear.ogv",
+          "format": "Ogg Video",
+          "size": 4546602,
+          "url": "https://archive.org/download/1960KelloggsOKsCerealWithYogiBear/1960%20Kellogg%27s%20OK%27s%20Cereal%20with%20Yogi%20Bear.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1960KelloggsOKsCerealWithYogiBear/1960%20Kellogg%27s%20OK%27s%20Cereal%20with%20Yogi%20Bear.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-18T12:49:50.482663+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -57508,38 +57731,6 @@
       ],
       "playbackUrl": "https://archive.org/download/SantasSurprise1947ChristmasCartoonHD/Santa%27s%20Surprise%20%281947%29%20-%20Christmas%20cartoon%20%5BHD%5D.MP4",
       "validatedAt": "2026-10-20T16:20:16.905870+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
-      "identifier": "20241005_20241005_1128",
-      "title": "Saturday Morning Cartoons (1993)",
-      "description": "<div>Well, it's Fox Kids but it's still cartoons!</div><div><br /></div><div>1- X-Men</div><div>2- Mighty Morphin Power Rangers<br /></div>",
-      "year": "1993",
-      "creator": "",
-      "subject": "80s, 90s, cartoons, live action, adventure, woc",
-      "collection": "opensource_movies",
-      "mediatype": "movies",
-      "license": "",
-      "detailsUrl": "https://archive.org/details/20241005_20241005_1128",
-      "thumbnail": "https://archive.org/services/img/20241005_20241005_1128",
-      "category": "desenhos",
-      "files": [
-        {
-          "name": "OCWOC 001 - X-Men (x2) & Mighty Morphin Power Rangers (x2) on Fox Kids (1993).ia.mp4",
-          "format": "h.264 IA",
-          "size": 3148080487,
-          "url": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.ia.mp4"
-        },
-        {
-          "name": "OCWOC 001 - X-Men (x2) & Mighty Morphin Power Rangers (x2) on Fox Kids (1993).mp4",
-          "format": "MPEG4",
-          "size": 3148080487,
-          "url": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.mp4"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.ia.mp4",
-      "validatedAt": "2026-12-02T02:36:36.139707+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -83208,6 +83399,51 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "atom-man-vs.-superman-1950-chapters-8-15-1",
+      "title": "Atom Man VS. Superman -- The Complete 15 Chapter Adventure (Full 1989 Warner Home Video 2-Tape VHS)",
+      "description": "The Super-Serial Battle Of The Century!<div><br /></div><div>Superman vs. Lex Luthor: a classic cliffhanger clash.</div><div><br /></div><div><ul><li>Lois Lane and Jimmy Olsen face death in a flaming vault.</li><li>Superman is lost in the Empty Doom.</li><li>An unconscious Lois heads for a cliff in a speeding car.</li><li>Jimmy is seconds from being crushed by a speeding train. </li><li>Clark Kent, Lois and Jimmy are overcome by poisonous gas.</li><li>A plane carrying Clark &amp; Lois is blasted from the sky by a flying saucer.</li><li>A rocket of vengeance is fired at the heart of Metropolis.</li></ul><div>As the villain of Atom Man vs. Superman, warped genius Lex Luthor masterminds these and other sinister traps to rid himself of Superman and take over the world. And the world thrilled to these white-knuckle cliffhangers through chapter after breathless chapter over the course of 15 Saturday matinees in 1950. Featuring breathless plot twists and a one-of-a-kind portrayal of the Man of Steel by Kirk Alyn, these episodes crackled with action and humor. Rarely seen over the past 39 years, they've now come home to dazzle a new generation. </div></div><div><br /></div><div>Luthor (Lyle Talbot) is secretly Atom Man, a TV scientist bent on global domination. Time and again, Superman saves his Daily Planet friends Lois (Noel Neill, later to continue the role in the 1950's TV series), Jimmy (Tommy Bond) and editor Perry White (Pierre Watkin) from certain death. </div><div><br /></div><div>But The Man Of Steel ultimately triumphs over Luthor's cunning, making the world safe both for democracy and for you. Soar homeward with Atom Man vs. Superman, high-flying serial adventure at its zenith. </div><div><br /></div><div>Approximately 252 Minutes / Black &amp; White / 1950 / 15 Chapters</div><div><br /></div><div>(C) 1989 Warner Home Video Inc.</div><div>All Rights Reserved. </div>",
+      "year": "1999",
+      "creator": "Columbia Pictures",
+      "subject": "Superman, Lex Luthor, Kirk Alyn, Lois Lane",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/atom-man-vs.-superman-1950-chapters-8-15-1",
+      "thumbnail": "https://archive.org/services/img/atom-man-vs.-superman-1950-chapters-8-15-1",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Atom Man VS. Superman (1950) Chapters 8 - 15(1).ia.mp4",
+          "format": "h.264 IA",
+          "size": 4156374786,
+          "url": "https://archive.org/download/atom-man-vs.-superman-1950-chapters-8-15-1/Atom%20Man%20VS.%20Superman%20%281950%29%20Chapters%208%20-%2015%281%29.ia.mp4"
+        },
+        {
+          "name": "Atom Man VS. Superman (1950) Chapters 8 - 15(1).mp4",
+          "format": "MPEG4",
+          "size": 4156374786,
+          "url": "https://archive.org/download/atom-man-vs.-superman-1950-chapters-8-15-1/Atom%20Man%20VS.%20Superman%20%281950%29%20Chapters%208%20-%2015%281%29.mp4"
+        },
+        {
+          "name": "Atom Man VS. Superman (1950) Chapters 1 - 7(1).ia.mp4",
+          "format": "h.264 IA",
+          "size": 3377884201,
+          "url": "https://archive.org/download/atom-man-vs.-superman-1950-chapters-8-15-1/Atom%20Man%20VS.%20Superman%20%281950%29%20Chapters%201%20-%207%281%29.ia.mp4"
+        },
+        {
+          "name": "Atom Man VS. Superman (1950) Chapters 1 - 7(1).mp4",
+          "format": "MPEG4",
+          "size": 3377884201,
+          "url": "https://archive.org/download/atom-man-vs.-superman-1950-chapters-8-15-1/Atom%20Man%20VS.%20Superman%20%281950%29%20Chapters%201%20-%207%281%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/atom-man-vs.-superman-1950-chapters-8-15-1/Atom%20Man%20VS.%20Superman%20%281950%29%20Chapters%208%20-%2015%281%29.ia.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-18T12:49:50.179215+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:90877",
       "source": "pixabay",
       "source_id": "90877",
@@ -94953,6 +95189,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "loonatics-unleashed-s-2005-2007",
+      "title": "Loonatics Unleashed",
+      "description": "<p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s1\" style=\"font-family:UICTFontTextStyleEmphasizedItalicBody;font-weight:bold;font-style:italic;\">\"In the year 2772, a meteor strikes the city-planet of Acmetropolis, knocking it off its axis. This cosmic event releases supernatural forces unleashing a new kind of hero...The Loonatics!\"</span></p><p class=\"p2\" style=\"margin:0px;font-size:17px;line-height:normal;min-height:22px;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\"></span><br /></p><p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\">The events of </span><span class=\"s3\" style=\"font-family:UICTFontTextStyleItalicBody;font-style:italic;\">Loonatics Unleashed</span><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\"> occur in the year 2772, the year that a meteor strikes the <a href=\"https://en.wikipedia.org/wiki/Ecumenopolis\" rel=\"ugc nofollow\">city planet</a> of Acmetropolis by crashing into one of its oceans, knocking it completely off its original axis. Instead of destroying the planet, the meteor crashes in a waterfront, releasing waves of supernatural energies causing some of the planet's citizens' genetic codes to be severely altered, granting them special abilities and strengths.</span></p><p class=\"p2\" style=\"margin:0px;font-size:17px;line-height:normal;min-height:22px;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\"></span><br /></p><p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\">A mysterious and powerful woman named Zadavia calls upon six teenagers of the affected residents to form a team of superheroes. She becomes their commander, dispatching them for the purpose of combating any and all threats to Acmetropolis and its citizens. The newly formed team is known as the Loonatics and reside on the 134th floor of a large tower. These characters are the descendants of the classic </span><span class=\"s3\" style=\"font-family:UICTFontTextStyleItalicBody;font-style:italic;\">Looney Tunes</span><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\">characters, according to multiple press releases and official sources. Descendants of other </span><span class=\"s3\" style=\"font-family:UICTFontTextStyleItalicBody;font-style:italic;\">Looney Tunes</span><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\"> are unverified, though they can be inferred in certain situations.</span></p><p class=\"p2\" style=\"margin:0px;font-size:17px;line-height:normal;min-height:22px;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\"></span><br /></p><p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\">It is later revealed that Zadavia is in fact an alien and had used her powers to knock the meteor slightly off-course, preventing the total destruction of the planet. It is also revealed that a mysterious figure, later revealed to be Zadavia's older brother named Optimatus, caused the meteor to strike Acmetropolis in an attempt to destroy his sister.</span></p><p class=\"p2\" style=\"margin:0px;font-size:17px;line-height:normal;min-height:22px;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\"></span><br /></p><p class=\"p1\" style=\"margin:0px;font-size:17px;line-height:normal;\"><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\">In the second season, the show takes on a lighter tone and many more descendants of other </span><span class=\"s3\" style=\"font-family:UICTFontTextStyleItalicBody;font-style:italic;\">Looney Tunes</span><span class=\"s2\" style=\"font-family:UICTFontTextStyleBody;\">characters are introduced, the majority of which only appear once in the series. The super villain characters from the previous season are rarely mentioned or rarely appear. Zadavia becomes a less mysterious figure and regularly participates with the Loonatics in their adventures. Two more aliens from Zadavia's home planet are also introduced, Deuce and Keyboard Man. In the season's finale, the Loonatics are temporarily joined by Sylth Vester and Optimatus is replaced by Deuce as the series arch-villain.</span></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Loonatics Unleashed, Looney Tunes, Warner Bros., Comedy-drama, Action-adventure, Superhero, Post-apocalyptic, Science fiction, Warner Bros. Animation, The WB, The CW",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/loonatics-unleashed-s-2005-2007",
+      "thumbnail": "https://archive.org/services/img/loonatics-unleashed-s-2005-2007",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Loonatics Unleashed - S02E07 - “The Hunter” (1080p).mp4",
+          "format": "h.264",
+          "size": 134578309,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E07%20-%20%E2%80%9CThe%20Hunter%E2%80%9D%20%281080p%29.mp4"
+        },
+        {
+          "name": "Loonatics Unleashed - S02E13 - “Planet Blanc: In Search of Tweetums (Part II)” (1080p).mp4",
+          "format": "h.264",
+          "size": 134433126,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E13%20-%20%E2%80%9CPlanet%20Blanc%3A%20In%20Search%20of%20Tweetums%20%28Part%20II%29%E2%80%9D%20%281080p%29.mp4"
+        },
+        {
+          "name": "Loonatics Unleashed - S02E04 - “The Heir Up There” (1080p).mp4",
+          "format": "h.264",
+          "size": 134129129,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E04%20-%20%E2%80%9CThe%20Heir%20Up%20There%E2%80%9D%20%281080p%29.mp4"
+        },
+        {
+          "name": "Loonatics Unleashed - S02E10 - “In the Pinkster” (1080p).mp4",
+          "format": "h.264",
+          "size": 134053027,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E10%20-%20%E2%80%9CIn%20the%20Pinkster%E2%80%9D%20%281080p%29.mp4"
+        },
+        {
+          "name": "Loonatics Unleashed - S02E09 - “Apocalypso” (1080p).mp4",
+          "format": "h.264",
+          "size": 133909512,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E09%20-%20%E2%80%9CApocalypso%E2%80%9D%20%281080p%29.mp4"
+        },
+        {
+          "name": "Loonatics Unleashed - S02E06 - “Cape Duck” (1080p).mp4",
+          "format": "h.264",
+          "size": 132762612,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E06%20-%20%E2%80%9CCape%20Duck%E2%80%9D%20%281080p%29.mp4"
+        },
+        {
+          "name": "Loonatics Unleashed - S02E01 - “Secrets of the Guardian Strike Sword” (1080p).mp4",
+          "format": "h.264",
+          "size": 132658606,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E01%20-%20%E2%80%9CSecrets%20of%20the%20Guardian%20Strike%20Sword%E2%80%9D%20%281080p%29.mp4"
+        },
+        {
+          "name": "Loonatics Unleashed - S02E08 - “It Came from Outer Space” (1080p).mp4",
+          "format": "h.264",
+          "size": 131640075,
+          "url": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E08%20-%20%E2%80%9CIt%20Came%20from%20Outer%20Space%E2%80%9D%20%281080p%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/loonatics-unleashed-s-2005-2007/Loonatics%20Unleashed%20-%20S02E07%20-%20%E2%80%9CThe%20Hunter%E2%80%9D%20%281080p%29.mp4",
+      "validatedAt": "2026-12-18T12:49:49.822433+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "lost-horizon-1937-colorized",
       "title": "Lost Horizon 1937 colorized (Ronald Colman)",
       "description": "Escaping by plane from a war-torn city in China, a British diplomat and a small group of civilians crash land in the mountains of Tibet, where they are rescued by a group of monks who live in a mysterious, Eden-like valley called Shangri-la. It offers them a seductive escape from the outside world, where the clouds of World War II are gathering. Directed by Frank Capra.  Based on the novel by James Hilton.<br /><br />Ronald Colman as Robert Conway<br />Jane Wyatt as Sondra<br />Edward Everett Horton as Lovett<br />John Howard as George Conway<br />Thomas Mitchell as Barnard<br />Margo as Maria<br />Isabel Jewell as Gloria<br />H.B. Warner as Chang<br />Sam Jaffe as the High Lama<br />Hugh Buckler Lord Gainsford<br /><br />If you have a request or a comment for me, please go to the Colorized Movies Forum at https://archive.org/details/colorized-movies?tab=forum<br /><br />I colorized this using AI software that doesn't always get the colors right, but I think it looks fairly natural. Hopefully a more professional job will be done someday.<br /><br />",
@@ -99602,6 +99906,38 @@
       ],
       "playbackUrl": "https://archive.org/download/y-2-mate.is-satans-cheerleaders-1977-stwnpjg-io-pq-1080p-1637125171901/Y2Mate.is%20-%20Satans%20Cheerleaders%20%281977%29-STWNPjgIoPQ-1080p-1637125171901.ia.mp4",
       "validatedAt": "2026-10-16T03:51:40.839054+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "20241005_20241005_1128",
+      "title": "Saturday Morning Cartoons (1993)",
+      "description": "<div>Well, it's Fox Kids but it's still cartoons!</div><div><br /></div><div>1- X-Men</div><div>2- Mighty Morphin Power Rangers<br /></div>",
+      "year": "1993",
+      "creator": "",
+      "subject": "80s, 90s, cartoons, live action, adventure, woc",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/20241005_20241005_1128",
+      "thumbnail": "https://archive.org/services/img/20241005_20241005_1128",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "OCWOC 001 - X-Men (x2) & Mighty Morphin Power Rangers (x2) on Fox Kids (1993).ia.mp4",
+          "format": "h.264 IA",
+          "size": 3148080487,
+          "url": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.ia.mp4"
+        },
+        {
+          "name": "OCWOC 001 - X-Men (x2) & Mighty Morphin Power Rangers (x2) on Fox Kids (1993).mp4",
+          "format": "MPEG4",
+          "size": 3148080487,
+          "url": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.ia.mp4",
+      "validatedAt": "2026-12-02T02:36:36.139707+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -165993,13 +166329,13 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 698,
+      "count": 701,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 590,
+      "count": 593,
       "path": "catalog/desenhos.json"
     },
     {
@@ -166017,7 +166353,7 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 385,
+      "count": 386,
       "path": "catalog/comedia.json"
     },
     {

@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-17T13:13:40.472385+00:00",
-  "count": 590,
+  "updatedAt": "2026-12-18T12:52:15.868273+00:00",
+  "count": 593,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -275,6 +275,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "150-cartoon-classics_202608",
+      "title": "150 Cartoon Classics",
+      "description": "<div>A compilation of classic cartoons on 3 DVDs. </div><div>Includes:<br /><br />Casper -<br />Boo Moon<br />The Friendly Ghost<br />There's Good Boos To-nite<br /><br />Gabby -<br />All's Well<br />Fire Cheese<br />Gabby Goes Fishing<br />King for a Day<br /><br />Herman -<br /><br />Cheese Burglar<br />Naughty But Mice<br />The Hen Pecked Rooster<br /> <br />Little Audrey -<br />Goofy Goofy Gander<br />Tarts and Flowers<br />The Lost Dream<br /><br />Little Lulu -<br />April Maze<br />Bargain Counter Attack<br />Cad and Caddy<br />The Goose That Laid the Golden Egg<br /><br />Mr. Bang, Katrinka, and The Skipper -<br />Toonerville Picnic<br />Toonerville Trolley<br />Trolley Ahoy<br /><br />Pied Piper -<br />Ali Baba<br />Brave Molly<br />Hasty and the Princess<br />The Kindhearted Girl<br />The Magic Horn<br />The Proud Princess<br />The Three Sisters<br /><br />Popeye -<br />A Date to Skate<br />A Haul in One<br />Aladdin and His Wonderful Lamp<br />Ancient Fishtory<br />Assault and Flattery<br />Big Bad Sinbad<br />Bride and Gloom<br />Cookin with Gags<br />Customers Wanted<br />Floor Flusher<br />Fright to the Finish<br />Gopher Spinache<br />Greek Mirthology<br />I Don't Scare<br />Insect to Injury<br />Let's Sing with Popeye<br />Me Musical Nephews<br />Nearlyweds<br />Out to Punch<br />Parlez Vous Woo<br />Popeye for President<br />Popeye Meets Ali Baba and His 40 Thieves<br />Popeye's 20th Anniversary<br />Private Eye Popeye<br />Shut Eye Popeye<br />Spooky Swabs<br />Spree Lunch<br />Taxi Turvey<br />The Crystal Brawl<br /><br />The Three Stooges -<br />Bee My Honey<br />Behind the 8 Ball Express<br />Dizzy Doodlers<br />Flat Heads<br />Flycycle Built For Two<br />Get That Snack Shack Off the Track<br />Goldriggers of '49<br />Hairbrained Barbers<br />Litter Bear<br />The Little Martian<br />The Noisy Silent Movie<br />The Tree Nuts<br />Tin Horn Dude<br />Turnabout is Bearplay<br /><br />Tom &amp; Jerry -<br />A Spanish Twist<br />Barnyard Bunk<br />Jolly Fishmp4<br />Pencil Mania<br />The Tuba Tooter<br /><br />Betty Boop -<br />A  Language All My Own<br />A Little Soap and Water<br />Betty Boop and Little Jimmy<br />Betty Boop and the Little King<br />Betty Boop's Ker-Choo<br />Betty Boop's Rise to Fame<br />Betty Boop with Henry<br />Betty in Blunderland<br />Ding Dong Doggy<br />Grampy's Indoor Outing<br />Hot Air Salesman<br />Is My Palm Read<br />Judge for a Day<br />Little Nobody<br />Making Friends<br />My Friend the Monkey<br />On With the New<br />Pudgy Picks a Fight<br />Pudgy Takes a Bow-Wow<br />So Does an Automobile<br />The Candid Candidate<br /><br />AND MORE -<br />A Car-Tune Portrait<br />All's Fair at the Fair<br />Along Came a Duck<br />A Mutt in a Rut<br />Ants in the Plants<br />Boy Meets Dog<br />Circus Capers<br />Comin' Round the Mountain<br />Crazy Town<br />Cupid Gets His Man<br />Goofy Goat Antics<br />Hawaiian Birds<br />Hector's Hectic Life<br />In The Museum<br />It's a Greek Life<br />Jingles<br />Les Escargots<br />Little Brown Jug<br />Little Hawk<br />Marriage Vows<br />Music Academy<br />Nursery Scandal<br />Once Upon a Time<br />Palm Court Orchestra<br />Pantry Panic<br />Parrotville Old Folks<br />Parrotville Post-Office<br />Peeping Penguins<br />Picnic Panic<br />Play Safe<br />Professor YaYa's Memoirsmp4<br />Quack-A-Doodle-Doo<br />Red Riding Hood<br />Scotty Finds a Home<br />Snow Foolin'<br />Spinning Mice<br />Sultan Pepper<br />The Cobweb Hotel<br />The Enchanted Square<br />The Fresh Vegetable Mystery<br />The Golden State<br />The Little Stranger<br />The Queen of Hearts<br />The Snow Man<br />The Story of Time<br />The Sunshine Makers<br />The Talking Magpies<br />Time for Love<br />Vacuum Cleaner<br />Westward Whoa<br />Winter Draws On<br />Wolf! Wolf!<br />You Can't Shoe a Horse Fly<br /><br /></div>",
+      "year": "",
+      "creator": "Mill Creek Entertainment",
+      "subject": "cartoon, classic cartoons, betty boop, popeye, gabby, herman, the three stooges, woody woodpecker",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/150-cartoon-classics_202608",
+      "thumbnail": "https://archive.org/services/img/150-cartoon-classics_202608",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VOL1_DISC3.mp4",
+          "format": "h.264",
+          "size": 2315729678,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC3.mp4"
+        },
+        {
+          "name": "VOL1_DISC1.mp4",
+          "format": "h.264",
+          "size": 2152735917,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC1.mp4"
+        },
+        {
+          "name": "VOL1_DISC2.mp4",
+          "format": "h.264",
+          "size": 1757188105,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC2.mp4"
+        },
+        {
+          "name": "VOL1_DISC13.mp4",
+          "format": "h.264",
+          "size": 1322197482,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC13.mp4"
+        },
+        {
+          "name": "VOL1_DISC14.mp4",
+          "format": "h.264",
+          "size": 838271576,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC14.mp4"
+        },
+        {
+          "name": "Popeye/Aladdin and His Wonderful Lamp.ia.mp4",
+          "format": "h.264 IA",
+          "size": 489783200,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/Popeye/Aladdin%20and%20His%20Wonderful%20Lamp.ia.mp4"
+        },
+        {
+          "name": "Popeye/Aladdin and His Wonderful Lamp.mp4",
+          "format": "MPEG4",
+          "size": 489783200,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/Popeye/Aladdin%20and%20His%20Wonderful%20Lamp.mp4"
+        },
+        {
+          "name": "VOL1_DISC25.mp4",
+          "format": "h.264",
+          "size": 444355871,
+          "url": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC25.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/150-cartoon-classics_202608/VOL1_DISC3.mp4",
+      "validatedAt": "2026-12-18T12:49:52.230436+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:82402036",
       "source": "wikimedia-commons",
       "source_id": "82402036",
@@ -367,6 +435,44 @@
       ],
       "playbackUrl": "https://archive.org/download/1930VintageCartoons/090030SinkinInTheBathtubLt.mp4",
       "validatedAt": "2026-10-21T19:38:28.338123+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin",
+      "title": "1932 Fleischer Screen Song \"When the Red Red Robin Comes Bob Bob Bobbin' Along\"",
+      "description": "<p class=\"MsoNormal\"><b><i><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">Screen Songs</span></i></b><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> are </span><a href=\"https://en.wikipedia.org/wiki/Animation\" title=\"Animation\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">animated\ncartoons</span></a> <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">featuring the famous “</span><a href=\"https://en.wikipedia.org/wiki/Bouncing_ball_(music)\" title=\"Bouncing ball (music)\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">bouncing ball</span></a>” <span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\">produced\nby Max </span><a href=\"https://en.wikipedia.org/wiki/Fleischer_Studios\" title=\"Fleischer Studios\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Fleischer</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> and\ndistributed by </span><a href=\"https://en.wikipedia.org/wiki/Paramount_Pictures\" title=\"Paramount Pictures\" rel=\"ugc nofollow\"><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, sans-serif;background:#ffffff;\">Paramount Pictures</span></a><span style=\"font-size:10.5pt;line-height:115%;font-family:Arial, 'sans-serif';background:#ffffff;\"> between\n1929 and 1938. The cartoons are sing-alongs featuring popular song hits of the\nday along with the ethnic stereotypes and humor typical of the era in which\nthey were produced. In the 1930s, the series began to\nfeature current popular musical guest stars such as Cab Calloway, Rudy\nVallee and Ethel Merman. In the 1950s, the series was syndicated to television\nby UM&M/National Telefilm Associates.</span></p><p></p>",
+      "year": "",
+      "creator": "",
+      "subject": "Max Fleischer, Bouncing Ball, Animated Cartoons, Screen Songs, Popular Songs",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin",
+      "thumbnail": "https://archive.org/services/img/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1932 Fleischer Screen Song-When the Red Red Robin Comes Bob Bob Bobbin.mp4",
+          "format": "h.264",
+          "size": 41231068,
+          "url": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.mp4"
+        },
+        {
+          "name": "1932 Fleischer Screen Song-When the Red Red Robin Comes Bob Bob Bobbin.mpg",
+          "format": "MPEG2",
+          "size": 358457344,
+          "url": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.mpg"
+        },
+        {
+          "name": "1932 Fleischer Screen Song-When the Red Red Robin Comes Bob Bob Bobbin.ogv",
+          "format": "Ogg Video",
+          "size": 29599925,
+          "url": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1932FleischerScreenSongWhenTheRedRedRobinComesBobBobBobbin/1932%20Fleischer%20Screen%20Song-When%20the%20Red%20Red%20Robin%20Comes%20Bob%20Bob%20Bobbin.mp4",
+      "validatedAt": "2026-12-18T12:49:51.824678+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -10727,6 +10833,75 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "felix-the-cat-1990s-tv-prints",
+      "title": "Felix the Cat: Season 2 (1960) (1990's TV prints)",
+      "description": "<div><div><div><i><b>Felix the Cat</b></i> is an \nAmerican animated series by <b>Trans-Lux</b>, which aired in syndication from \n1958-10-02 – 1960-05-13. The series was syndicated again by <b>Broadway \nVideo</b> in the 1990s. The series was a revival of the <i><b>\"Felix the Cat\"</b></i> \nfranchise, and introduced many well-known aspects of the franchise, such\n as Felix's \"Magic Bag of Tricks\".</div><div><br /></div><div>The series \ncenters around <b>Felix the Cat</b>, who goes on many adventures with his Magic\n Bag of Tricks, a satchel that can turn into anything. Most of the \nepisodes feature The Professor, who tries to seize the bag, only to fail\n against Felix's use of the bag.</div>\n</div>\n</div>",
+      "year": "1960",
+      "creator": "Trans-Lux, Paramount Cartoon Studios, Joe Oriolo, NBCUniversal and Broadway Video",
+      "subject": "felix the cat, trans-lux, paramount cartoons, famous studios, joe oriolo, cat, cats, cartoons, 1958, 50's cartoons, 1950's cartoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "detailsUrl": "https://archive.org/details/felix-the-cat-1990s-tv-prints",
+      "thumbnail": "https://archive.org/services/img/felix-the-cat-1990s-tv-prints",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Felix the Cat - Vavoom Learns How to Fish (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 93797279,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Vavoom%20Learns%20How%20to%20Fish%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Vavoom Learns How to Fish (1960).mp4",
+          "format": "MPEG4",
+          "size": 93797279,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Vavoom%20Learns%20How%20to%20Fish%20%281960%29.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix the Cat and the Golden Bug (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 86845489,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20the%20Cat%20and%20the%20Golden%20Bug%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix the Cat and the Golden Bug (1960).mp4",
+          "format": "MPEG4",
+          "size": 86845489,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20the%20Cat%20and%20the%20Golden%20Bug%20%281960%29.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix and the Mid-Evil Ages (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 76421816,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20and%20the%20Mid-Evil%20Ages%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Felix and the Mid-Evil Ages (1960).mp4",
+          "format": "MPEG4",
+          "size": 76421816,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Felix%20and%20the%20Mid-Evil%20Ages%20%281960%29.mp4"
+        },
+        {
+          "name": "Felix the Cat - Out West with Big Brownie (1960).ia.mp4",
+          "format": "h.264 IA",
+          "size": 64293653,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Out%20West%20with%20Big%20Brownie%20%281960%29.ia.mp4"
+        },
+        {
+          "name": "Felix the Cat - Out West with Big Brownie (1960).mp4",
+          "format": "MPEG4",
+          "size": 64293653,
+          "url": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Out%20West%20with%20Big%20Brownie%20%281960%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/felix-the-cat-1990s-tv-prints/Felix%20the%20Cat%20-%20Vavoom%20Learns%20How%20to%20Fish%20%281960%29.ia.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "validatedAt": "2026-12-18T12:49:51.175779+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "FifthColumnMouse19431",
       "title": "Fifth Column Mouse ( 1943) 1",
       "description": "CARTOONS",
@@ -14532,6 +14707,39 @@
       ],
       "playbackUrl": "https://archive.org/download/PBSKidsKCPT201801070219/PBS-Kids-KCPT-2018-01-07-02-19.mp4",
       "validatedAt": "2026-10-21T19:38:05.188708+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "1960KelloggsOKsCerealWithYogiBear",
+      "title": "Kellogg's OK's Cereal with Yogi Bear",
+      "description": "Yogi Bear endorses a defunct cereal in this black-and-white 1960 commercial.<br />",
+      "year": "1960",
+      "creator": "Kellogg's",
+      "subject": "classic tv commercial; cereal; Yogi Bear; cartoons; animated mascot; animation; Kellogg's Cereal; celebrities; 1960; 1960s;",
+      "collection": "vinnierattolle, classic_tv_commercials, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/1960KelloggsOKsCerealWithYogiBear",
+      "thumbnail": "https://archive.org/services/img/1960KelloggsOKsCerealWithYogiBear",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1960 Kellogg's OK's Cereal with Yogi Bear.mp4",
+          "format": "MPEG4",
+          "size": 16295541,
+          "url": "https://archive.org/download/1960KelloggsOKsCerealWithYogiBear/1960%20Kellogg%27s%20OK%27s%20Cereal%20with%20Yogi%20Bear.mp4"
+        },
+        {
+          "name": "1960 Kellogg's OK's Cereal with Yogi Bear.ogv",
+          "format": "Ogg Video",
+          "size": 4546602,
+          "url": "https://archive.org/download/1960KelloggsOKsCerealWithYogiBear/1960%20Kellogg%27s%20OK%27s%20Cereal%20with%20Yogi%20Bear.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/1960KelloggsOKsCerealWithYogiBear/1960%20Kellogg%27s%20OK%27s%20Cereal%20with%20Yogi%20Bear.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-18T12:49:50.482663+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -20120,38 +20328,6 @@
       ],
       "playbackUrl": "https://archive.org/download/SantasSurprise1947ChristmasCartoonHD/Santa%27s%20Surprise%20%281947%29%20-%20Christmas%20cartoon%20%5BHD%5D.MP4",
       "validatedAt": "2026-10-20T16:20:16.905870+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
-      "identifier": "20241005_20241005_1128",
-      "title": "Saturday Morning Cartoons (1993)",
-      "description": "<div>Well, it's Fox Kids but it's still cartoons!</div><div><br /></div><div>1- X-Men</div><div>2- Mighty Morphin Power Rangers<br /></div>",
-      "year": "1993",
-      "creator": "",
-      "subject": "80s, 90s, cartoons, live action, adventure, woc",
-      "collection": "opensource_movies",
-      "mediatype": "movies",
-      "license": "",
-      "detailsUrl": "https://archive.org/details/20241005_20241005_1128",
-      "thumbnail": "https://archive.org/services/img/20241005_20241005_1128",
-      "category": "desenhos",
-      "files": [
-        {
-          "name": "OCWOC 001 - X-Men (x2) & Mighty Morphin Power Rangers (x2) on Fox Kids (1993).ia.mp4",
-          "format": "h.264 IA",
-          "size": 3148080487,
-          "url": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.ia.mp4"
-        },
-        {
-          "name": "OCWOC 001 - X-Men (x2) & Mighty Morphin Power Rangers (x2) on Fox Kids (1993).mp4",
-          "format": "MPEG4",
-          "size": 3148080487,
-          "url": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.mp4"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/20241005_20241005_1128/OCWOC%20001%20-%20X-Men%20%28x2%29%20%26%20Mighty%20Morphin%20Power%20Rangers%20%28x2%29%20on%20Fox%20Kids%20%281993%29.ia.mp4",
-      "validatedAt": "2026-12-02T02:36:36.139707+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

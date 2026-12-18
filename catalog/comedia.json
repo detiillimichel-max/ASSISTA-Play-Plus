@@ -1,8 +1,8 @@
 {
   "category": "comedia",
   "title": "Comédia",
-  "updatedAt": "2026-12-17T13:13:40.472385+00:00",
-  "count": 385,
+  "updatedAt": "2026-12-18T12:52:15.868273+00:00",
+  "count": 386,
   "items": [
     {
       "identifier": "2A.M.InTheSubway1905",
@@ -9441,6 +9441,32 @@
       ],
       "playbackUrl": "https://archive.org/download/napoleon-dynamite-2004.1080p/Napoleon.Dynamite.2004.1080p.BrRip.x264.YIFY.mp4",
       "validatedAt": "2026-10-20T16:30:30.373616+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "nbc-1986-01-16",
+      "title": "NBC Thursday Night Prime Time WBZ Boston (January 16, 1986) WOC",
+      "description": "<div>Ah! Thursday Night in 1986! THE VERY BEST! Sorry, no Cosby here!<br /></div><div><br /></div><div>1- Family Ties</div><div>2- Cheers</div><div>3- Night Court</div><div>4- Hill Street Blues</div><div><br /></div><div><br /></div><div>5- WBZ 11pm News</div><div><br /></div><div>6- The Tonight Show Starring Johnny Carson JOHN has a great human Halley's Comet Michael Douglas Joanna Kearns and the New York Saxophone Quartet with Dick Hymen.</div><div><br /></div><div>7 Late Night with David Letterman NFK Great Art Donovan a REAK NFK Player who has GREAT STORIES! Don King and Elaine Boosler a TRUE legend but doesn't make this clip....sorry! Oh and last but not least Eddie Cohen who owns a novelties store the legendary 'The Funny Store'<br /></div><div><br /></div><div><br /></div>",
+      "year": "1986",
+      "creator": "",
+      "subject": "80s, late night, tv, comedy, music, variety, woc",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/nbc-1986-01-16",
+      "thumbnail": "https://archive.org/services/img/nbc-1986-01-16",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "NBC 1986-01-16.mp4",
+          "format": "MPEG4",
+          "size": 6650511583,
+          "url": "https://archive.org/download/nbc-1986-01-16/NBC%201986-01-16.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/nbc-1986-01-16/NBC%201986-01-16.mp4",
+      "validatedAt": "2026-12-18T12:50:13.197982+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
