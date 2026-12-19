@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-18T12:52:15.868273+00:00",
-  "count": 445,
+  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
+  "count": 455,
   "items": [
     {
       "identifier": "xd-38664-storyof-civilization-the-oceans-vwr",
@@ -432,6 +432,34 @@
       ],
       "playbackUrl": "https://collections.smvk.se/carlotta-em/web/image/blob/4147290/2019-0001_AWAYAWAY-fragorochsvar.mp4",
       "validatedAt": "2026-10-21T19:48:33.485863+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:115473",
+      "source": "pixabay",
+      "source_id": "115473",
+      "title": "abandoned, overgrown, sunlight, ruins, decay, nature, rubble, desolation, empty, broken, wasteland, overgrowth, debris, derelict, ruined, history, haunting, reclaim, structure, stillness",
+      "description": "",
+      "creator": "Matthias_Groeneveld",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-115473/",
+      "sourceUrl": "https://pixabay.com/videos/id-115473/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682924+00:00",
+      "files": [
+        {
+          "name": "abandoned, overgrown, sunlight, ruins, decay, nature, rubble, desolation, empty, broken, wasteland, overgrowth, debris, derelict, ruined, history, haunting, reclaim, structure, stillness",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/04/29/115473-704747962_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/04/29/115473-704747962_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074376+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -1993,6 +2021,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:30087",
+      "source": "pixabay",
+      "source_id": "30087",
+      "title": "antique map, Middle East, Persian Gulf, Iran, Iraq, Saudi Arabia, Arabian Peninsula, Asia, geography, cartography, vintage, paper, close-up, shallow depth of field, sepia tone, map detail, historical map, Tehran, Baghdad, Kuwait",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-30087/",
+      "sourceUrl": "https://pixabay.com/videos/id-30087/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682858+00:00",
+      "files": [
+        {
+          "name": "antique map, Middle East, Persian Gulf, Iran, Iraq, Saudi Arabia, Arabian Peninsula, Asia, geography, cartography, vintage, paper, close-up, shallow depth of field, sepia tone, map detail, historical map, Tehran, Baghdad, Kuwait",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/12/11/30087-379047811_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/12/11/30087-379047811_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074359+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "aoe2civilizationoverviews",
       "title": "AoE2 Civilization Overviews",
       "description": "<span style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:16px;background-color:rgb(255,255,255);\">Link to YouTube playlist: </span><a href=\"https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V\" rel=\"ugc nofollow\">https://www.youtube.com/playlist?list=PL6co4ILAvwIDNC8TfoJSIRFNn01f2x_4V</a><div style=\"color:rgb(51,51,51);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><br /><div><div><span style=\"font-family:Roboto, arial, sans-serif;font-size:16px;\">Videos created by Spirit Of The Law. </span><font color=\"#333333\" face=\"Roboto, arial, sans-serif\"><span style=\"font-size:16px;\">Rights to the gameplay footage belongs to Microsoft Studios.</span></font></div></div></div>",
@@ -3502,6 +3558,34 @@
       "playbackUrl": "https://archive.org/download/cleopatra-mini-series-1999/Cleopatra%20-%20Mini-Series%201999.mp4",
       "validatedAt": "2026-10-20T16:31:02.490479+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:272520",
+      "source": "pixabay",
+      "source_id": "272520",
+      "title": "Colosseum, Rome, Italy, ancient, Roman, amphitheater, landmark, aerial, drone, dusk, architecture, historic, ruin, arena, oval, stone, illuminated, tourism, cityscape, traffic",
+      "description": "",
+      "creator": "TungArt7",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-272520/",
+      "sourceUrl": "https://pixabay.com/videos/id-272520/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682915+00:00",
+      "files": [
+        {
+          "name": "Colosseum, Rome, Italy, ancient, Roman, amphitheater, landmark, aerial, drone, dusk, architecture, historic, ruin, arena, oval, stone, illuminated, tourism, cityscape, traffic",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2025/04/17/272520_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2025/04/17/272520_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074371+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -7299,6 +7383,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:326739",
+      "source": "pixabay",
+      "source_id": "326739",
+      "title": "Japanese castle, castle, Himeji Castle, world heritage, historical architecture, dawn, crescent moon, Japan, night sky, landmark, tourist attraction, white walls, pagoda style, fortress, scenic view, Japanese history, premodern Japan, moonlight, skyline, cultural site",
+      "description": "",
+      "creator": "Kanenori",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-326739/",
+      "sourceUrl": "https://pixabay.com/videos/id-326739/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682870+00:00",
+      "files": [
+        {
+          "name": "Japanese castle, castle, Himeji Castle, world heritage, historical architecture, dawn, crescent moon, Japan, night sky, landmark, tourist attraction, white walls, pagoda style, fortress, scenic view, Japanese history, premodern Japan, moonl",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/01/09/326739_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/01/09/326739_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074364+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-njYpqpaf2dI",
       "title": "Jay Dyer - How the Elite Uses Sexual Abuse for Control in Hollywood, Politics and Media",
       "description": "Jay Dyer is a public speaker, lecturer, comedian and author of Esoteric Hollywood: Sex, Cults and Symbols in Film, as well as the host of the JaysAnalysis Podcast/Esoteric Hollywood. He is also a regular contributor to 21stCenturyWire, Soul of the East and the Espionage History Archive. Jay's work covers a wide variety of subjects, including metaphysics, film analysis, theology, geopolitics, literature, and history.\n\nJay returns to Red Ice to discuss sexual abuse in Hollywood, left-wing hypocrisy, smart cities, and much more. First, we talk about the recent developments in the Weinstein scandal. Jay tells us that we can’t be too surprised, for this type of deviancy has been a defining part of Hollywood for quite some time. We then discuss how the elite use sex to gain control over actors, politicians, and other people of influence. Later, we consider the way the Left has responded to the accusations that have been leveled against Kevin Spacey. The show also explores smart cities, artificial intelligence, and the future of human civilization.\n\nSupport our work: https://paypal.me/redice\n\nHelp keep us ad free, sign up for a membership at http://www.redicemembers.com. You'll receive full access to our extensive archives. Stream or download over 1400 programs, including radio, video, TV segments & Weekend Warrior.\n\nMore Red Ice TV & Radio: https://redice.tv/\nFollow us on Twitter: https://twitter.com/redicetv\nLike us on Facebook: https://facebook.com/RedIceCreations\nListen to us on Spreaker: https://www.spreaker.com/show/red-ice-radio_1\nSubscribe to our YouTube: https://youtube.com/user/RedIceRadio\nRSS feeds: https://redice.tv/rss <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=njYpqpaf2dI\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=njYpqpaf2dI</a><br />Uploader: <a href=\"http://www.youtube.com/user/RedIceRadio\" rel=\"ugc nofollow\">Red Ice TV</a>",
@@ -9205,6 +9317,62 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:130073",
+      "source": "pixabay",
+      "source_id": "130073",
+      "title": "mosque, islamic, landscape, desert, sunset, architecture, cultural, heritage, religious, serene, peaceful, spiritual, remote, history, dome, sky, building, nature, structure, tradition",
+      "description": "",
+      "creator": "samirsmier",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-130073/",
+      "sourceUrl": "https://pixabay.com/videos/id-130073/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682973+00:00",
+      "files": [
+        {
+          "name": "mosque, islamic, landscape, desert, sunset, architecture, cultural, heritage, religious, serene, peaceful, spiritual, remote, history, dome, sky, building, nature, structure, tradition",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/03/130073-746154332_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/03/130073-746154332_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074392+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:34260",
+      "source": "pixabay",
+      "source_id": "34260",
+      "title": "mosque, minaret, Islam, Islamic architecture, religion, Muslim, night, starry sky, star, illumination, courtyard, historic architecture, stone building, tower, prayer, faith, sacred place, exterior, warm light, nightscape",
+      "description": "",
+      "creator": "DesignwithRiyas",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-34260/",
+      "sourceUrl": "https://pixabay.com/videos/id-34260/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682941+00:00",
+      "files": [
+        {
+          "name": "mosque, minaret, Islam, Islamic architecture, religion, Muslim, night, starry sky, star, illumination, courtyard, historic architecture, stone building, tower, prayer, faith, sacred place, exterior, warm light, nightscape",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074381+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "ancient-egypt-6-dreams-and-rituals",
       "title": "Music of Ancient Egypt",
       "description": "Music of Ancient Egypt",
@@ -10816,6 +10984,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:30096",
+      "source": "pixabay",
+      "source_id": "30096",
+      "title": "Poseidon, Greek mythology, statue, trident, Greek god, sculpture, ancient Greece, marble, bearded, male figure, blue sky, cloud, low angle, camera pan, sunlight, outdoor, monument, architecture, tourism, classical, blue, golden",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-30096/",
+      "sourceUrl": "https://pixabay.com/videos/id-30096/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682989+00:00",
+      "files": [
+        {
+          "name": "Poseidon, Greek mythology, statue, trident, Greek god, sculpture, ancient Greece, marble, bearded, male figure, blue sky, cloud, low angle, camera pan, sunlight, outdoor, monument, architecture, tourism, classical, blue, golden",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/12/11/30096-379047838_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/12/11/30096-379047838_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074402+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:136698770",
       "source": "wikimedia-commons",
       "source_id": "136698770",
@@ -11131,6 +11327,62 @@
       "playbackUrl": "https://archive.org/download/RogueValleyMetaphysicalLibrary/2004-RogueValleyMetaphysicalLibrary-HarameinNassim.mp4",
       "validatedAt": "2026-10-20T16:33:24.769203+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:33241",
+      "source": "pixabay",
+      "source_id": "33241",
+      "title": "roman, ruins, rome, colosseum, archaeology, architecture, italy, ruins, ancient, mediterranean, stone, building, history, landmark, travel, heritage, classical, arch, historic, column",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-33241/",
+      "sourceUrl": "https://pixabay.com/videos/id-33241/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682957+00:00",
+      "files": [
+        {
+          "name": "roman, ruins, rome, colosseum, archaeology, architecture, italy, ruins, ancient, mediterranean, stone, building, history, landmark, travel, heritage, classical, arch, historic, column",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/03/04/33241-395657683_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/03/04/33241-395657683_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074386+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:39778",
+      "source": "pixabay",
+      "source_id": "39778",
+      "title": "Rome, Italy, Piazza Navona, Sant'Agnese in Agone, baroque, church, architecture, obelisk, fountain, sculpture, dome, facade, historic, landmark, tourism, travel, square, stone, low-angle, blue-sky",
+      "description": "",
+      "creator": "P_Wagenmakers",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-39778/",
+      "sourceUrl": "https://pixabay.com/videos/id-39778/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682996+00:00",
+      "files": [
+        {
+          "name": "Rome, Italy, Piazza Navona, Sant'Agnese in Agone, baroque, church, architecture, obelisk, fountain, sculpture, dome, facade, historic, landmark, tourism, travel, square, stone, low-angle, blue-sky",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/05/22/39778-424022635_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/05/22/39778-424022635_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074407+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -12039,6 +12291,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2020/05/02/37857-415200822_large.mp4",
       "validatedAt": "2026-11-10T15:00:58.834097+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:51132",
+      "source": "pixabay",
+      "source_id": "51132",
+      "title": "stone, statue, wall, facade, europe, art, lion, throne, bologna, sculpture, figure, fantasy, face, history, mythology, god, archaeology, greek, heritage, decor",
+      "description": "",
+      "creator": "caelan",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-51132/",
+      "sourceUrl": "https://pixabay.com/videos/id-51132/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.682980+00:00",
+      "files": [
+        {
+          "name": "stone, statue, wall, facade, europe, art, lion, throne, bologna, sculpture, figure, fantasy, face, history, mythology, god, archaeology, greek, heritage, decor",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/09/29/51132-463106386_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/09/29/51132-463106386_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074397+00:00",
       "moderationPolicy": "paused"
     },
     {

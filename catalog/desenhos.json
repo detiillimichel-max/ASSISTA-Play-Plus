@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-18T12:52:15.868273+00:00",
-  "count": 593,
+  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
+  "count": 602,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -2473,6 +2473,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Animation_Of_Webb%27s_Orbit.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-27T12:20:12.885451+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:92779895",
+      "source": "wikimedia-commons",
+      "source_id": "92779895",
+      "title": "Animation visualising BepiColombo's journey to Mercury.webm",
+      "description": "",
+      "creator": "European Space Agency",
+      "category": "desenhos",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Animation_visualising_BepiColombo%27s_journey_to_Mercury.webm/500px-Animation_visualising_BepiColombo%27s_journey_to_Mercury.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AAnimation_visualising_BepiColombo%27s_journey_to_Mercury.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnimation_visualising_BepiColombo%27s_journey_to_Mercury.webm",
+      "license": "CC BY-SA 3.0 igo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-19T12:19:58.010230+00:00",
+      "files": [
+        {
+          "name": "Animation visualising BepiColombo's journey to Mercury.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Animation_visualising_BepiColombo%27s_journey_to_Mercury.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Animation_visualising_BepiColombo%27s_journey_to_Mercury.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-19T12:22:36.074449+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -4987,6 +5015,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:212710",
+      "source": "pixabay",
+      "source_id": "212710",
+      "title": "blue flame, fire, flame, animated, 2D animation, cartoon, illustration, hand-drawn, black background, isolated, flicker, spark, magic, fantasy, spell, wizard, energy, glow, burning, supernatural",
+      "description": "",
+      "creator": "Chris2Far",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-212710/",
+      "sourceUrl": "https://pixabay.com/videos/id-212710/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:29.259001+00:00",
+      "files": [
+        {
+          "name": "blue flame, fire, flame, animated, 2D animation, cartoon, illustration, hand-drawn, black background, isolated, flicker, spark, magic, fantasy, spell, wizard, energy, glow, burning, supernatural",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/05/20/212710_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/05/20/212710_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074428+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "blues-clues-1",
       "title": "Blue's Clues (UK Version!)",
       "description": "The UK version of <i>Blue's Clues</i> is extremely rare, but here are all the episodes from the recorded tapes I had as a child, taken from various airings on Nickelodeon and Nick Jr. in 2000. (Other shows are present due to the nature of recorded tapes.) The official UK VHS release <i>Blue's Safari </i>is also included.",
@@ -5635,6 +5691,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-12-06T15:42:23.807281+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:1437",
+      "source": "pixabay",
+      "source_id": "1437",
+      "title": "candle, animated, blow, party, birthday, flame, light, wax, drawing, fume, festive, celebration, dark, smoke, extinguish, animation, night, warm, joy, event",
+      "description": "",
+      "creator": "Vimeo-Free-Videos",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1437/",
+      "sourceUrl": "https://pixabay.com/videos/id-1437/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:29.258969+00:00",
+      "files": [
+        {
+          "name": "candle, animated, blow, party, birthday, flame, light, wax, drawing, fume, festive, celebration, dark, smoke, extinguish, animation, night, warm, joy, event",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/11/28/1437-147170155_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/11/28/1437-147170155_medium.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074412+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -6983,6 +7067,34 @@
       "playbackUrl": "https://archive.org/download/a-flintstone-christmas/A%20Flintstone%20Christmas.mp4",
       "validatedAt": "2026-10-20T16:20:06.236629+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:54032",
+      "source": "pixabay",
+      "source_id": "54032",
+      "title": "Christmas tree, Christmas, holiday, winter, sparkle, glitter, star, light, glowing, animation, abstract, festive, decoration, celebration, white, dark background, particle, twinkle, seasonal, formation",
+      "description": "",
+      "creator": "viziter",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-54032/",
+      "sourceUrl": "https://pixabay.com/videos/id-54032/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:29.258978+00:00",
+      "files": [
+        {
+          "name": "Christmas tree, Christmas, holiday, winter, sparkle, glitter, star, light, glowing, animation, abstract, festive, decoration, celebration, white, dark background, particle, twinkle, seasonal, formation",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/11/01/54032-476396483_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/11/01/54032-476396483_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074418+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -9980,6 +10092,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "EarthwormJimCartoonDVD2",
+      "title": "Earthworm Jim cartoon - DVD 2",
+      "description": "",
+      "year": "",
+      "creator": "",
+      "subject": "earthworm jim;cartoons;video games;dvds",
+      "collection": "video_blender",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/EarthwormJimCartoonDVD2",
+      "thumbnail": "https://archive.org/services/img/EarthwormJimCartoonDVD2",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VTS_03_5.mp4",
+          "format": "h.264",
+          "size": 158968187,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_5.mp4"
+        },
+        {
+          "name": "VTS_03_4.mp4",
+          "format": "h.264",
+          "size": 158164701,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_4.mp4"
+        },
+        {
+          "name": "VTS_03_6.mp4",
+          "format": "h.264",
+          "size": 158082935,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_6.mp4"
+        },
+        {
+          "name": "VTS_03_2.mp4",
+          "format": "h.264",
+          "size": 157916604,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_2.mp4"
+        },
+        {
+          "name": "VTS_03_3.mp4",
+          "format": "h.264",
+          "size": 157663078,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_3.mp4"
+        },
+        {
+          "name": "VTS_03_1.mp4",
+          "format": "h.264",
+          "size": 156277751,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_1.mp4"
+        },
+        {
+          "name": "VTS_03_7.mp4",
+          "format": "h.264",
+          "size": 124017988,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_7.mp4"
+        },
+        {
+          "name": "VTS_01_0.mp4",
+          "format": "h.264",
+          "size": 987680,
+          "url": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_01_0.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/EarthwormJimCartoonDVD2/VTS_03_5.mp4",
+      "validatedAt": "2026-12-19T12:13:55.138625+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "EarthwormJimCartoonDVD3",
       "title": "Earthworm Jim cartoon - DVD 3",
       "description": "",
@@ -11705,6 +11885,72 @@
       "playbackUrl": "https://archive.org/download/Galtar/G%3A/Videos/Downloads/Galtar%20and%20the%20Golden%20Lance/Galtar%20and%20the%20Golden%20Lance%20-%20S01E12%20-%20Falca%20Priestess%20of%20Prey.ia.mp4",
       "validatedAt": "2026-12-05T15:41:22.537929+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "GeraldMcboingBoing",
+      "title": "Gerald Mcboing Boing",
+      "description": "This one isn't seen much. It is a classic",
+      "year": "",
+      "creator": "Jolly Frolics",
+      "subject": "Classic cartoons; classic television programs; Gerald Mcboing Boing; Vintage Cartoons",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/GeraldMcboingBoing",
+      "thumbnail": "https://archive.org/services/img/GeraldMcboingBoing",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "RareLostCartoonsAndKidsShows-ColumbiaPictures-Upa-JollyFrolics-06-GeraldMcboingBoing1951.mp4",
+          "format": "h.264",
+          "size": 40639284,
+          "url": "https://archive.org/download/GeraldMcboingBoing/RareLostCartoonsAndKidsShows-ColumbiaPictures-Upa-JollyFrolics-06-GeraldMcboingBoing1951.mp4"
+        },
+        {
+          "name": "RareLostCartoonsAndKidsShows-ColumbiaPictures-Upa-JollyFrolics-06-GeraldMcboingBoing1951.mpg",
+          "format": "MPEG1",
+          "size": 72299640,
+          "url": "https://archive.org/download/GeraldMcboingBoing/RareLostCartoonsAndKidsShows-ColumbiaPictures-Upa-JollyFrolics-06-GeraldMcboingBoing1951.mpg"
+        },
+        {
+          "name": "RareLostCartoonsAndKidsShows-ColumbiaPictures-Upa-JollyFrolics-06-GeraldMcboingBoing1951.ogv",
+          "format": "Ogg Video",
+          "size": 30810769,
+          "url": "https://archive.org/download/GeraldMcboingBoing/RareLostCartoonsAndKidsShows-ColumbiaPictures-Upa-JollyFrolics-06-GeraldMcboingBoing1951.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/GeraldMcboingBoing/RareLostCartoonsAndKidsShows-ColumbiaPictures-Upa-JollyFrolics-06-GeraldMcboingBoing1951.mp4",
+      "validatedAt": "2026-12-19T12:13:58.859366+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:214500",
+      "source": "pixabay",
+      "source_id": "214500",
+      "title": "girl, study, relaxing, alone, anime, peaceful, loop, desk, lamp, night, cityscape, window, books, writing, bedroom, cozy, focus, quiet, academic, animation",
+      "description": "",
+      "creator": "Earth_to_Infinity",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-214500/",
+      "sourceUrl": "https://pixabay.com/videos/id-214500/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:29.259009+00:00",
+      "files": [
+        {
+          "name": "girl, study, relaxing, alone, anime, peaceful, loop, desk, lamp, night, cityscape, window, books, writing, bedroom, cozy, focus, quiet, academic, animation",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/05/30/214500_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/05/30/214500_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074433+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -16434,6 +16680,34 @@
       "playbackUrl": "https://archive.org/download/MiltonTheMonsterInZeldaTheZombie/RareLostCartoonsAndKidsShows-MiltonTheMonster1965-ZeldaTheZombiedvd.mp4",
       "validatedAt": "2026-10-20T16:21:02.249243+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:179940761",
+      "source": "wikimedia-commons",
+      "source_id": "179940761",
+      "title": "Moon 360 animation 4k.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+      "category": "desenhos",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Moon_360_animation_4k.webm/500px-Moon_360_animation_4k.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AMoon_360_animation_4k.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMoon_360_animation_4k.webm",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-19T12:19:58.010369+00:00",
+      "files": [
+        {
+          "name": "Moon 360 animation 4k.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Moon_360_animation_4k.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Moon_360_animation_4k.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-19T12:22:36.074477+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -21372,6 +21646,34 @@
       "playbackUrl": "https://archive.org/download/SnowWhiteHappilyEverAfter1993/Snow%20White%20Happily%20Ever%20After%20%281993%29.mp4",
       "validatedAt": "2026-10-20T16:21:06.972692+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:6310",
+      "source": "pixabay",
+      "source_id": "6310",
+      "title": "snowflake, snowfall, winter, Christmas, holiday, animation, motion-graphic, black-background, monochrome, white, gray, falling, festive, seasonal, cold, overlay, loop, decorative, weather, frost, snow, seamless-loop",
+      "description": "",
+      "creator": "knoxi",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-6310/",
+      "sourceUrl": "https://pixabay.com/videos/id-6310/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:29.258993+00:00",
+      "files": [
+        {
+          "name": "snowflake, snowfall, winter, Christmas, holiday, animation, motion-graphic, black-background, monochrome, white, gray, falling, festive, seasonal, cold, overlay, loop, decorative, weather, frost, snow, seamless-loop",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/11/09/6310-190925747_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/11/09/6310-190925747_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074423+00:00",
       "moderationPolicy": "paused"
     },
     {

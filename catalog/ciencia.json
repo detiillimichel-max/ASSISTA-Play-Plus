@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-18T12:52:15.868273+00:00",
-  "count": 498,
+  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
+  "count": 512,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -2192,6 +2192,62 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:140733",
+      "source": "pixabay",
+      "source_id": "140733",
+      "title": "black hole, cosmic event, space, universe, stars, astronomy, gravitational waves, astrophysics, galaxy, interstellar, celestial, space phenomenon, space science, cosmos, stellar, science, cosmic collision, black hole merger, space exploration, space time",
+      "description": "",
+      "creator": "AiVreaSaStii",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-140733/",
+      "sourceUrl": "https://pixabay.com/videos/id-140733/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.160606+00:00",
+      "files": [
+        {
+          "name": "black hole, cosmic event, space, universe, stars, astronomy, gravitational waves, astrophysics, galaxy, interstellar, celestial, space phenomenon, space science, cosmos, stellar, science, cosmic collision, black hole merger, space explorati",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/11/27/140733-775596128_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/11/27/140733-775596128_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074256+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:145577",
+      "source": "pixabay",
+      "source_id": "145577",
+      "title": "black hole, space, cosmos, universe, galaxy, accretion disk, event horizon, planet, asteroid, debris, star, orbit, deep space, celestial, cosmic portal, glowing ring, orange, science fiction, 3D rendering, space visualization",
+      "description": "",
+      "creator": "LiveWallpapers4K",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-145577/",
+      "sourceUrl": "https://pixabay.com/videos/id-145577/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.646081+00:00",
+      "files": [
+        {
+          "name": "black hole, space, cosmos, universe, galaxy, accretion disk, event horizon, planet, asteroid, debris, star, orbit, deep space, celestial, cosmic portal, glowing ring, orange, science fiction, 3D rendering, space visualization",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/01/06/145577-787059325_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/01/06/145577-787059325_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074273+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:139586",
       "source": "pixabay",
       "source_id": "139586",
@@ -2388,6 +2444,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:206173",
+      "source": "pixabay",
+      "source_id": "206173",
+      "title": "brain, human brain, brain anatomy, neuroscience, cognition, thought, mind, memory, intelligence, knowledge, creativity, 3D animation, rotation, glowing, blue light, purple light, black background, cerebrum, cerebellum, brainstem, medical illustration",
+      "description": "",
+      "creator": "TiagoLevi351",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-206173/",
+      "sourceUrl": "https://pixabay.com/videos/id-206173/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:27.637219+00:00",
+      "files": [
+        {
+          "name": "brain, human brain, brain anatomy, neuroscience, cognition, thought, mind, memory, intelligence, knowledge, creativity, 3D animation, rotation, glowing, blue light, purple light, black background, cerebrum, cerebellum, brainstem, medical il",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/03/30/206173_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/03/30/206173_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074323+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:159049",
       "source": "pixabay",
       "source_id": "159049",
@@ -2537,6 +2621,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Built_to_Explore_NASA%27s_Deep-Space_Rocket%2C_the_Space_Launch_System_%28740786151978%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-21T19:48:33.484889+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:4058",
+      "source": "pixabay",
+      "source_id": "4058",
+      "title": "cartoon, boy, human body, anatomy, organ, heart, kidney, liver, stomach, lung, brain, intestine, digestive system, respiratory system, circulatory system, biology, medical education, illustration, animation, internal organ",
+      "description": "",
+      "creator": "F1Digitals",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-4058/",
+      "sourceUrl": "https://pixabay.com/videos/id-4058/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:27.637253+00:00",
+      "files": [
+        {
+          "name": "cartoon, boy, human body, anatomy, organ, heart, kidney, liver, stomach, lung, brain, intestine, digestive system, respiratory system, circulatory system, biology, medical education, illustration, animation, internal organ",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/07/28/4058-176749056_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/07/28/4058-176749056_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074335+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -3559,6 +3671,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:2611",
+      "source": "pixabay",
+      "source_id": "2611",
+      "title": "earth, space, night, city, lights, satellite, orbit, planet, atmosphere, globe, view, aerial, darkness, clouds, continuous, astronomy, sunrise, glow, horizon, patterns",
+      "description": "",
+      "creator": "993199",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2611/",
+      "sourceUrl": "https://pixabay.com/videos/id-2611/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.646110+00:00",
+      "files": [
+        {
+          "name": "earth, space, night, city, lights, satellite, orbit, planet, atmosphere, globe, view, aerial, darkness, clouds, continuous, astronomy, sunrise, glow, horizon, patterns",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/03/30/2611-865412751_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/03/30/2611-865412751_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074279+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:1175",
       "source": "pixabay",
       "source_id": "1175",
@@ -4108,6 +4248,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Explore_NASA%E2%80%99s_70-Meter_Deep_Space_Communications_Dish_%28360%C2%B0_Video%29_%28dsn-communicate-3%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-21T19:48:33.484900+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:891",
+      "source": "pixabay",
+      "source_id": "891",
+      "title": "explosion, futuristic, cosmos, endless, technology, waves, abstract, blue, lights, tech, electricity, background, neon, design, modern, science, lines, computer-science, network, electronics",
+      "description": "",
+      "creator": "Vimeo-Free-Videos",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-891/",
+      "sourceUrl": "https://pixabay.com/videos/id-891/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.160565+00:00",
+      "files": [
+        {
+          "name": "explosion, futuristic, cosmos, endless, technology, waves, abstract, blue, lights, tech, electricity, background, neon, design, modern, science, lines, computer-science, network, electronics",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/10/03/891-141277507_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/10/03/891-141277507_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074239+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -6183,6 +6351,44 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv",
+      "title": "JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv",
+      "description": "SPACE SHUTTLE COLUMBIA: THE SECOND FLIGHT\nJSC 818 - (1982) - 28 1/2 Minutes - \nAstronauts: Joe H. Engle and Richard H. Truly\nLaunch date: November 12, 1981\nCovers unprecedented second launch of the Space Shuttle Columbia, the world's first reusable spacecraft. Also includes the events leading up to the second launch, major crew activities on-orbit, and landing.",
+      "year": "1982",
+      "creator": "NASA/JSC",
+      "subject": "NASA; Columbia; Eagle; Truly; shuttle",
+      "collection": "nasa, johnsonspacecentervideocollection",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv",
+      "thumbnail": "https://archive.org/services/img/JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv",
+      "category": "ciencia",
+      "files": [
+        {
+          "name": "Jsc-818_spaceShuttleColumbiaSecondFlight.mp4",
+          "format": "h.264",
+          "size": 177695295,
+          "url": "https://archive.org/download/JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv/Jsc-818_spaceShuttleColumbiaSecondFlight.mp4"
+        },
+        {
+          "name": "Jsc-818_spaceShuttleColumbiaSecondFlight_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 124753383,
+          "url": "https://archive.org/download/JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv/Jsc-818_spaceShuttleColumbiaSecondFlight_512kb.mp4"
+        },
+        {
+          "name": "Jsc-818_spaceShuttleColumbiaSecondFlight.ogv",
+          "format": "Ogg Video",
+          "size": 145504776,
+          "url": "https://archive.org/download/JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv/Jsc-818_spaceShuttleColumbiaSecondFlight.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/JSC_818_Space_Shuttle_Columbia_Second_Flight.wmv/Jsc-818_spaceShuttleColumbiaSecondFlight.mp4",
+      "validatedAt": "2026-12-19T12:19:09.776463+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "JSC_852_Building_Toward_New_Heights.wmv",
       "title": "JSC_852_Building_Toward_New_Heights.wmv",
       "description": "JSC 852 - (1987) - 28 1/2 Minutes - \nTo realize the goals of lunar colonies and Space Station, humans must first adapt to working in the space environment. This program showcases the on-orbit work already accomplished by Shuttle astronauts including testing the Manned Maneuvering Unit on flight 41-B, repairing the Solar Maximum satellite on flight 41-C, retrieving two communications satellites on flight 51-A, \"fly-swatting\" the SYNCOM satellite on flight 51-D, and salvaging the very same satellite on flight 51-I.",
@@ -6547,6 +6753,34 @@
       "playbackUrl": "https://archive.org/download/carl-sagans-cosmos-episode-7-the-backbone-of-night/Sounds%20Of%20Cosmos%20-%20Music%20from%20the%20original%20PBS%20version.mp4",
       "validatedAt": "2026-10-20T16:37:12.039816+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:4731",
+      "source": "pixabay",
+      "source_id": "4731",
+      "title": "laptop, computer, keyboard, typing, hand, finger, screen, notebook computer, technology, work, office, internet, digital, portable, close-up, monochrome, black and white, side view, data entry, productivity, electronics",
+      "description": "",
+      "creator": "Coverr-Free-Footage",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-4731/",
+      "sourceUrl": "https://pixabay.com/videos/id-4731/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:27.637243+00:00",
+      "files": [
+        {
+          "name": "laptop, computer, keyboard, typing, hand, finger, screen, notebook computer, technology, work, office, internet, digital, portable, close-up, monochrome, black and white, side view, data entry, productivity, electronics",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/08/22/4731-179738656_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/08/22/4731-179738656_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074329+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -7161,6 +7395,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483998+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:122233",
+      "source": "pixabay",
+      "source_id": "122233",
+      "title": "library, bookstore, book, reading, reader, bookshelf, study, education, learning, literature, knowledge, research, browsing, indoor, aisle, concentration, standing, young man, open book, quiet",
+      "description": "",
+      "creator": "Sang_Soi",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-122233/",
+      "sourceUrl": "https://pixabay.com/videos/id-122233/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:27.637260+00:00",
+      "files": [
+        {
+          "name": "library, bookstore, book, reading, reader, bookshelf, study, education, learning, literature, knowledge, research, browsing, indoor, aisle, concentration, standing, young man, open book, quiet",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/06/27/122233-724743712_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/06/27/122233-724743712_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074340+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -10985,75 +11247,6 @@
       "moderationPolicy": "paused"
     },
     {
-      "identifier": "NASA-Orion-Resource-Reel",
-      "title": "NASA Orion Resource Reel",
-      "description": "<p class=\"MsoNormal\"><b><span style=\"font-size:10.5pt;font-family:Helvetica, sans-serif;color:#1C1E21;background:#FFFFFF;\">Artemis I Orion spacecraft is ready for\nenvironmental testing at Plum Brook Station</span></b></p><p></p><p>Download: <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/PBS_b-roll4k%20edit%20for%20social.mp4\" rel=\"ugc nofollow\">download</a></p><p class=\"MsoNormal\" style=\"background:#FFFFFF;\"><span style=\"font-size:10.5pt;font-family:inherit;color:#1C1E21;\">NASA’s Orion spacecraft–the crew module and\nEuropean-built service module—was lifted into a thermal cage and readied for\nits move into the vacuum chamber at NASA’s Plum Brook Station for testing. Testing\nbegins with a 60-day thermal test, where the spacecraft will be subjected to\ntemperatures ranging from -250 to 300-degrees Fahrenheit to ensure it can\nwithstand the harsh environment of space during Artemis missions. These extreme\ntemperatures simulate flying in-and-out of sunlight and shadow in space using Heat\nFlux, a specially-designed system that heats specific parts of the spacecraft\nat any given time. Orion will also be surrounded on all sides by a set of large\npanels, called a cryogenic-shroud, that will provide the cold background\ntemperatures of space.</span></p><p class=\"MsoNormal\"></p><p></p><hr /><p><b style=\"font-size:16px;\">Camera Captures Orion Abort Test Mid-Air</b><br /></p>\n<p>\nDownload: <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/SI009M-clip_h264.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nDuring the successful test of Orion’s launch abort system, known as Ascent Abort-2, a camera mounted on a ring connecting the crew module and launch abort system to its booster captured a view of Orion escaping the booster. After the booster separated, its motor continued to burn for several seconds and maintained stability, which allowed for a clear, mid-air view of the Orion elements continuing to execute the abort test. About 27 seconds after the abort is initiated and the Orion elements separate from the booster, the launch abort system’s jettison motor is seen firing, releasing the capsule. The July 2 test demonstrated the Orion’s launch abort system works during high-stress aerodynamic conditions and can pull the capsule to safety if an emergency ever arises during launch. The test was a critical milestone needed to help pave the way for Artemis missions with astronauts.\n</p>\n<hr /><p style=\"font-size:16px;\">\n<b>NASA's Exploration Mission-1\n</b></p>\n<p>\nDownload: <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/ExplorationMission-1AnimationReel.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nNASA is hard at work building the Orion spacecraft, Space Launch System rocket and the ground systems needed to send astronauts into deep space. The agency is developing the core capabilities needed to enable the journey to Mars. On Exploration Mission-1, the spacecraft will travel thousands of miles beyond the moon over the course of about a three-week mission.\n</p>\n<hr /><p><b>Orion European-Built Service Module B-roll</b></p>High Definition MP4: <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/Orion_European-Built_Service_Module_B-roll.mp4\" rel=\"ugc nofollow\">download</a><p>This b-roll shows assembly and integration activities that occurred at the facility of Airbus Defence & Space in Bremen, Germany, for the Orion spacecraft’s European-built service module that will fly on NASA’s Exploration Mission-1. The b-roll includes tank integration, engine gimbal system testing and solar array wing testing. ESA (European Space Agency) is providing the service module that will power, proper, and cool Orion in space during deep space missions, and provide air and water for future crews. Airbus is the prime contractor to ESA for the service module.</p><hr /><p><b>NASA Successfully Tests Orion Spacecraft Parachutes in Arizona Skies</b></p><p>Download Options: <br />High Definition MP4 (2.8 Mbps): 320 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/NASA-Successfully-Tests-Orion-Spacecraft-Parachutes-in-Arizona-Skies_Dec-2017.mov\" rel=\"ugc nofollow\">download</a></p><p>Engineers successfully evaluated a failure scenario of Orion’s parachute system in which only two of the system’s three orange and white main parachutes deploy after several other parachutes endure high aerodynamic stresses ahead of a safe landing. The test occurred Dec. 15 at the U.S. Army Proving Ground in Yuma, Arizona. A mock capsule was dropped from a C-17 aircraft at 35,000 feet in altitude to enable the right conditions for the test. It was the fifth of eight tests to qualify Orion’s parachute system for flights with astronauts beginning with Exploration Mission-2.</p><hr /><p style=\"font-size:16px;\">\n<b>Ascent Abort-2</b></p>\n<p>\nDownload Options: <br />\nHigh Definition MP4 (2.8 Mbps): 305 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/Ascent-Abort-2-1080.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nIn a test targeted for April 2019 known as Ascent Abort-2, NASA will verify the Orion spacecraft’s launch abort system. The test will last less than three minutes with the test crew module reaching an average speed of Mach 1.5, roughly 1020 miles per hour, at approximately 32,000 feet in altitude. \n \n \n</p><hr /><p><b>Orion Parachutes Measure Up in High Pressure Test</b><br /></p><p>Download Options: <br />High Definition MP4 (11 Mbps): 344 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/jsc2017m000915_NTV_VF_Orion_Parachute_Test.mxf\" rel=\"ugc nofollow\">download</a></p><p style=\"font-size:16px;\">\nNASA engineers tested the parachute system for the Orion spacecraft on Sept. 13, 2017, at the U.S. Army Proving Ground in Yuma. NASA is qualifying Orion’s parachutes for missions with astronauts. During this test, engineers replicated a situation in which Orion must abort off the Space Launch System rocket and bypass part of its normal parachute deployment sequence that typically helps the spacecraft slow down during its descent to Earth after deep space missions. A representative capsule was dropped out of a C-17 aircraft at more than 4.7 miles in altitude and allowed to free fall for 20 seconds, longer than ever before, to produce high aerodynamic pressure before only its pilot and main parachutes were deployed, testing whether they could perform as expected under extreme loads. Orion’s full parachute system includes 11 total parachutes -- three forward bay cover parachutes and two drogue parachutes, along with three pilot parachutes that help pull out the spacecraft’s three mains. </p><p style=\"font-size:16px;\"><b>CPAS Parachute Drop Test</b></p>\n<p>\nDownload Options: <br />\nHigh Definition MP4 (11 Mbps): 344 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/170308-nasa-cpas-drop-noSlate.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nTBD Info. \n \n \n</p><hr /><p style=\"font-size:16px;\">\n<b>August 2015 video of the Orion parachute test vehicle being prepared and loaded onto a C-17 aircraft at Arizona’s Yuma International airport</b></p>\n<p>\nDownload Options: <br />\nHigh Definition MP4 (7.5 Kbps): 758 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/OrionParachuteTestVehicleLoading.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nOn March 6, 2017, a similar load sequence will occur between Orion and a C-17 in advance of an evaluation of its parachute system test on March 8, at the U.S. Army’s Yuma Proving Ground. This is the second airdrop test in a series of eight to qualify the parachute system for Orion crewed flights into space.\nDuring the test, an engineering model of the Orion spacecraft will be dropped from a C-17 aircraft flying at an altitude of 25,000 feet. This test will simulate a descent sequence astronauts might experience if they have to abort a mission after liftoff. The test sequence begins under simulated abort conditions when Orion is traveling at the relatively slow speed of about 130 mph, as compared to 310 mph for a normal end of mission Earth re-entry.\nThe team will focus on two primary aspects of system performance in this scenario: deployment of Orion’s two drogue parachutes at low speeds, and deployment of its three main parachutes in preparation for landing. Orion’s parachutes are critical to the safe return of the spacecraft to Earth, whether during an abort sequence or at the end of a successful deep space mission. They help stabilize and slow the crew module to about 20 mph, enabling a safe splashdown in the ocean.\nOrion is built to take astronauts farther into the solar system than ever before. The spacecraft will carry astronauts to space, provide emergency abort capabilities, sustain the crew during their mission and provide safe re-entry through Earth’s atmosphere. \n \n \n</p><hr /><p style=\"font-size:16px;\">\n<b>Exploration Mission-1: From Metal to Masterpiece</b></p>\n<p>\nDownload Options: <br />\nHigh Definition MP4 (16 Mbps): 288 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/https://archive.org/download/NASA-Orion-Resource-Reel/Em-1-MetalToMasterpiece1.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nNASA's Orion Program has made significant progress in 2016, developing and testing the spacecraft that will fly 40,000 miles beyond the moon in a late 2018 mission, the first atop the agency's Space Launch System rocket also in development. \n \n\n</p>\n<p style=\"font-size:16px;\">\n<b>U.S. Navy Blue Angels Check Out Orion Mockup</b></p>\n<p>\nDownload Options: <br />\nHigh Definition MP4 (8 Kbps): 77 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/US-Navy-Blue-Angels-Check-Out-Orion-Mockup.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nMembers of the U.S. Navy Blue Angels visited NASA's Johnson Space Center in October 2016 and had an opportunity to visit the Orion mockup that engineers use for evaluations and training, alongside astronaut Victor Glover.  \n \n\n</p>\n\n\n\n\n<p style=\"font-size:16px;\">\n<b>Orion Water Impact Testing</b></p>\n<p>\nDownload Options: <br />\nHigh Definition MP4 (32 Mbps): 108 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/LaRC_060816_ORIONswingdrop_TWN_Banziger.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nNASA performed a series of tests in 2016 at the agency's Langley Research Center in Hampton, Virginia, to assess how the Orion crew module and the astronauts it will carry will fare during splashdown after deep space missions. The testing series evaluated a variety of landing scenarios and included two test dummies outfitted with spacesuits and instrumented with devices to gather data. \n \n</p>\n\n\n<p style=\"font-size:16px;\">\n<b>Hot Fire of Launch Abort System Jettison Motor</b></p>\n<p>\nDownload Options: <br />\nHigh Definition MP4 (32 Mbps): 108 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/LasJettisonMotorTestAug2016.mp4\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nIn an August 2016 test of the jettison motor for Orion's launch abort system, Aerojet Rocketdyne fires the motor for 1.5 seconds and generates 40,000 pounds of thrust to demonstrate its capabilities at its facility in Sacramento, California. The Orion launch abort system is designed to protect astronauts in the unlikely event there is an issue during launch by pulling the spacecraft away from the rocket during a mission. The jettison motor is activated during ascent to separate the launch abort system from the spacecraft after it is no longer needed during a mission. \n \n\n</p>\n\n\n\n\n<p style=\"font-size:16px;\">\n<b>Best of EFT-1 Orion flight test</b></p>\n<p>\nDownload Options: <br />\nHigh Definition 720p MXF (60 Mbps): 5.2 GB | 1280 x 720 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/Best-of-EFT_1-Onboards.mxf\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nFootage of dynamic events during Orion’s Exploration Flight Test-1, including ascent, booster separation, fairing panel jettison, launch abort system jettison, views of Earth from apogee, crew module-service module separation, reentry, descent and splashdown. \n</p>\n\n<p style=\"font-size:16px;\">\n<b>Best of EFT-1 Orion flight test launch</b></p>\n<p>\nDownload Options: <br />\nHigh Definition 720p MXF (60 Mbps): 4.1 GB | 1280 x 720 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/Best-of-EFT_1-Launch.mxf\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nViews of launch of the Orion spacecraft atop a Delta IV Heavy rocket from Cape Canaveral Air Force Station on Exploration Flight Test-1 Dec. 5, 2014. \n</p>\n\n\n<p style=\"font-size:16px;\">\n<b>Welding completed on Orion pressure vessel for EM-1</b></p>\n<p>\nDownload Options: <br />\nHigh Definition 1080p MPEG (31.5 Mbps): 2.34 GB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/Orion%20EM-1%20B-ROLL_1.mpeg\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nTechnicians completed welding of the Orion crew module pressure vessel Jan. 13, 2015 at NASA's Michoud Assembly Facility in New Orleans for Exploration Mission-1. The pressure vessel is the underlying structure of the crew module upon which all other systems and subsystems are integrated.  \n</p>\n\n<p style=\"font-size:16px;\">\n<b>Orion’s Exploration Flight Test-1 Highlights \n</b></p>\n<p>\nDownload Options: <br />\nHigh Definition 1080p WMV (8 Kbps): 456 MB | 1920 x 1080 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/EFT1_Quad_Video.wmv\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nNASA’s Orion successfully completed its first flight test in space Dec. 5, 2015. This video shows its launch, several key hardware separation events, reentry through Earth’s atmosphere and splashdown in the Pacific Ocean. \n</p>\n\n\n<p style=\"font-size:16px;\">\n<b>Orion 2015 Progress Toward Exploration Mission-1 \n</b></p>\n<p>\nDownload Options: <br />\nHigh Definition 720p MP4 (6 Kbps): 87 MB | 1280 x 720 › <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/EM1_Promo_SEQ_02_1.mov\" rel=\"ugc nofollow\">download</a>\n</p>\n<p>\nThis video shows many hardware milestones reached in 2015 to send NASA’s Orion spacecraft to deep space on Exploration Mission-1.  \n</p>\n\n<p style=\"font-size:14px;\">\n<b>Orion Parachute Drop Test (August 2015)</b></p>\n(Click <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/PAO_CPAS_EDU-A-CDT-3-16_Clips.m2t\" rel=\"ugc nofollow\">here</a> to download high-resolution version.)\n<p>\nNASA successfully completed a dramatic test of the Orion spacecraft’s parachute system and its ability to perform in the event of a partial deployment on re-entry. On Aug. 26, 2015, a test version of Orion touched down in the Arizona desert after engineers intentionally failed two different parachutes used in the sequence that stabilizes and slows the spacecraft for landing. During the test, a C-17 aircraft dropped a representative Orion capsule from its cargo bay at an altitude of 35,000 feet, or more than 6.5 miles, in the skies above the U.S. Army Yuma Proving Ground in Yuma, Arizona. The engineering model capsule then began its parachute deployment sequence. The model has a mass similar to that of the Orion capsule being developed for deep space missions, and similar interfaces with its parachute system. Engineers purposefully simulated a failure scenario in which one of the two drogue parachutes, used to slow and stabilize Orion at high altitude, and one of its three main parachutes, used to slow the crew module to landing speed, did not deploy. Orion’s parachute system is a critical part of returning future crews who will travel to an asteroid, on toward Mars and return to Earth in the spacecraft. The first parachutes deploy when the crew module is traveling more than 300 mph, and in a matter of minutes, the entire parachute system enables it to touch down in the ocean at about 20 mph.\n</p>\n\n<p style=\"font-size:14px;\">\n<b>Final Machining of Orion Pathfinder Cone Panel at Major Tool and Machine</b></p>\n(Click <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/Major_tool_backshell_cone_b-roll.mp4\" rel=\"ugc nofollow\">here</a> to download high-resolution version.)\n<p>\nAt Major Tool and Machine in Indianapolis, technicians conduct final machining of Orion's pathfinder cone panel. Orion's crew module includes three cone panels and will help make up the spacecraft's pressure vessel. The pathfinder is being built so that engineers have their procedures and processes in place when they begin welding flight hardware for NASA's Exploration MIssion-1, the first mission of Orion atop the agency's Space Launch System rocket. The part will be shipped to NASA's Michoud Assembly Facility in New Orleans for integration with other elements of the pathfinder.\n</p>\n\n\n<p style=\"font-size:14px;\">\n<b>Final Machining of Orion Aft Bulkhead for Next Mission to Space</b></p>\n(Click <a href=\"https://archive.org/download/NASA-Orion-Resource-Reel/Ingersoll-b-roll.mp4\" rel=\"ugc nofollow\">here</a> to download high-resolution version.)\n<p>\nAt Ingersoll Machine Tools in Rockford, Illinois, technicians conduct final machining of Orion's aft bulkhead for it's next flight, a mission that will send the spacecraft to a distant orbit around the moon. The aft bulkhead is the bottom portion of the Orion crew module pressure vessel. The pressure vessel consists of the aft bulkhead, a barrel section, three cone panels, a forward bulkehad and a tunnel, which are welded together. The part will be shipped to NASA's Michoud Assembly Facility in New Orleans for integration with other elements of the spacecraft.\n</p>",
-      "year": "",
-      "creator": "",
-      "subject": "NASA, Orion Resource Reel, NASA, Exploration, Deep Space, Exploration Resource Reel, Orion, SLS, GSDO, ESD, Orion-SLS-GSDO-ESD, ESD Resource Reel, Crew-1 Resource Reel",
-      "collection": "jsc-pao-video-collection, nasa",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/NASA-Orion-Resource-Reel",
-      "thumbnail": "https://archive.org/services/img/NASA-Orion-Resource-Reel",
-      "category": "ciencia",
-      "files": [
-        {
-          "name": "Ingersoll-b-roll.mp4",
-          "format": "MPEG4",
-          "size": 1092050305,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/Ingersoll-b-roll.mp4"
-        },
-        {
-          "name": "Major_tool_backshell_cone_b-roll.mp4",
-          "format": "MPEG4",
-          "size": 802273084,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/Major_tool_backshell_cone_b-roll.mp4"
-        },
-        {
-          "name": "OrionParachuteTestVehicleLoading.mp4",
-          "format": "MPEG4",
-          "size": 794358751,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/OrionParachuteTestVehicleLoading.mp4"
-        },
-        {
-          "name": "ExplorationMission-1AnimationReel.mp4",
-          "format": "MPEG4",
-          "size": 622255292,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/ExplorationMission-1AnimationReel.mp4"
-        },
-        {
-          "name": "Episode_1_Aron.mp4",
-          "format": "MPEG4",
-          "size": 420569196,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/Episode_1_Aron.mp4"
-        },
-        {
-          "name": "170308-nasa-cpas-drop-noSlate.mp4",
-          "format": "MPEG4",
-          "size": 360709545,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/170308-nasa-cpas-drop-noSlate.mp4"
-        },
-        {
-          "name": "Ascent-Abort-2-1080.mp4",
-          "format": "MPEG4",
-          "size": 319909579,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/Ascent-Abort-2-1080.mp4"
-        },
-        {
-          "name": "Em-1-MetalToMasterpiece1.mp4",
-          "format": "MPEG4",
-          "size": 302069871,
-          "url": "https://archive.org/download/NASA-Orion-Resource-Reel/Em-1-MetalToMasterpiece1.mp4"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/NASA-Orion-Resource-Reel/Ingersoll-b-roll.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-20T16:36:36.264515+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
       "identifier": "NasaSciFiles-BodySystems",
       "title": "NASA SCI Files - Body Systems",
       "description": "NASA Sci Files segment outlining the systems of the body.",
@@ -12780,6 +12973,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:25047",
+      "source": "pixabay",
+      "source_id": "25047",
+      "title": "nebula, star, space, gas cloud, constellation, Orion, hydrogen, cosmic dust, deep space, astronomy, universe, interstellar, starfield, celestial, purple, blue, red, glowing, animation, cosmic cloud, stellar",
+      "description": "",
+      "creator": "Mikkehouse",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-25047/",
+      "sourceUrl": "https://pixabay.com/videos/id-25047/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.646073+00:00",
+      "files": [
+        {
+          "name": "nebula, star, space, gas cloud, constellation, Orion, hydrogen, cosmic dust, deep space, astronomy, universe, interstellar, starfield, celestial, purple, blue, red, glowing, animation, cosmic cloud, stellar",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2019/07/08/25047-347958032_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2019/07/08/25047-347958032_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074268+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:137084",
       "source": "pixabay",
       "source_id": "137084",
@@ -13205,6 +13426,34 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/8531294/8531294-hd_1920_1080_25fps.mp4",
       "validatedAt": "2026-10-21T19:48:33.482294+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:12040",
+      "source": "pixabay",
+      "source_id": "12040",
+      "title": "on the table lies a thick textbook, homework, textbook, tutorial, pen, notebook, write, writing, create, record, enter, student, hand",
+      "description": "",
+      "creator": "chayka1270",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-12040/",
+      "sourceUrl": "https://pixabay.com/videos/id-12040/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:27.637179+00:00",
+      "files": [
+        {
+          "name": "on the table lies a thick textbook, homework, textbook, tutorial, pen, notebook, write, writing, create, record, enter, student, hand",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074312+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -14759,6 +15008,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4",
       "validatedAt": "2026-12-13T21:47:22.056278+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:206779",
+      "source": "pixabay",
+      "source_id": "206779",
+      "title": "people, group, students, classmates, school",
+      "description": "",
+      "creator": "stevediaz",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-206779/",
+      "sourceUrl": "https://pixabay.com/videos/id-206779/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:27.637211+00:00",
+      "files": [
+        {
+          "name": "people, group, students, classmates, school",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/04/03/206779_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/04/03/206779_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074318+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -16908,6 +17185,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:7558",
+      "source": "pixabay",
+      "source_id": "7558",
+      "title": "soap bubble, freezing, frost, ice, cold, bubble film, sphere, translucent, macro, close-up, black background, darkness, rupture, burst, collapse, liquid, surface, experiment, studio lighting, studio video, droplet",
+      "description": "",
+      "creator": "B_A",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-7558/",
+      "sourceUrl": "https://pixabay.com/videos/id-7558/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.160581+00:00",
+      "files": [
+        {
+          "name": "soap bubble, freezing, frost, ice, cold, bubble film, sphere, translucent, macro, close-up, black background, darkness, rupture, burst, collapse, liquid, surface, experiment, studio lighting, studio video, droplet",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/01/28/7558-201447783_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/01/28/7558-201447783_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074245+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "nasaames-uhYO8IOtXZo",
       "title": "SOFIA Flying Telescope Visits NASA Ames",
       "description": "The Stratospheric Observatory For Infrared Astronomy (SOFIA) landed at NASA's Ames Research Center for tours by NASA employees, members of the media and the general public.  Housing a 17-ton telescope assembly, the highly modified Boeing 747SP aircraft is the largest flying telescope in the world.  More than 6500 people visited SOFIA during her visit.<br /><br /><br /><br />For more information about SOFIA, please visit http://www.nasa.gov/sofia",
@@ -17751,6 +18056,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:131035",
+      "source": "pixabay",
+      "source_id": "131035",
+      "title": "space, planet, ringed planet, planetary ring, asteroid, space debris, celestial body, astronomy, universe, outer space, science fiction, alien world, exoplanet, orange, reflection, starfield, orbit, cosmic dust, 3D rendering, animation",
+      "description": "",
+      "creator": "AiVreaSaStii",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-131035/",
+      "sourceUrl": "https://pixabay.com/videos/id-131035/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.160589+00:00",
+      "files": [
+        {
+          "name": "space, planet, ringed planet, planetary ring, asteroid, space debris, celestial body, astronomy, universe, outer space, science fiction, alien world, exoplanet, orange, reflection, starfield, orbit, cosmic dust, 3D rendering, animation",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/12/131035-749706665_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/12/131035-749706665_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074251+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:2381",
       "source": "pixabay",
       "source_id": "2381",
@@ -18189,6 +18522,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-20T16:34:34.950012+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:183279",
+      "source": "pixabay",
+      "source_id": "183279",
+      "title": "stars, night, sky, glowing, loop, sparkle, background, blue, dark, twinkling, universe, cosmic, shimmer, midnight, space, celestial, galaxy, luminous, serene, infinite",
+      "description": "",
+      "creator": "TIMETORELAXSCREENSAVER",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-183279/",
+      "sourceUrl": "https://pixabay.com/videos/id-183279/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:26.646041+00:00",
+      "files": [
+        {
+          "name": "stars, night, sky, glowing, loop, sparkle, background, blue, dark, twinkling, universe, cosmic, shimmer, midnight, space, celestial, galaxy, luminous, serene, infinite",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/10/02/183279-870457579_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/10/02/183279-870457579_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074262+00:00",
       "moderationPolicy": "paused"
     },
     {

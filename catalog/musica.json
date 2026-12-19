@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-18T12:52:15.868273+00:00",
-  "count": 465,
+  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
+  "count": 467,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -5638,6 +5638,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:39:11.771043+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:2661",
+      "source": "pixabay",
+      "source_id": "2661",
+      "title": "electric guitar, guitarist, musician, guitar, playing, strumming, fingerpicking, rock music, music performance, instrument, fretboard, guitar string, guitar body, hand, close-up, recording studio, soundproofing, audio cable, leather jacket, sunburst finish",
+      "description": "",
+      "creator": "Surprise",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-2661/",
+      "sourceUrl": "https://pixabay.com/videos/id-2661/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.129655+00:00",
+      "files": [
+        {
+          "name": "electric guitar, guitarist, musician, guitar, playing, strumming, fingerpicking, rock music, music performance, instrument, fretboard, guitar string, guitar body, hand, close-up, recording studio, soundproofing, audio cable, leather jacket,",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2016/04/03/2661-161442861_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2016/04/03/2661-161442861_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074353+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -14096,6 +14124,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:44:33.080272+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:46637",
+      "source": "pixabay",
+      "source_id": "46637",
+      "title": "silhouette, bridge, guitar, music, night, cityscape, twilight, lights, reflection, outdoor, serenity, evening, performance, urban, calm, skyline, solitude, silence, peaceful, artistic",
+      "description": "",
+      "creator": "thuanvo",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-46637/",
+      "sourceUrl": "https://pixabay.com/videos/id-46637/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-19T12:19:28.129578+00:00",
+      "files": [
+        {
+          "name": "silhouette, bridge, guitar, music, night, cityscape, twilight, lights, reflection, outdoor, serenity, evening, performance, urban, calm, skyline, solitude, silence, peaceful, artistic",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+      "validatedAt": "2026-12-19T12:22:36.074347+00:00",
       "moderationPolicy": "paused"
     },
     {
