@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
-  "count": 512,
+  "updatedAt": "2026-12-20T12:27:37.187729+00:00",
+  "count": 525,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -820,6 +820,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2023/11/11/188710-883612324_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484082+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:195282865",
+      "source": "wikimedia-commons",
+      "source_id": "195282865",
+      "title": "Airman Space (958552).webm",
+      "description": "",
+      "creator": "U.S. Space Force video by Staff Sgt. <a rel=\"nofollow\" class=\"external text\" href=\"https://www.dvidshub.net/portfolio/1701137\">Joshua LeRoi</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Airman_Space_%28958552%29.webm/500px-Airman_Space_%28958552%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AAirman_Space_%28958552%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAirman_Space_%28958552%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.204947+00:00",
+      "files": [
+        {
+          "name": "Airman Space (958552).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Airman_Space_%28958552%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Airman_Space_%28958552%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184420+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -6038,6 +6066,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:113493110",
+      "source": "wikimedia-commons",
+      "source_id": "113493110",
+      "title": "James-Webb-Space-Telescope-Deployment-Sequence- Nominal.webm",
+      "description": "",
+      "creator": "NASA; Adriana Manrique Gutierrez (Visualizations), Michael McClare (Production)",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm/500px-James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AJames-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJames-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205012+00:00",
+      "files": [
+        {
+          "name": "James-Webb-Space-Telescope-Deployment-Sequence- Nominal.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184439+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "John-F-Kennedy_Speech_Rice-Stadium",
       "title": "John F. Kennedy Speech - Rice Stadium",
       "description": "John F. Kennedy Speech - Rice Stadium<div><br /></div><div>September 12, 1962<br /></div>",
@@ -6784,6 +6840,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:121069227",
+      "source": "wikimedia-commons",
+      "source_id": "121069227",
+      "title": "Launch of Space Shuttle Discovery STS-116.webm",
+      "description": "",
+      "creator": "NASA/KSC",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Launch_of_Space_Shuttle_Discovery_STS-116.webm/500px-Launch_of_Space_Shuttle_Discovery_STS-116.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ALaunch_of_Space_Shuttle_Discovery_STS-116.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALaunch_of_Space_Shuttle_Discovery_STS-116.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205033+00:00",
+      "files": [
+        {
+          "name": "Launch of Space Shuttle Discovery STS-116.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Launch_of_Space_Shuttle_Discovery_STS-116.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Launch_of_Space_Shuttle_Discovery_STS-116.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184447+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "launch-asg",
       "title": "Launch: All Systems Go",
       "description": "\"Everything's looking good.\" Relive the excitement of a space shuttle launch with stunning views of the ascent from main engine ignition through Solid Rocket Booster (SRB) separation.\n\nVideo footage was recorded by NASA engineering and television cameras. Motion stabilization of long range shots provides excellent close-up views of the spacecraft in flight. Microphones positioned near the launch pad and aboard the orbiter captured the roar of the engines firing, the rush of air as the shuttle accelerates, and the explosive boom of SRB separation. The soundtrack also features mission audio from launch team members at the Kennedy Space Center, flight control personnel in Houston, and the astronauts in the shuttle. \n\nThis movie is available in the following versions:\n\n<table><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-000135.jpg\" alt=\"Main Sequence\" /></td>   <td valign=\"top\"><b>Main Sequence</b> - A series of views showing space shuttle Discovery during the STS-124 ascent. The video includes broadcast television footage, high speed film, and long range tracking shots. Files are provided at 25, 30, 50, and 60 frames per second. Available with Closed Captions [CC].\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/2-LASG-CE-640x480-30.gif\" alt=\"Main Sequence with English subtitles\" /></td>   <td valign=\"top\"><b>Main Sequence with English subtitles</b> - An alternative version of the previous video presented with open captions displayed on-screen. Provided at 25 and 30 frames per second.\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-S2_000135.jpg\" alt=\"Split Screen\" /></td>   <td valign=\"top\"><b>Split Screen</b> - A side-by-side view of the ascent from different camera angles. The main sequence is shown on the left, and supplemental video is on the right. The supplemental video consists of footage from multiple shuttle missions. It includes several shots from cameras mounted on the shuttle. Provided at 30 frames per second. Available with Closed Captions [CC].\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-SE_000135.jpg\" alt=\"Technical Edition\" /></td>   <td valign=\"top\"><b>Technical Edition</b> - An alternative version of the split screen edition. Technical notes are presented on the top portion of the screen above the video, and English subtitles are displayed below. This version can be considered the Instructor's Guide or Teacher's Edition. Provided at 30 frames per second.\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-000045.jpg\" alt=\"Opening Title Sequence\" /></td>   <td valign=\"top\"><b>Opening Title Sequence</b> - A slow-motion view of STS-124 blasting off the launch pad and accelerating past the tower. Provided at 30 frames per second. Available with Closed Captions [CC] or open captions (English subtitles).\n</td></tr></table>\nAdditional information about the audio and video content is presented below in the Shotlist section of this web page. Links to source content are provided in the Credits section.\n\nThe first five videos in the playlist are suitable for streaming at bitrates of 1800-1900 kbps. The remaining items might not stream smoothly depending on the file and available bandwidth. Please visit <a href=\"https://vimeo.com/73733009\" rel=\"ugc nofollow\">Vimeo</a> to stream or download lower bitrate videos.\n\n<i>Launch: All Systems Go</i> was developed in conjunction with <a href=\"http://archive.org/details/launch-maxt\" rel=\"ugc nofollow\"><i>Launch: Maximum Thrust</i></a> -- a similar movie that shows up to five synchronized camera angles. Viewers might also enjoy the high energy <a href=\"http://archive.org/details/launch-trailer\" rel=\"ugc nofollow\">trailer video</a>. Some of the clips used in these videos are shown at greater length in a bonus reel of <a href=\"https://archive.org/details/launch-bonus1\" rel=\"ugc nofollow\">shuttle launch tracking shots</a>.\n\nDistribution or presentation in whole or in part must be accompanied by all credits and notices, and must comply with guidelines for use of NASA imagery. MAY NOT BE USED FOR COMMERCIAL PURPOSES OR FUND RAISING, INCLUDING BUT NOT LIMITED TO GENERATION OF ADVERTISING REVENUE. Persons depicted or speaking in this work appear for illustrative purposes only. No endorsement of any commercial product, process, or service is stated or implied. Presented without warranty, guarantee, or any representation regarding accuracy, performance, reliability, security, currentness, or otherwise. The producer, Profitic, content providers, and their members, officers, employees, agents, and/or suppliers shall not be liable to any person or entity for any damages, costs, or proceeding arising out of use of this work or otherwise.\n\nUPDATE March 2014: An issue in the soundtrack was resolved by remixing the audio. Previously the crew conversation recorded over the shuttle's intercom system did not play properly on some mobile devices.",
@@ -7451,6 +7535,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4",
       "validatedAt": "2026-12-13T21:47:22.056285+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147064849",
+      "source": "wikimedia-commons",
+      "source_id": "147064849",
+      "title": "Living in Space- Family Video Conference.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Living_in_Space-_Family_Video_Conference.webm/330px-Living_in_Space-_Family_Video_Conference.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ALiving_in_Space-_Family_Video_Conference.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALiving_in_Space-_Family_Video_Conference.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205052+00:00",
+      "files": [
+        {
+          "name": "Living in Space- Family Video Conference.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Living_in_Space-_Family_Video_Conference.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Living_in_Space-_Family_Video_Conference.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184455+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -8927,6 +9039,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:43:55.317755+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:187621113",
+      "source": "wikimedia-commons",
+      "source_id": "187621113",
+      "title": "NASA Astronaut Discusses Life In Space With International Space University Space Studies Program (iss073m262051058).webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nasa.gov/johnson/\">NASA Johnson Space Center</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm/500px-NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ANASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205091+00:00",
+      "files": [
+        {
+          "name": "NASA Astronaut Discusses Life In Space With International Space University Space Studies Program (iss073m262051058).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184464+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -13337,6 +13477,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:41780025",
+      "source": "pexels",
+      "source_id": "41780025",
+      "title": "Nicola Narracci — vídeo 41780025",
+      "description": "",
+      "creator": "Nicola Narracci",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/41780025/pexels-photo-41780025.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/dynamic-space-journey-through-a-black-hole-41780025/",
+      "sourceUrl": "https://www.pexels.com/video/dynamic-space-journey-through-a-black-hole-41780025/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-20T12:23:41.526094+00:00",
+      "files": [
+        {
+          "name": "Nicola Narracci — vídeo 41780025",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41780025/17903933_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41780025/17903933_640_360_30fps.mp4",
+      "validatedAt": "2026-12-20T12:27:37.184277+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Ocean-Moon-Glint-And-City-Night-Lights-In-4K-UHD",
       "title": "Ocean Moon Glint and City Night Lights in 4K UHD",
       "description": "<span style=\"font-size:11pt;font-family:Calibri, sans-serif;\">This\ntime-lapse imagery taken by NASA astronaut Jack Fischer from the International\nSpace Station in 4K Ultra High Definition takes us over the Pacific Ocean’s\nmoon glint and above the night lights of San Francisco, Calif. through Denver,\nColo.</span>",
@@ -16493,6 +16661,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:198798100",
+      "source": "wikimedia-commons",
+      "source_id": "198798100",
+      "title": "Roman Space Telescope Launches from Cape Canaveral Space Force Station (1021771).webm",
+      "description": "",
+      "creator": "U.S. Space Force video by Staff Sgt. <a rel=\"nofollow\" class=\"external text\" href=\"https://www.dvidshub.net/portfolio/1779658\">Spencer Contreras</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm/500px-Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ARoman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARoman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205111+00:00",
+      "files": [
+        {
+          "name": "Roman Space Telescope Launches from Cape Canaveral Space Force Station (1021771).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184472+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "revelation-de-stanley-kubrick-sur-lalunissage-vf",
       "title": "Révélation De Stanley Kubrick Sur L'alunissage VF",
       "description": "<p align=\"center\" style=\"margin-bottom:0cm;\">Stanley Kubrick : <i>« Je\nvais confirmer les rumeurs selon lesquelles l’alunissage serait un\nfaux. Eh bien, je vais confirmer ces rumeurs et dire que j’ai été\ncelui qui a fait ça »</i>.</p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\">Scott C. Waring : Cette\nvidéo a été secrètement publiée, 15 années après la mort de\nStanley Kubrick. Il a précisément indiqué qu’il ne voulait pas\nque sa confession soit publiée au moins avant une quinzaine\nd’années. Il est mort en 1999. La vidéo est totalement réelle,\net sa confession donne un indice sur sa mort plus qu’étrange à\nl’âge de 71 ans après le tournage du film Eyes Wide Shot. \n</p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\">Yahoo News : La vidéo\nprésente Kubrick qui dit à son interlocuteur, « J’ai perpétré\nune fraude massive contre le public Américain, et je vais vous en\nrévéler les détails. Elle implique le gouvernement des Etats-Unis\net la NASA. Les alunissages ont été forgés de toutes pièces, nous\nne sommes pas allés sur la Lune, je suis la personne qui a fabriqué\nles alunissages. » « Je suis sérieux, très sérieux. Oui, tout\nest faux. » A déclaré Kubrick avant sa mort avant de déclarer, «\nJe considère cette vidéo comme mon chef d’oeuvre, » et a déclaré\nque son oeuvre 2001 : Une odyssée de l’espace, est la raison pour\nlaquelle « on lui a donné ce travail en premier lieu. » \n</p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\">La notion que Kubrick a\nforgé sur les alunissages a été présentée dans un documentaire\nfait en 2013, « Chambre 237 » (Room 237 en anglais), dans lequel\nl’interview suggère que le film « The Shining » de Kubrick, en\n1980, est en fait la confession cryptique du directeur quant à ces\nfaux alunissages. Une autre théorie suggère que Kubrick a travaillé\navec la société secrète des illuminati, et que la séquence\nd’orgie dans le film « Eyes Wide Shut » avait pour intention de\nrévéler son fonctionnement interne. \n</p><p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p style=\"margin-bottom:0cm;\">Sources : </p><p style=\"margin-bottom:0cm;\">https://www.youtube.com/watch?v=gk6suopejso&feature=share&fbclid=IwAR3BIj0TeBxGzCXDn1Xv_TXofAZ_fGwZ_zUdeSQfcD47glK3rYmzliMb5i4&ab_channel=INDIGOREPTILES<br /></p><p style=\"margin-bottom:0cm;\">https://www.youtube.com/watch?v=iTn5cE2v7Hc&ab_channel=InstitutLumi%C3%A8re<br /></p><p style=\"margin-bottom:0cm;\"><br /></p>",
@@ -17720,6 +17916,118 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2015/08/07/4-135665514_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483801+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:187839176",
+      "source": "wikimedia-commons",
+      "source_id": "187839176",
+      "title": "Space Station Astronauts Discuss Life In Space With Utah Students – June 27, 2025 (iss073m261781508).webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nasa.gov/johnson/\">NASA Johnson Space Center</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm/500px-Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205171+00:00",
+      "files": [
+        {
+          "name": "Space Station Astronauts Discuss Life In Space With Utah Students – June 27, 2025 (iss073m261781508).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184489+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147372533",
+      "source": "wikimedia-commons",
+      "source_id": "147372533",
+      "title": "Space Station Live- Designing an Exercise Program for Space.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm/500px-Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Designing_an_Exercise_Program_for_Space.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Designing_an_Exercise_Program_for_Space.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205189+00:00",
+      "files": [
+        {
+          "name": "Space Station Live- Designing an Exercise Program for Space.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184498+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147372127",
+      "source": "wikimedia-commons",
+      "source_id": "147372127",
+      "title": "Space Station Live- Nutrition in Space.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Space_Station_Live-_Nutrition_in_Space.webm/500px-Space_Station_Live-_Nutrition_in_Space.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Nutrition_in_Space.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Nutrition_in_Space.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205207+00:00",
+      "files": [
+        {
+          "name": "Space Station Live- Nutrition in Space.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Space_Station_Live-_Nutrition_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Space_Station_Live-_Nutrition_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184506+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147372237",
+      "source": "wikimedia-commons",
+      "source_id": "147372237",
+      "title": "Space Station Live- Tracking How Astronauts Run in Space.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm/500px-Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205225+00:00",
+      "files": [
+        {
+          "name": "Space Station Live- Tracking How Astronauts Run in Space.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184514+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -19785,6 +20093,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:188810601",
+      "source": "wikimedia-commons",
+      "source_id": "188810601",
+      "title": "Tour the ISS- 25 Years of Humans in Space (jsc2025m000041).webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nasa.gov/johnson/\">NASA Johnson Space Center</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm/500px-Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ATour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205245+00:00",
+      "files": [
+        {
+          "name": "Tour the ISS- 25 Years of Humans in Space (jsc2025m000041).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184522+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:176461797",
       "source": "wikimedia-commons",
       "source_id": "176461797",
@@ -20317,6 +20653,34 @@
       "playbackUrl": "https://archive.org/download/UFOetryWeNeverWentToTheMoonPNTV/UFOetryWeNeverWentToTheMoonPNTV_512kb.mp4",
       "validatedAt": "2026-10-20T16:36:35.053304+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:175905874",
+      "source": "wikimedia-commons",
+      "source_id": "175905874",
+      "title": "What is space weather- (SVS14907).webm",
+      "description": "",
+      "creator": "NASA's Scientific Visualization Studio - “Andromeda” by David Naroth, Arun Ganapathy &amp; Victor Mercader [BMI] from Universal Production Music",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/What_is_space_weather-_%28SVS14907%29.webm/500px-What_is_space_weather-_%28SVS14907%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AWhat_is_space_weather-_%28SVS14907%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWhat_is_space_weather-_%28SVS14907%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205263+00:00",
+      "files": [
+        {
+          "name": "What is space weather- (SVS14907).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/What_is_space_weather-_%28SVS14907%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/What_is_space_weather-_%28SVS14907%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184529+00:00",
       "moderationPolicy": "paused"
     },
     {

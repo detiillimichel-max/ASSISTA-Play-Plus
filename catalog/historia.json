@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
-  "count": 455,
+  "updatedAt": "2026-12-20T12:27:37.187729+00:00",
+  "count": 456,
   "items": [
     {
       "identifier": "xd-38664-storyof-civilization-the-oceans-vwr",
@@ -11644,6 +11644,38 @@
       ],
       "playbackUrl": "https://archive.org/download/SatanHollywoodHervvRyssen/Satan%20%C3%A0%20Hollywood%20-%20Herv%C3%A9%20Ryssen.mp4",
       "validatedAt": "2026-10-20T16:31:14.222776+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ",
+      "title": "SCENES IN 1920s CHINA   NANKING, BEIJING / PEKING, TIANJIN, SHANGHAI, NANKOW TRAVELOGUE  XD6569",
+      "description": "This silent film features footage shot around China in the late 1920s or 1930s. Throughout the film, title cards indicate where the footage was shot. The film contains shots of some of China’s great cities and historical sites. The film was presented by Cine Art Productions, Inc., an early producer of fiction and non-fiction films for the home market.The film begins with people walking at a market (0:20). Massive walls and gates with Chinese troops and officers alongside them (0:34). Historical Chinese temples that have stood for hundreds of years (0:46). People living on poorly constructed junk boats (1:05). Chinese troops marching (1:15). Recruits training (1:26). Recruits training with guns (1:38). Troops leaving to the fighting front (1:44). A Chinese armored train (1:55). A gateway to Ming’s Tomb, near Nanking (2:16). The Spirit Road leading to Ming’s Tomb with animal statues lining the path (2:26). Massive carvings of stone warriors line the path (2:36). Massive carved elephant (2:55). Massive carved horse (3:00). Enormous stone walls and the first Emperor of the Ming Dynasty is buried in a tomb behind them (3:14). Centuries old Chinese carvings (3:24). Man walks along the path to an enormous stone structure where Sun Yat Sen, who served as the first provisional president of the Republic of China is buried (3:39). Text saying, “A cross section of that vast interior, almost untouched by Western Civilization brings before you some remarkable scenes of primitive life” (4:02). The word “China” with Chinese architecture in the background (4:08).  Chinese building next to a pond (4:14). Chinese structures built on water (4:18). Large Chinese building (4:28). The bridge approaching Beijing (Peking) (4:34). Funeral of a wealthy Chinese person with people carrying an elaborate casket (4:45). Miniature house (5:05). Old Chinese man (5:12). Chinese man in tattered clothing sits on the ground (5:18). Chinese puppets in a miniature Chinese house (5:21). Five Pagoda Temple (5:32) in the city of Hohhot in Inner Mongolia in north-west China. Men throw water on the streets with a shovel to keep them clean while people push carts (5:50).  Chinese people ride in horse drawn carriages and cars (6:02). Two men pump and pour water into buckets (6:23). The Beijing city fortifications with people going about their daily lives in the streets next to them (6:38). Mukden Palace, where many former emperors are entombed (6:56). A street in Tianjin, China (7:22). Men running with carts behind him in front of a lavish building (7:33). Rug store in Tianjin, China (7:50). The gateway at Nankow Pass, about thirty miles distance from Peking at the Great Wall of China.  A man and his Bactrian/double humped camels are passing through the gate (8:00). Line of Bactrian camels (8:22). View of Hong Kong from a gondola (8:38). Flower market in Hong Kong (8:47). Hotel near Carton, on the Pearl River (9:04). Boat and a bridge on a small river (9:06). Busy city street in Shanghai, China (9:16). People gathered by flimsy boats (9:34). Street from Hankow, China which is near the Yangtze river (9:49). Cargo being transported on the back of people onto boats (10:00). River surrounded by mountains and agricultural land (10:19). Young man carrying firewood (10:36). Chinese town filled with people (10:49). \n\nMotion picture films don't last forever; many have already been lost or destroyed. For almost two decades, we've worked to collect, scan and preserve the world as it was captured on 35mm, 16mm and 8mm movies -- including home movies, industrial films, and other non-fiction. If you have endangered films you'd like to have scanned, or wish to donate celluloid to Periscope Film so that we can share them with the world, we'd love to hear from you. Contact us via the weblink below.\n\nThis film is part of the Periscope Film LLC archive, one of the largest historic military, transportation, and aviation stock footage collections in the USA. Entirely film backed, this material is available for licensing in 24p HD, 2k and 4k. For more information visit http://www.PeriscopeFilm.com",
+      "year": "",
+      "creator": "",
+      "subject": "Hong Kong, Cine Art Productions, Spirit Road, Ming Dynasty, Sun Yat Sen, Western Civilization, Pagoda Temple, Inner Mongolia, Nankow Pass, Great Wall, Stock Footage, Periscope Film",
+      "collection": "PeriscopeFilm, ephemera",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ",
+      "thumbnail": "https://archive.org/services/img/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ",
+      "category": "historia",
+      "files": [
+        {
+          "name": "tmpnsz3u449.mp4",
+          "format": "h.264",
+          "size": 57911629,
+          "url": "https://archive.org/download/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ/tmpnsz3u449.mp4"
+        },
+        {
+          "name": "tmpnsz3u449.mov",
+          "format": "QuickTime",
+          "size": 93923420,
+          "url": "https://archive.org/download/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ/tmpnsz3u449.mov"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ/tmpnsz3u449.mp4",
+      "validatedAt": "2026-12-20T12:22:29.460727+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

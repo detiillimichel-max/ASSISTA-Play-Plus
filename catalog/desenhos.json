@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
-  "count": 602,
+  "updatedAt": "2026-12-20T12:27:37.187729+00:00",
+  "count": 607,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -8127,6 +8127,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:146797",
+      "source": "pixabay",
+      "source_id": "146797",
+      "title": "dance, man, group, animation, 3D animation, cartoon, funny, playful, movement, dancing, full-body, isolated, white background, glasses, cap, green shirt, casual clothing, digital render, entertainment, white",
+      "description": "",
+      "creator": "patw64",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-146797/",
+      "sourceUrl": "https://pixabay.com/videos/id-146797/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-20T12:23:51.346057+00:00",
+      "files": [
+        {
+          "name": "dance, man, group, animation, 3D animation, cartoon, funny, playful, movement, dancing, full-body, isolated, white background, glasses, cap, green shirt, casual clothing, digital render, entertainment, white",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/01/16/146797-789915515_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/01/16/146797-789915515_large.mp4",
+      "validatedAt": "2026-12-20T12:27:37.184396+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "dandadan-ep-1",
       "title": "Dandadan S1-S2",
       "description": "Dandadan S1-S2",
@@ -11817,6 +11845,34 @@
       "playbackUrl": "https://archive.org/download/gabby_alls_well/gabby_alls_well_512kb.mp4",
       "validatedAt": "2026-10-16T11:38:19.768556+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:50409539",
+      "source": "wikimedia-commons",
+      "source_id": "50409539",
+      "title": "Galaxy Collision Animation- James Webb Space Telescope Science.webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/user/NASAWebbTelescope\">James Webb Space Telescope (JWST)</a>",
+      "category": "desenhos",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm/500px-Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AGalaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGalaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.204989+00:00",
+      "files": [
+        {
+          "name": "Galaxy Collision Animation- James Webb Space Telescope Science.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184430+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -19161,6 +19217,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "Prest-oChange-o_910",
+      "title": "Prest-O Change-O",
+      "description": "Someone requested this cartoon and I found it in my Youtube videos I downloaded a few years back. Watch and Enjoy.",
+      "year": "",
+      "creator": "Jones, Chuck",
+      "subject": "Classic Cartoons; Vintage cartoons; Animation shorts",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/Prest-oChange-o_910",
+      "thumbnail": "https://archive.org/services/img/Prest-oChange-o_910",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Prest-oChange-o1939.mp4",
+          "format": "h.264",
+          "size": 42551324,
+          "url": "https://archive.org/download/Prest-oChange-o_910/Prest-oChange-o1939.mp4"
+        },
+        {
+          "name": "Prest-oChange-o1939.ogv",
+          "format": "Ogg Video",
+          "size": 32434668,
+          "url": "https://archive.org/download/Prest-oChange-o_910/Prest-oChange-o1939.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/Prest-oChange-o_910/Prest-oChange-o1939.mp4",
+      "validatedAt": "2026-12-20T12:22:03.102131+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "popeye_private_eye_popeye",
       "title": "Private Eye Popeye",
       "description": "Olive Oyl is the femme fatale with a valuable, green, glowing jewel in need of protection. Popeye plays private eye and saves the day. Animation by Tom Johnson and Frank Endres. Story by I. Klein. Music by Winston Sharples. Produced in 1954.",
@@ -19947,6 +20035,38 @@
       ],
       "playbackUrl": "https://archive.org/download/RideforC1937/RideforC1937_edit.mp4",
       "validatedAt": "2026-10-16T03:52:42.737655+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks",
+      "title": "Rinse Repeat - PBS Kids – Bookworm Bunch ¦ 2001 ¦ Full Episodes With Programming Breaks",
+      "description": "This is a \"bootleg television broadcast\" created by the Youtube channel <br />rinse repeat. I'm uploading it to preserve their work after the channel <br />was taken down. Also included are the original thumbnail and video <br /><div>description.</div>",
+      "year": "",
+      "creator": "rinse repeat",
+      "subject": "youtube, bootleg, cartoons, television",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks",
+      "thumbnail": "https://archive.org/services/img/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "PBS Kids – Bookworm Bunch ¦ 2001 ¦ Full Episodes with Programming Breaks (360p_30fps_H264-128kbit_AAC).ia.mp4",
+          "format": "h.264 IA",
+          "size": 588919675,
+          "url": "https://archive.org/download/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks/PBS%20Kids%20%E2%80%93%20Bookworm%20Bunch%20%C2%A6%202001%20%C2%A6%20Full%20Episodes%20with%20Programming%20Breaks%20%28360p_30fps_H264-128kbit_AAC%29.ia.mp4"
+        },
+        {
+          "name": "PBS Kids – Bookworm Bunch ¦ 2001 ¦ Full Episodes with Programming Breaks (360p_30fps_H264-128kbit_AAC).mp4",
+          "format": "MPEG4",
+          "size": 588919675,
+          "url": "https://archive.org/download/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks/PBS%20Kids%20%E2%80%93%20Bookworm%20Bunch%20%C2%A6%202001%20%C2%A6%20Full%20Episodes%20with%20Programming%20Breaks%20%28360p_30fps_H264-128kbit_AAC%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks/PBS%20Kids%20%E2%80%93%20Bookworm%20Bunch%20%C2%A6%202001%20%C2%A6%20Full%20Episodes%20with%20Programming%20Breaks%20%28360p_30fps_H264-128kbit_AAC%29.ia.mp4",
+      "validatedAt": "2026-12-20T12:22:01.424367+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -22011,6 +22131,34 @@
       "playbackUrl": "https://archive.org/download/space-goofs-the-complete-series_202401/S02E13%20-%20%40spacegoofs.com%20-%20Journey%20to%20the%20Center%20of%20the%20Earth.ia.mp4",
       "validatedAt": "2026-10-20T16:20:26.661108+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:74228294",
+      "source": "wikimedia-commons",
+      "source_id": "74228294",
+      "title": "Space Shuttle Animation Collage.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:Rogueassasin123\" title=\"User:Rogueassasin123\">User:Rogueassasin123</a>",
+      "category": "desenhos",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Space_Shuttle_Animation_Collage.webm/500px-Space_Shuttle_Animation_Collage.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Shuttle_Animation_Collage.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Shuttle_Animation_Collage.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205144+00:00",
+      "files": [
+        {
+          "name": "Space Shuttle Animation Collage.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Space_Shuttle_Animation_Collage.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Space_Shuttle_Animation_Collage.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184481+00:00",
       "moderationPolicy": "paused"
     },
     {

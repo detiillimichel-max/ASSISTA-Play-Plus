@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-19T12:22:36.076393+00:00",
+  "updatedAt": "2026-12-20T12:27:37.187729+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 115,
-  "multiSourceAcceptedThisRun": 51,
+  "metadataChecksThisRun": 117,
+  "multiSourceAcceptedThisRun": 18,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -33,8 +33,8 @@
     },
     "wikimedia_commons": {
       "requests": 1,
-      "found": 68,
-      "accepted": 68,
+      "found": 116,
+      "accepted": 115,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -91,8 +91,9 @@
       "found": 0,
       "accepted": 0,
       "errors": 0,
-      "status": "no_results",
-      "partialResultsKept": true
+      "status": "unavailable",
+      "partialResultsKept": true,
+      "requestErrors": 1
     },
     "prelinger": {
       "requests": 1,
@@ -301,6 +302,12 @@
             "error": "HTTP Error 404: Not Found"
           }
         ],
+        "library_of_congress": [
+          {
+            "type": "request",
+            "error": "The read operation timed out"
+          }
+        ],
         "other": [
           {
             "type": "request",
@@ -314,7 +321,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 4014,
+  "count": 4039,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -1132,6 +1139,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2023/11/11/188710-883612324_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484082+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:195282865",
+      "source": "wikimedia-commons",
+      "source_id": "195282865",
+      "title": "Airman Space (958552).webm",
+      "description": "",
+      "creator": "U.S. Space Force video by Staff Sgt. <a rel=\"nofollow\" class=\"external text\" href=\"https://www.dvidshub.net/portfolio/1701137\">Joshua LeRoi</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Airman_Space_%28958552%29.webm/500px-Airman_Space_%28958552%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AAirman_Space_%28958552%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAirman_Space_%28958552%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.204947+00:00",
+      "files": [
+        {
+          "name": "Airman Space (958552).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Airman_Space_%28958552%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Airman_Space_%28958552%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184420+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -6350,6 +6385,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:113493110",
+      "source": "wikimedia-commons",
+      "source_id": "113493110",
+      "title": "James-Webb-Space-Telescope-Deployment-Sequence- Nominal.webm",
+      "description": "",
+      "creator": "NASA; Adriana Manrique Gutierrez (Visualizations), Michael McClare (Production)",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm/500px-James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AJames-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJames-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205012+00:00",
+      "files": [
+        {
+          "name": "James-Webb-Space-Telescope-Deployment-Sequence- Nominal.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/James-Webb-Space-Telescope-Deployment-Sequence-_Nominal.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184439+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "John-F-Kennedy_Speech_Rice-Stadium",
       "title": "John F. Kennedy Speech - Rice Stadium",
       "description": "John F. Kennedy Speech - Rice Stadium<div><br /></div><div>September 12, 1962<br /></div>",
@@ -7096,6 +7159,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:121069227",
+      "source": "wikimedia-commons",
+      "source_id": "121069227",
+      "title": "Launch of Space Shuttle Discovery STS-116.webm",
+      "description": "",
+      "creator": "NASA/KSC",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Launch_of_Space_Shuttle_Discovery_STS-116.webm/500px-Launch_of_Space_Shuttle_Discovery_STS-116.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ALaunch_of_Space_Shuttle_Discovery_STS-116.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALaunch_of_Space_Shuttle_Discovery_STS-116.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205033+00:00",
+      "files": [
+        {
+          "name": "Launch of Space Shuttle Discovery STS-116.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Launch_of_Space_Shuttle_Discovery_STS-116.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Launch_of_Space_Shuttle_Discovery_STS-116.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184447+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "launch-asg",
       "title": "Launch: All Systems Go",
       "description": "\"Everything's looking good.\" Relive the excitement of a space shuttle launch with stunning views of the ascent from main engine ignition through Solid Rocket Booster (SRB) separation.\n\nVideo footage was recorded by NASA engineering and television cameras. Motion stabilization of long range shots provides excellent close-up views of the spacecraft in flight. Microphones positioned near the launch pad and aboard the orbiter captured the roar of the engines firing, the rush of air as the shuttle accelerates, and the explosive boom of SRB separation. The soundtrack also features mission audio from launch team members at the Kennedy Space Center, flight control personnel in Houston, and the astronauts in the shuttle. \n\nThis movie is available in the following versions:\n\n<table><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-000135.jpg\" alt=\"Main Sequence\" /></td>   <td valign=\"top\"><b>Main Sequence</b> - A series of views showing space shuttle Discovery during the STS-124 ascent. The video includes broadcast television footage, high speed film, and long range tracking shots. Files are provided at 25, 30, 50, and 60 frames per second. Available with Closed Captions [CC].\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/2-LASG-CE-640x480-30.gif\" alt=\"Main Sequence with English subtitles\" /></td>   <td valign=\"top\"><b>Main Sequence with English subtitles</b> - An alternative version of the previous video presented with open captions displayed on-screen. Provided at 25 and 30 frames per second.\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-S2_000135.jpg\" alt=\"Split Screen\" /></td>   <td valign=\"top\"><b>Split Screen</b> - A side-by-side view of the ascent from different camera angles. The main sequence is shown on the left, and supplemental video is on the right. The supplemental video consists of footage from multiple shuttle missions. It includes several shots from cameras mounted on the shuttle. Provided at 30 frames per second. Available with Closed Captions [CC].\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-SE_000135.jpg\" alt=\"Technical Edition\" /></td>   <td valign=\"top\"><b>Technical Edition</b> - An alternative version of the split screen edition. Technical notes are presented on the top portion of the screen above the video, and English subtitles are displayed below. This version can be considered the Instructor's Guide or Teacher's Edition. Provided at 30 frames per second.\n</td></tr><tr><td valign=\"top\"><img src=\"https://ia601009.us.archive.org/4/items/launch-asg/launch-asg.thumbs%2FLaunch-ASG-000045.jpg\" alt=\"Opening Title Sequence\" /></td>   <td valign=\"top\"><b>Opening Title Sequence</b> - A slow-motion view of STS-124 blasting off the launch pad and accelerating past the tower. Provided at 30 frames per second. Available with Closed Captions [CC] or open captions (English subtitles).\n</td></tr></table>\nAdditional information about the audio and video content is presented below in the Shotlist section of this web page. Links to source content are provided in the Credits section.\n\nThe first five videos in the playlist are suitable for streaming at bitrates of 1800-1900 kbps. The remaining items might not stream smoothly depending on the file and available bandwidth. Please visit <a href=\"https://vimeo.com/73733009\" rel=\"ugc nofollow\">Vimeo</a> to stream or download lower bitrate videos.\n\n<i>Launch: All Systems Go</i> was developed in conjunction with <a href=\"http://archive.org/details/launch-maxt\" rel=\"ugc nofollow\"><i>Launch: Maximum Thrust</i></a> -- a similar movie that shows up to five synchronized camera angles. Viewers might also enjoy the high energy <a href=\"http://archive.org/details/launch-trailer\" rel=\"ugc nofollow\">trailer video</a>. Some of the clips used in these videos are shown at greater length in a bonus reel of <a href=\"https://archive.org/details/launch-bonus1\" rel=\"ugc nofollow\">shuttle launch tracking shots</a>.\n\nDistribution or presentation in whole or in part must be accompanied by all credits and notices, and must comply with guidelines for use of NASA imagery. MAY NOT BE USED FOR COMMERCIAL PURPOSES OR FUND RAISING, INCLUDING BUT NOT LIMITED TO GENERATION OF ADVERTISING REVENUE. Persons depicted or speaking in this work appear for illustrative purposes only. No endorsement of any commercial product, process, or service is stated or implied. Presented without warranty, guarantee, or any representation regarding accuracy, performance, reliability, security, currentness, or otherwise. The producer, Profitic, content providers, and their members, officers, employees, agents, and/or suppliers shall not be liable to any person or entity for any damages, costs, or proceeding arising out of use of this work or otherwise.\n\nUPDATE March 2014: An issue in the soundtrack was resolved by remixing the audio. Previously the crew conversation recorded over the shuttle's intercom system did not play properly on some mobile devices.",
@@ -7763,6 +7854,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2015/09/22/818-140182080_large.mp4",
       "validatedAt": "2026-12-13T21:47:22.056285+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147064849",
+      "source": "wikimedia-commons",
+      "source_id": "147064849",
+      "title": "Living in Space- Family Video Conference.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Living_in_Space-_Family_Video_Conference.webm/330px-Living_in_Space-_Family_Video_Conference.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ALiving_in_Space-_Family_Video_Conference.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALiving_in_Space-_Family_Video_Conference.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205052+00:00",
+      "files": [
+        {
+          "name": "Living in Space- Family Video Conference.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Living_in_Space-_Family_Video_Conference.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Living_in_Space-_Family_Video_Conference.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184455+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -9239,6 +9358,34 @@
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:43:55.317755+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:187621113",
+      "source": "wikimedia-commons",
+      "source_id": "187621113",
+      "title": "NASA Astronaut Discusses Life In Space With International Space University Space Studies Program (iss073m262051058).webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nasa.gov/johnson/\">NASA Johnson Space Center</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm/500px-NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ANASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205091+00:00",
+      "files": [
+        {
+          "name": "NASA Astronaut Discusses Life In Space With International Space University Space Studies Program (iss073m262051058).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/NASA_Astronaut_Discusses_Life_In_Space_With_International_Space_University_Space_Studies_Program_%28iss073m262051058%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184464+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -13649,6 +13796,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:41780025",
+      "source": "pexels",
+      "source_id": "41780025",
+      "title": "Nicola Narracci — vídeo 41780025",
+      "description": "",
+      "creator": "Nicola Narracci",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/41780025/pexels-photo-41780025.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/dynamic-space-journey-through-a-black-hole-41780025/",
+      "sourceUrl": "https://www.pexels.com/video/dynamic-space-journey-through-a-black-hole-41780025/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-20T12:23:41.526094+00:00",
+      "files": [
+        {
+          "name": "Nicola Narracci — vídeo 41780025",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41780025/17903933_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41780025/17903933_640_360_30fps.mp4",
+      "validatedAt": "2026-12-20T12:27:37.184277+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Ocean-Moon-Glint-And-City-Night-Lights-In-4K-UHD",
       "title": "Ocean Moon Glint and City Night Lights in 4K UHD",
       "description": "<span style=\"font-size:11pt;font-family:Calibri, sans-serif;\">This\ntime-lapse imagery taken by NASA astronaut Jack Fischer from the International\nSpace Station in 4K Ultra High Definition takes us over the Pacific Ocean’s\nmoon glint and above the night lights of San Francisco, Calif. through Denver,\nColo.</span>",
@@ -16805,6 +16980,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:198798100",
+      "source": "wikimedia-commons",
+      "source_id": "198798100",
+      "title": "Roman Space Telescope Launches from Cape Canaveral Space Force Station (1021771).webm",
+      "description": "",
+      "creator": "U.S. Space Force video by Staff Sgt. <a rel=\"nofollow\" class=\"external text\" href=\"https://www.dvidshub.net/portfolio/1779658\">Spencer Contreras</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm/500px-Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ARoman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARoman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205111+00:00",
+      "files": [
+        {
+          "name": "Roman Space Telescope Launches from Cape Canaveral Space Force Station (1021771).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_%281021771%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184472+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "revelation-de-stanley-kubrick-sur-lalunissage-vf",
       "title": "Révélation De Stanley Kubrick Sur L'alunissage VF",
       "description": "<p align=\"center\" style=\"margin-bottom:0cm;\">Stanley Kubrick : <i>« Je\nvais confirmer les rumeurs selon lesquelles l’alunissage serait un\nfaux. Eh bien, je vais confirmer ces rumeurs et dire que j’ai été\ncelui qui a fait ça »</i>.</p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\">Scott C. Waring : Cette\nvidéo a été secrètement publiée, 15 années après la mort de\nStanley Kubrick. Il a précisément indiqué qu’il ne voulait pas\nque sa confession soit publiée au moins avant une quinzaine\nd’années. Il est mort en 1999. La vidéo est totalement réelle,\net sa confession donne un indice sur sa mort plus qu’étrange à\nl’âge de 71 ans après le tournage du film Eyes Wide Shot. \n</p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\">Yahoo News : La vidéo\nprésente Kubrick qui dit à son interlocuteur, « J’ai perpétré\nune fraude massive contre le public Américain, et je vais vous en\nrévéler les détails. Elle implique le gouvernement des Etats-Unis\net la NASA. Les alunissages ont été forgés de toutes pièces, nous\nne sommes pas allés sur la Lune, je suis la personne qui a fabriqué\nles alunissages. » « Je suis sérieux, très sérieux. Oui, tout\nest faux. » A déclaré Kubrick avant sa mort avant de déclarer, «\nJe considère cette vidéo comme mon chef d’oeuvre, » et a déclaré\nque son oeuvre 2001 : Une odyssée de l’espace, est la raison pour\nlaquelle « on lui a donné ce travail en premier lieu. » \n</p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p align=\"justify\" style=\"margin-bottom:0cm;\">La notion que Kubrick a\nforgé sur les alunissages a été présentée dans un documentaire\nfait en 2013, « Chambre 237 » (Room 237 en anglais), dans lequel\nl’interview suggère que le film « The Shining » de Kubrick, en\n1980, est en fait la confession cryptique du directeur quant à ces\nfaux alunissages. Une autre théorie suggère que Kubrick a travaillé\navec la société secrète des illuminati, et que la séquence\nd’orgie dans le film « Eyes Wide Shut » avait pour intention de\nrévéler son fonctionnement interne. \n</p><p align=\"justify\" style=\"margin-bottom:0cm;\"><br /></p>\n<p style=\"margin-bottom:0cm;\">Sources : </p><p style=\"margin-bottom:0cm;\">https://www.youtube.com/watch?v=gk6suopejso&feature=share&fbclid=IwAR3BIj0TeBxGzCXDn1Xv_TXofAZ_fGwZ_zUdeSQfcD47glK3rYmzliMb5i4&ab_channel=INDIGOREPTILES<br /></p><p style=\"margin-bottom:0cm;\">https://www.youtube.com/watch?v=iTn5cE2v7Hc&ab_channel=InstitutLumi%C3%A8re<br /></p><p style=\"margin-bottom:0cm;\"><br /></p>",
@@ -18032,6 +18235,118 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2015/08/07/4-135665514_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483801+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:187839176",
+      "source": "wikimedia-commons",
+      "source_id": "187839176",
+      "title": "Space Station Astronauts Discuss Life In Space With Utah Students – June 27, 2025 (iss073m261781508).webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nasa.gov/johnson/\">NASA Johnson Space Center</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm/500px-Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205171+00:00",
+      "files": [
+        {
+          "name": "Space Station Astronauts Discuss Life In Space With Utah Students – June 27, 2025 (iss073m261781508).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Space_Station_Astronauts_Discuss_Life_In_Space_With_Utah_Students_%E2%80%93_June_27%2C_2025_%28iss073m261781508%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184489+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147372533",
+      "source": "wikimedia-commons",
+      "source_id": "147372533",
+      "title": "Space Station Live- Designing an Exercise Program for Space.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm/500px-Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Designing_an_Exercise_Program_for_Space.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Designing_an_Exercise_Program_for_Space.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205189+00:00",
+      "files": [
+        {
+          "name": "Space Station Live- Designing an Exercise Program for Space.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Space_Station_Live-_Designing_an_Exercise_Program_for_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184498+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147372127",
+      "source": "wikimedia-commons",
+      "source_id": "147372127",
+      "title": "Space Station Live- Nutrition in Space.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Space_Station_Live-_Nutrition_in_Space.webm/500px-Space_Station_Live-_Nutrition_in_Space.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Nutrition_in_Space.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Nutrition_in_Space.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205207+00:00",
+      "files": [
+        {
+          "name": "Space Station Live- Nutrition in Space.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Space_Station_Live-_Nutrition_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Space_Station_Live-_Nutrition_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184506+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:147372237",
+      "source": "wikimedia-commons",
+      "source_id": "147372237",
+      "title": "Space Station Live- Tracking How Astronauts Run in Space.webm",
+      "description": "",
+      "creator": "NASA",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm/500px-Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205225+00:00",
+      "files": [
+        {
+          "name": "Space Station Live- Tracking How Astronauts Run in Space.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Space_Station_Live-_Tracking_How_Astronauts_Run_in_Space.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184514+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -20097,6 +20412,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:188810601",
+      "source": "wikimedia-commons",
+      "source_id": "188810601",
+      "title": "Tour the ISS- 25 Years of Humans in Space (jsc2025m000041).webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nasa.gov/johnson/\">NASA Johnson Space Center</a>",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm/500px-Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ATour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205245+00:00",
+      "files": [
+        {
+          "name": "Tour the ISS- 25 Years of Humans in Space (jsc2025m000041).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tour_the_ISS-_25_Years_of_Humans_in_Space_%28jsc2025m000041%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184522+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:176461797",
       "source": "wikimedia-commons",
       "source_id": "176461797",
@@ -20629,6 +20972,34 @@
       "playbackUrl": "https://archive.org/download/UFOetryWeNeverWentToTheMoonPNTV/UFOetryWeNeverWentToTheMoonPNTV_512kb.mp4",
       "validatedAt": "2026-10-20T16:36:35.053304+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:175905874",
+      "source": "wikimedia-commons",
+      "source_id": "175905874",
+      "title": "What is space weather- (SVS14907).webm",
+      "description": "",
+      "creator": "NASA's Scientific Visualization Studio - “Andromeda” by David Naroth, Arun Ganapathy &amp; Victor Mercader [BMI] from Universal Production Music",
+      "category": "ciencia",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/What_is_space_weather-_%28SVS14907%29.webm/500px-What_is_space_weather-_%28SVS14907%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AWhat_is_space_weather-_%28SVS14907%29.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWhat_is_space_weather-_%28SVS14907%29.webm",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205263+00:00",
+      "files": [
+        {
+          "name": "What is space weather- (SVS14907).webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/What_is_space_weather-_%28SVS14907%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/What_is_space_weather-_%28SVS14907%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184529+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -45903,6 +46274,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:146797",
+      "source": "pixabay",
+      "source_id": "146797",
+      "title": "dance, man, group, animation, 3D animation, cartoon, funny, playful, movement, dancing, full-body, isolated, white background, glasses, cap, green shirt, casual clothing, digital render, entertainment, white",
+      "description": "",
+      "creator": "patw64",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-146797/",
+      "sourceUrl": "https://pixabay.com/videos/id-146797/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-20T12:23:51.346057+00:00",
+      "files": [
+        {
+          "name": "dance, man, group, animation, 3D animation, cartoon, funny, playful, movement, dancing, full-body, isolated, white background, glasses, cap, green shirt, casual clothing, digital render, entertainment, white",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2023/01/16/146797-789915515_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2023/01/16/146797-789915515_large.mp4",
+      "validatedAt": "2026-12-20T12:27:37.184396+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "dandadan-ep-1",
       "title": "Dandadan S1-S2",
       "description": "Dandadan S1-S2",
@@ -49593,6 +49992,34 @@
       "playbackUrl": "https://archive.org/download/gabby_alls_well/gabby_alls_well_512kb.mp4",
       "validatedAt": "2026-10-16T11:38:19.768556+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:50409539",
+      "source": "wikimedia-commons",
+      "source_id": "50409539",
+      "title": "Galaxy Collision Animation- James Webb Space Telescope Science.webm",
+      "description": "",
+      "creator": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/user/NASAWebbTelescope\">James Webb Space Telescope (JWST)</a>",
+      "category": "desenhos",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm/500px-Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AGalaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGalaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.204989+00:00",
+      "files": [
+        {
+          "name": "Galaxy Collision Animation- James Webb Space Telescope Science.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Galaxy_Collision_Animation-_James_Webb_Space_Telescope_Science.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184430+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -56937,6 +57364,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "Prest-oChange-o_910",
+      "title": "Prest-O Change-O",
+      "description": "Someone requested this cartoon and I found it in my Youtube videos I downloaded a few years back. Watch and Enjoy.",
+      "year": "",
+      "creator": "Jones, Chuck",
+      "subject": "Classic Cartoons; Vintage cartoons; Animation shorts",
+      "collection": "more_animation, animationandcartoons",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/Prest-oChange-o_910",
+      "thumbnail": "https://archive.org/services/img/Prest-oChange-o_910",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Prest-oChange-o1939.mp4",
+          "format": "h.264",
+          "size": 42551324,
+          "url": "https://archive.org/download/Prest-oChange-o_910/Prest-oChange-o1939.mp4"
+        },
+        {
+          "name": "Prest-oChange-o1939.ogv",
+          "format": "Ogg Video",
+          "size": 32434668,
+          "url": "https://archive.org/download/Prest-oChange-o_910/Prest-oChange-o1939.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/Prest-oChange-o_910/Prest-oChange-o1939.mp4",
+      "validatedAt": "2026-12-20T12:22:03.102131+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "popeye_private_eye_popeye",
       "title": "Private Eye Popeye",
       "description": "Olive Oyl is the femme fatale with a valuable, green, glowing jewel in need of protection. Popeye plays private eye and saves the day. Animation by Tom Johnson and Frank Endres. Story by I. Klein. Music by Winston Sharples. Produced in 1954.",
@@ -57723,6 +58182,38 @@
       ],
       "playbackUrl": "https://archive.org/download/RideforC1937/RideforC1937_edit.mp4",
       "validatedAt": "2026-10-16T03:52:42.737655+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks",
+      "title": "Rinse Repeat - PBS Kids – Bookworm Bunch ¦ 2001 ¦ Full Episodes With Programming Breaks",
+      "description": "This is a \"bootleg television broadcast\" created by the Youtube channel <br />rinse repeat. I'm uploading it to preserve their work after the channel <br />was taken down. Also included are the original thumbnail and video <br /><div>description.</div>",
+      "year": "",
+      "creator": "rinse repeat",
+      "subject": "youtube, bootleg, cartoons, television",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks",
+      "thumbnail": "https://archive.org/services/img/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "PBS Kids – Bookworm Bunch ¦ 2001 ¦ Full Episodes with Programming Breaks (360p_30fps_H264-128kbit_AAC).ia.mp4",
+          "format": "h.264 IA",
+          "size": 588919675,
+          "url": "https://archive.org/download/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks/PBS%20Kids%20%E2%80%93%20Bookworm%20Bunch%20%C2%A6%202001%20%C2%A6%20Full%20Episodes%20with%20Programming%20Breaks%20%28360p_30fps_H264-128kbit_AAC%29.ia.mp4"
+        },
+        {
+          "name": "PBS Kids – Bookworm Bunch ¦ 2001 ¦ Full Episodes with Programming Breaks (360p_30fps_H264-128kbit_AAC).mp4",
+          "format": "MPEG4",
+          "size": 588919675,
+          "url": "https://archive.org/download/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks/PBS%20Kids%20%E2%80%93%20Bookworm%20Bunch%20%C2%A6%202001%20%C2%A6%20Full%20Episodes%20with%20Programming%20Breaks%20%28360p_30fps_H264-128kbit_AAC%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/pbs-kids-bookworm-bunch-2001-full-episodes-with-programming-breaks/PBS%20Kids%20%E2%80%93%20Bookworm%20Bunch%20%C2%A6%202001%20%C2%A6%20Full%20Episodes%20with%20Programming%20Breaks%20%28360p_30fps_H264-128kbit_AAC%29.ia.mp4",
+      "validatedAt": "2026-12-20T12:22:01.424367+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -59787,6 +60278,34 @@
       "playbackUrl": "https://archive.org/download/space-goofs-the-complete-series_202401/S02E13%20-%20%40spacegoofs.com%20-%20Journey%20to%20the%20Center%20of%20the%20Earth.ia.mp4",
       "validatedAt": "2026-10-20T16:20:26.661108+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:74228294",
+      "source": "wikimedia-commons",
+      "source_id": "74228294",
+      "title": "Space Shuttle Animation Collage.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/wiki/User:Rogueassasin123\" title=\"User:Rogueassasin123\">User:Rogueassasin123</a>",
+      "category": "desenhos",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Space_Shuttle_Animation_Collage.webm/500px-Space_Shuttle_Animation_Collage.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Shuttle_Animation_Collage.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASpace_Shuttle_Animation_Collage.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:21.205144+00:00",
+      "files": [
+        {
+          "name": "Space Shuttle Animation Collage.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Space_Shuttle_Animation_Collage.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Space_Shuttle_Animation_Collage.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184481+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -96307,6 +96826,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "wikimedia-commons:81856908",
+      "source": "wikimedia-commons",
+      "source_id": "81856908",
+      "title": "Lucanus Cervus fighting.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Urbel_aus_dem_All&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Urbel aus dem All (page does not exist)\">Nicolai Urbaniak</a>",
+      "category": "filmes",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lucanus_Cervus_fighting.webm/330px-Lucanus_Cervus_fighting.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3ALucanus_Cervus_fighting.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALucanus_Cervus_fighting.webm",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:24.295561+00:00",
+      "files": [
+        {
+          "name": "Lucanus Cervus fighting.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lucanus_Cervus_fighting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lucanus_Cervus_fighting.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184555+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "wikimedia-commons:106127379",
       "source": "wikimedia-commons",
       "source_id": "106127379",
@@ -102513,6 +103060,39 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "StorybookFavouritesTheThreeLittlePigsD275712PalVHS",
+      "title": "Storybook Favourites - The Three Little Pigs (D275712 Pal/VHS)",
+      "description": ". Three Little Pigs<div>. The Blind Mouseketeers</div><div>. Three Little Wolves</div><div>. Practical Pig</div><div>. Three Orphan Kittens</div><div>. Funniest Little Bunnies</div>",
+      "year": "1996",
+      "creator": "Walt Disney",
+      "subject": "Children's, Animated, Slapstick, Comedy, Action & Adventure, Family Entertainment",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "detailsUrl": "https://archive.org/details/StorybookFavouritesTheThreeLittlePigsD275712PalVHS",
+      "thumbnail": "https://archive.org/services/img/StorybookFavouritesTheThreeLittlePigsD275712PalVHS",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "Storybook Favourites - The Three Little Pigs (D275712 Pal-VHS).mp4",
+          "format": "MPEG4",
+          "size": 2308579226,
+          "url": "https://archive.org/download/StorybookFavouritesTheThreeLittlePigsD275712PalVHS/Storybook%20Favourites%20-%20The%20Three%20Little%20Pigs%20%28D275712%20Pal-VHS%29.mp4"
+        },
+        {
+          "name": "Storybook Favourites - The Three Little Pigs (D275712 Pal-VHS).ogv",
+          "format": "Ogg Video",
+          "size": 270153450,
+          "url": "https://archive.org/download/StorybookFavouritesTheThreeLittlePigsD275712PalVHS/Storybook%20Favourites%20-%20The%20Three%20Little%20Pigs%20%28D275712%20Pal-VHS%29.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/StorybookFavouritesTheThreeLittlePigsD275712PalVHS/Storybook%20Favourites%20-%20The%20Three%20Little%20Pigs%20%28D275712%20Pal-VHS%29.mp4",
+      "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+      "validatedAt": "2026-12-20T12:21:58.280700+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "pixabay:153976",
       "source": "pixabay",
       "source_id": "153976",
@@ -108541,6 +109121,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Video_of_squirrel.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-11-09T16:29:11.555677+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wikimedia-commons:175460457",
+      "source": "wikimedia-commons",
+      "source_id": "175460457",
+      "title": "VIEW OF MOUNTAINS.webm",
+      "description": "",
+      "creator": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Niyati_Sharma_1505&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Niyati Sharma 1505 (page does not exist)\">Niyati Sharma 1505</a>",
+      "category": "filmes",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/VIEW_OF_MOUNTAINS.webm/330px-VIEW_OF_MOUNTAINS.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "detailsUrl": "https://commons.wikimedia.org/wiki/File%3AVIEW_OF_MOUNTAINS.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVIEW_OF_MOUNTAINS.webm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "mediaType": "video",
+      "mimeType": "video/webm",
+      "collectedAt": "2026-12-20T12:24:24.295643+00:00",
+      "files": [
+        {
+          "name": "VIEW OF MOUNTAINS.webm",
+          "format": "video/webm",
+          "size": 0,
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/VIEW_OF_MOUNTAINS.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+        }
+      ],
+      "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/VIEW_OF_MOUNTAINS.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "validatedAt": "2026-12-20T12:27:37.184565+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -122102,6 +122710,38 @@
       ],
       "playbackUrl": "https://archive.org/download/SatanHollywoodHervvRyssen/Satan%20%C3%A0%20Hollywood%20-%20Herv%C3%A9%20Ryssen.mp4",
       "validatedAt": "2026-10-20T16:31:14.222776+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ",
+      "title": "SCENES IN 1920s CHINA   NANKING, BEIJING / PEKING, TIANJIN, SHANGHAI, NANKOW TRAVELOGUE  XD6569",
+      "description": "This silent film features footage shot around China in the late 1920s or 1930s. Throughout the film, title cards indicate where the footage was shot. The film contains shots of some of China’s great cities and historical sites. The film was presented by Cine Art Productions, Inc., an early producer of fiction and non-fiction films for the home market.The film begins with people walking at a market (0:20). Massive walls and gates with Chinese troops and officers alongside them (0:34). Historical Chinese temples that have stood for hundreds of years (0:46). People living on poorly constructed junk boats (1:05). Chinese troops marching (1:15). Recruits training (1:26). Recruits training with guns (1:38). Troops leaving to the fighting front (1:44). A Chinese armored train (1:55). A gateway to Ming’s Tomb, near Nanking (2:16). The Spirit Road leading to Ming’s Tomb with animal statues lining the path (2:26). Massive carvings of stone warriors line the path (2:36). Massive carved elephant (2:55). Massive carved horse (3:00). Enormous stone walls and the first Emperor of the Ming Dynasty is buried in a tomb behind them (3:14). Centuries old Chinese carvings (3:24). Man walks along the path to an enormous stone structure where Sun Yat Sen, who served as the first provisional president of the Republic of China is buried (3:39). Text saying, “A cross section of that vast interior, almost untouched by Western Civilization brings before you some remarkable scenes of primitive life” (4:02). The word “China” with Chinese architecture in the background (4:08).  Chinese building next to a pond (4:14). Chinese structures built on water (4:18). Large Chinese building (4:28). The bridge approaching Beijing (Peking) (4:34). Funeral of a wealthy Chinese person with people carrying an elaborate casket (4:45). Miniature house (5:05). Old Chinese man (5:12). Chinese man in tattered clothing sits on the ground (5:18). Chinese puppets in a miniature Chinese house (5:21). Five Pagoda Temple (5:32) in the city of Hohhot in Inner Mongolia in north-west China. Men throw water on the streets with a shovel to keep them clean while people push carts (5:50).  Chinese people ride in horse drawn carriages and cars (6:02). Two men pump and pour water into buckets (6:23). The Beijing city fortifications with people going about their daily lives in the streets next to them (6:38). Mukden Palace, where many former emperors are entombed (6:56). A street in Tianjin, China (7:22). Men running with carts behind him in front of a lavish building (7:33). Rug store in Tianjin, China (7:50). The gateway at Nankow Pass, about thirty miles distance from Peking at the Great Wall of China.  A man and his Bactrian/double humped camels are passing through the gate (8:00). Line of Bactrian camels (8:22). View of Hong Kong from a gondola (8:38). Flower market in Hong Kong (8:47). Hotel near Carton, on the Pearl River (9:04). Boat and a bridge on a small river (9:06). Busy city street in Shanghai, China (9:16). People gathered by flimsy boats (9:34). Street from Hankow, China which is near the Yangtze river (9:49). Cargo being transported on the back of people onto boats (10:00). River surrounded by mountains and agricultural land (10:19). Young man carrying firewood (10:36). Chinese town filled with people (10:49). \n\nMotion picture films don't last forever; many have already been lost or destroyed. For almost two decades, we've worked to collect, scan and preserve the world as it was captured on 35mm, 16mm and 8mm movies -- including home movies, industrial films, and other non-fiction. If you have endangered films you'd like to have scanned, or wish to donate celluloid to Periscope Film so that we can share them with the world, we'd love to hear from you. Contact us via the weblink below.\n\nThis film is part of the Periscope Film LLC archive, one of the largest historic military, transportation, and aviation stock footage collections in the USA. Entirely film backed, this material is available for licensing in 24p HD, 2k and 4k. For more information visit http://www.PeriscopeFilm.com",
+      "year": "",
+      "creator": "",
+      "subject": "Hong Kong, Cine Art Productions, Spirit Road, Ming Dynasty, Sun Yat Sen, Western Civilization, Pagoda Temple, Inner Mongolia, Nankow Pass, Great Wall, Stock Footage, Periscope Film",
+      "collection": "PeriscopeFilm, ephemera",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ",
+      "thumbnail": "https://archive.org/services/img/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ",
+      "category": "historia",
+      "files": [
+        {
+          "name": "tmpnsz3u449.mp4",
+          "format": "h.264",
+          "size": 57911629,
+          "url": "https://archive.org/download/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ/tmpnsz3u449.mp4"
+        },
+        {
+          "name": "tmpnsz3u449.mov",
+          "format": "QuickTime",
+          "size": 93923420,
+          "url": "https://archive.org/download/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ/tmpnsz3u449.mov"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/ORR9sKeh6Yfrwt8xYAnO3lCVhmOTvZ/tmpnsz3u449.mp4",
+      "validatedAt": "2026-12-20T12:22:29.460727+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -139686,6 +140326,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "OldTimeMusicalsPart6Of8",
+      "title": "Old Time Musicals Part 6 Of 8",
+      "description": "<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><b><u><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">Part 6</span></u></b></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">1.Make 'em Laugh -Singin' in the Rain\n1952</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">2.Alexander's Ragtime Band 1938 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">3.Oliver! 1968 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">4.Mammy - The Jazz Singer 1927</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">5.Make Believe - Showboat 1936</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">6.You're Getting To Be A Habit With Me\n- Lullaby of Broadway 1951 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">7.Anything You Can Do - Annie get your\nGun 1950</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">8.Chitty Chitty Bang Bang 1968<b></b></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">9.Maria - The Sound of Music 1965 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">10.Ready, Willing and Able - Young at\nheart 1954</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">11.Simple Melody - There's No Business\nLike Show Business 1954</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">12.Till My Love Comes To Me - Young at\nheart 1954</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">13.Who Wants To Be a Millionaire -\nHigh Society 1956<b></b></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">14.I Could Have Danced All Night - My\nFair Lady 1964</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">15.The Man That Got Away - A Star Is\nBorn 1954 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">16.Somewhere Over the Rainbow - The\nWizard of Oz 1939</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">17. People Will Say We're\nin Love - Oklahoma! 1955</span></span><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\"></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">18. Be Back Soon - Oliver!\n1968</span></span><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\"></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">19. Let's Go Fly a Kite - Mary Poppins\n1964 </span></p><p></p>",
+      "year": "2014",
+      "creator": "Frank Baverstock",
+      "subject": "Old Time Music;  Music;  Musicals; 1920's; 1930's; 1940's; 1950's; 1960's; Compilation;  Make 'Em Laugh; Singin' In The Rain; Alexander's Ragtime Band; Oliver!; Mammy; The Jazz Singer; Make Believe; Showboat; You're Getting To Be A Habit With Me; Lullaby Of Broadway; Anything You Can Do; Annie Get Your Gun; Chitty Chitty Bang Bang; Maria; The Sound Of Music; Ready, Willing And Able;  Young At Heart; Simple Melody; There's No Business Like Show Business; Till My Love Comes To Me; Young At Heart; Who Wants To Be A Millionaire; High Society; I Could Have Danced All Night; My Fair Lady; The Man That Got Away; A Star Is Born; Somewhere Over The Rainbow; The Wizard Of Oz;  People Will Say We're In Love; Oklahoma!; Be Back Soon; Oliver!; Let's Go Fly A Kite; Mary Poppins",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/OldTimeMusicalsPart6Of8",
+      "thumbnail": "https://archive.org/services/img/OldTimeMusicalsPart6Of8",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Old Time Musicals Part 6 Of 8.mp4",
+          "format": "MPEG4",
+          "size": 421846126,
+          "url": "https://archive.org/download/OldTimeMusicalsPart6Of8/Old%20Time%20Musicals%20Part%206%20Of%208.mp4"
+        },
+        {
+          "name": "Old Time Musicals Part 6 Of 8.ogv",
+          "format": "Ogg Video",
+          "size": 217043737,
+          "url": "https://archive.org/download/OldTimeMusicalsPart6Of8/Old%20Time%20Musicals%20Part%206%20Of%208.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/OldTimeMusicalsPart6Of8/Old%20Time%20Musicals%20Part%206%20Of%208.mp4",
+      "validatedAt": "2026-12-20T12:23:37.252050+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "OldTimeMusicalsPart8Of8",
       "title": "Old Time Musicals Part 8 Of 8",
       "description": "<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">1.Raindrops Keep Fallin</span><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">'  on My Head - Butch\nCassidy and the Sundance Kid 1969 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">2.Shall We Dance - The King and I 1956\n</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">3.Sixteen Going on Seventeen - The\nSound of Music 1965</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">4.They Say It's Wonderful - Annie get\nyour gun 1950<b></b></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">5.I'd Do Anything – Oliver! 1968 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">6.Ol’ Man River - Show Boat 1936</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">7.As Time Goes By - Casablanca 1943 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">8.Big Spender - Sweet Charity 1969</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">9.Blue Skies - The Jazz singer 1927 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">10. I Only Have Eyes For You - Tea for\ntwo 1950 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">11.Sisters - White Christmas 1954</span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">12.Don't Rain On My Parade - Funny\nGirl 1968 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">13.<span>Supercalifragilisticexpialidocious</span>-\nMary Poppins 1964 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">14.By the Light of the Silvery Moon\n1953 </span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">15.You'll Never Walk Alone - Carousel\n1956 <a rel=\"ugc nofollow\"></a></span></p><p></p>\n\n<p class=\"MsoNormal\" style=\"margin-bottom:6pt;\"><span style=\"font-family:Arial, 'sans-serif';\" xml:lang=\"en-us\" lang=\"en-us\">16.Climb Every Mountain - The Sound of\nMusic 1965</span></p><p></p>",
@@ -141178,6 +141850,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "SattarVideos",
+      "title": "sattar videos",
+      "description": "sattar music videos",
+      "year": "",
+      "creator": "",
+      "subject": "sattar music videos",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/SattarVideos",
+      "thumbnail": "https://archive.org/services/img/SattarVideos",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Sattar-Asheghaneh-Live-ITN-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 177238762,
+          "url": "https://archive.org/download/SattarVideos/Sattar-Asheghaneh-Live-ITN-mosicvideo.com.mp4"
+        },
+        {
+          "name": "Sattar-Ey.Asheghan-Live-ITN-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 161001985,
+          "url": "https://archive.org/download/SattarVideos/Sattar-Ey.Asheghan-Live-ITN-mosicvideo.com.mp4"
+        },
+        {
+          "name": "Sattar-Baraye.Ba.to.Boodan-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 137558218,
+          "url": "https://archive.org/download/SattarVideos/Sattar-Baraye.Ba.to.Boodan-mosicvideo.com.mp4"
+        },
+        {
+          "name": "sattar-amoozanjirbaf-persianmusicvideo.blogspot.com.mp4",
+          "format": "MPEG4",
+          "size": 133273244,
+          "url": "https://archive.org/download/SattarVideos/sattar-amoozanjirbaf-persianmusicvideo.blogspot.com.mp4"
+        },
+        {
+          "name": "Sattar-Gole.Puneh-persianmusicvideo.tk.mp4",
+          "format": "MPEG4",
+          "size": 120200129,
+          "url": "https://archive.org/download/SattarVideos/Sattar-Gole.Puneh-persianmusicvideo.tk.mp4"
+        },
+        {
+          "name": "sattar-negahe.to-persianmusicvideo.tk.mp4",
+          "format": "MPEG4",
+          "size": 117763887,
+          "url": "https://archive.org/download/SattarVideos/sattar-negahe.to-persianmusicvideo.tk.mp4"
+        },
+        {
+          "name": "sattar-ajab-sabri-khoda-darad.mp4",
+          "format": "MPEG4",
+          "size": 111349164,
+          "url": "https://archive.org/download/SattarVideos/sattar-ajab-sabri-khoda-darad.mp4"
+        },
+        {
+          "name": "sattar-ashke-ashegh-persianmusicvideo.blogspot.com.mp4",
+          "format": "MPEG4",
+          "size": 110162975,
+          "url": "https://archive.org/download/SattarVideos/sattar-ashke-ashegh-persianmusicvideo.blogspot.com.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SattarVideos/Sattar-Asheghaneh-Live-ITN-mosicvideo.com.mp4",
+      "validatedAt": "2026-12-20T12:23:37.664683+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "Scared_to_Death",
       "title": "Scared to Death",
       "description": "The only colour film Bela Lugosi starred in. He also had an uncredited minor role in another colour film, of which only black and white copies survive.\n\nThe film starts with a woman lying on a mortuary slab awaiting her autopsy, and she then narrates how she got there.\n\nYou can find more information regarding this film on its <a href=\"http://imdb.com/title/tt0039800/\" rel=\"ugc nofollow\">IMDb page</a>.",
@@ -141405,6 +142145,74 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/39472130/16812982_640_360_30fps.mp4",
       "validatedAt": "2026-10-21T19:48:33.482924+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "ShabparehVideos",
+      "title": "shabpareh videos",
+      "description": "shahram shabpareh music video",
+      "year": "",
+      "creator": "",
+      "subject": "shahram shabpareh music videos",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/ShabparehVideos",
+      "thumbnail": "https://archive.org/services/img/ShabparehVideos",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Shahram.Shabpareh-Baghe.Alefba-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 179000600,
+          "url": "https://archive.org/download/ShabparehVideos/Shahram.Shabpareh-Baghe.Alefba-mosicvideo.com.mp4"
+        },
+        {
+          "name": "Shahram.Shabpareh-Live-ITN-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 167677684,
+          "url": "https://archive.org/download/ShabparehVideos/Shahram.Shabpareh-Live-ITN-mosicvideo.com.mp4"
+        },
+        {
+          "name": "Shahram.Shabpareh-Eyval-Live-ITN-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 148119252,
+          "url": "https://archive.org/download/ShabparehVideos/Shahram.Shabpareh-Eyval-Live-ITN-mosicvideo.com.mp4"
+        },
+        {
+          "name": "Shabpareh-Vaveyla.Leyli-persianmusicvideo.tk.mp4",
+          "format": "MPEG4",
+          "size": 141030940,
+          "url": "https://archive.org/download/ShabparehVideos/Shabpareh-Vaveyla.Leyli-persianmusicvideo.tk.mp4"
+        },
+        {
+          "name": "Shahram.Shabpareh-Roozegare.Ma-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 126640675,
+          "url": "https://archive.org/download/ShabparehVideos/Shahram.Shabpareh-Roozegare.Ma-mosicvideo.com.mp4"
+        },
+        {
+          "name": "Shahram_Shabpareh-Eyval-persianmusicvideo.tk.mp4",
+          "format": "MPEG4",
+          "size": 119390767,
+          "url": "https://archive.org/download/ShabparehVideos/Shahram_Shabpareh-Eyval-persianmusicvideo.tk.mp4"
+        },
+        {
+          "name": "Shahram.Shabpareh-Eshghe.Tabestooni-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 95119765,
+          "url": "https://archive.org/download/ShabparehVideos/Shahram.Shabpareh-Eshghe.Tabestooni-mosicvideo.com.mp4"
+        },
+        {
+          "name": "Shahram.Shabpareh-Shabpareh-mosicvideo.com.mp4",
+          "format": "MPEG4",
+          "size": 91567195,
+          "url": "https://archive.org/download/ShabparehVideos/Shahram.Shabpareh-Shabpareh-mosicvideo.com.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/ShabparehVideos/Shahram.Shabpareh-Baghe.Alefba-mosicvideo.com.mp4",
+      "validatedAt": "2026-12-20T12:23:38.562024+00:00",
+      "source": "internet-archive",
       "moderationPolicy": "paused"
     },
     {
@@ -168049,13 +168857,13 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 722,
+      "count": 725,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 602,
+      "count": 607,
       "path": "catalog/desenhos.json"
     },
     {
@@ -168079,19 +168887,19 @@
     {
       "key": "historia",
       "title": "História",
-      "count": 455,
+      "count": 456,
       "path": "catalog/historia.json"
     },
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 512,
+      "count": 525,
       "path": "catalog/ciencia.json"
     },
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 467,
+      "count": 470,
       "path": "catalog/musica.json"
     }
   ],
