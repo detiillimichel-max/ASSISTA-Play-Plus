@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-20T12:27:37.187729+00:00",
-  "count": 470,
+  "updatedAt": "2026-12-21T15:33:37.994694+00:00",
+  "count": 471,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -8700,6 +8700,34 @@
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:37:35.311717+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:7313654",
+      "source": "pexels",
+      "source_id": "7313654",
+      "title": "kaboompics — vídeo 7313654",
+      "description": "",
+      "creator": "kaboompics",
+      "category": "musica",
+      "thumbnail": "https://images.pexels.com/videos/7313654/action-baking-blur-business-7313654.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/close-up-of-person-playing-a-xylophone-7313654/",
+      "sourceUrl": "https://www.pexels.com/video/close-up-of-person-playing-a-xylophone-7313654/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-21T15:30:06.421167+00:00",
+      "files": [
+        {
+          "name": "kaboompics — vídeo 7313654",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/7313654/7313654-hd_2048_1080_25fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/7313654/7313654-hd_2048_1080_25fps.mp4",
+      "validatedAt": "2026-12-21T15:33:37.991005+00:00",
       "moderationPolicy": "paused"
     },
     {

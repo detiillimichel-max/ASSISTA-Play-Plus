@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-20T12:27:37.187729+00:00",
-  "count": 525,
+  "updatedAt": "2026-12-21T15:33:37.994694+00:00",
+  "count": 526,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -2050,6 +2050,34 @@
       ],
       "playbackUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Artemis_II_and_Space_Station_Expedition_74_Astronauts_Call_in_Space_%28jsc2026m000083%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "validatedAt": "2026-10-21T19:48:33.484869+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:215500",
+      "source": "pixabay",
+      "source_id": "215500",
+      "title": "artificial intelligence, laptop, typing, computer, hologram, digital interface, data, technology, machine learning, neural network, algorithm, programming, coding, computer keyboard, hand, business, futuristic, innovation, software, data visualization",
+      "description": "",
+      "creator": "riaz-baloch",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-215500/",
+      "sourceUrl": "https://pixabay.com/videos/id-215500/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-21T15:30:09.501094+00:00",
+      "files": [
+        {
+          "name": "artificial intelligence, laptop, typing, computer, hologram, digital interface, data, technology, machine learning, neural network, algorithm, programming, coding, computer keyboard, hand, business, futuristic, innovation, software, data vi",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2024/06/06/215500_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2024/06/06/215500_large.mp4",
+      "validatedAt": "2026-12-21T15:33:37.991071+00:00",
       "moderationPolicy": "paused"
     },
     {

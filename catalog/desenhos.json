@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-20T12:27:37.187729+00:00",
-  "count": 607,
+  "updatedAt": "2026-12-21T15:33:37.994694+00:00",
+  "count": 613,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -6218,6 +6218,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "cartoon-network-uk-february-2006-2",
+      "title": "Cartoon Network UK - February 25th, 2006 Recording",
+      "description": "A recording of Cartoon Network UK from February 25th, 2006 during \"Robotboy Week\", featuring the full movie of <i>Tom Sawyer </i>on Cartoon Theatre, plus episodes of <i>Robotboy,</i> <i>What's New Scooby-Doo? </i>and <i>Xiaolin Showdown</i>, in addition to adverts and promos.",
+      "year": "2006",
+      "creator": "Cartoon Network UK",
+      "subject": "cartoon network, cartoon network uk, cartoon, cartoons, animation, tv, vhs, tom sawyer, robotboy, scooby-doo, what's new scooby-doo, xiaolin showdown",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/cartoon-network-uk-february-2006-2",
+      "thumbnail": "https://archive.org/services/img/cartoon-network-uk-february-2006-2",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Cartoon Network UK - February 2006 (2).MP4",
+          "format": "MPEG4",
+          "size": 1664691025,
+          "url": "https://archive.org/download/cartoon-network-uk-february-2006-2/Cartoon%20Network%20UK%20-%20February%202006%20%282%29.MP4"
+        },
+        {
+          "name": "Cartoon Network UK - February 2006 (2).mp4",
+          "format": "h.264",
+          "size": 1446381635,
+          "url": "https://archive.org/download/cartoon-network-uk-february-2006-2/Cartoon%20Network%20UK%20-%20February%202006%20%282%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/cartoon-network-uk-february-2006-2/Cartoon%20Network%20UK%20-%20February%202006%20%282%29.MP4",
+      "validatedAt": "2026-12-21T15:28:11.116259+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "CartoonNetworkUSATapesCompilation",
       "title": "Cartoon Network USA Tapes Compilation",
       "description": "VHS compilation of early Cartoon Network bumpers, promos, shorts and commercials.<br />",
@@ -7504,6 +7536,51 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade",
+      "title": "ComicToons - 2-in-1: Mary's Little Lamb & The Little Dutch Mill (fanmade)",
+      "description": "Join in the fun with Mary and her little lamb, and all your cartoon favourites in over 1 hour of 8 cartoon classics for children and families of all ages to enjoy again and again.<div>MARY'S LITTLE LAMB (Ub Iwerks)</div><div>THE EARLY WORM GETS THE BIRD (Tex Avery)</div><div>DOGGONE TIRED (Tex Avery)</div><div>THE SUNSHINE MAKERS (Van Beuren)</div><div>THE LITTLE DUTCH MILL (Max Fleischer)</div><div>HOLLYWOOD STEPS OUT (Tex Avery)</div><div>JUNGLE JITTERS (Friz Freleng)</div><div>IT'S A GREEK LIFE (Van Beuren)</div>",
+      "year": "1990",
+      "creator": "ComicToons and Philip L'Oro International Pictures",
+      "subject": "public domain cartoons, public domain vhs, vhs, van beuren, looney tunes, merrie melodies, warner bros. cartoons, ub iwerks, comicolor, rainbow parade, max fleischer, fleischer studios, color classics, philip l'oro, comictoons",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade",
+      "thumbnail": "https://archive.org/services/img/comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "1. Mary's Little Lamb & Other Cartoon Classics.mp4",
+          "format": "h.264",
+          "size": 171986667,
+          "url": "https://archive.org/download/comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade/1.%20Mary%27s%20Little%20Lamb%20%26%20Other%20Cartoon%20Classics.mp4"
+        },
+        {
+          "name": "2. The Little Dutch Mill & Other Cartoon Classics.mp4",
+          "format": "h.264",
+          "size": 161900667,
+          "url": "https://archive.org/download/comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade/2.%20The%20Little%20Dutch%20Mill%20%26%20Other%20Cartoon%20Classics.mp4"
+        },
+        {
+          "name": "2. The Little Dutch Mill & Other Cartoon Classics.mpg",
+          "format": "MPEG2",
+          "size": 1502492672,
+          "url": "https://archive.org/download/comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade/2.%20The%20Little%20Dutch%20Mill%20%26%20Other%20Cartoon%20Classics.mpg"
+        },
+        {
+          "name": "1. Mary's Little Lamb & Other Cartoon Classics.mpg",
+          "format": "MPEG2",
+          "size": 1465137152,
+          "url": "https://archive.org/download/comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade/1.%20Mary%27s%20Little%20Lamb%20%26%20Other%20Cartoon%20Classics.mpg"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/comictoons-2-in-1-marys-little-lamb-and-the-little-dutch-mill-fanmade/1.%20Mary%27s%20Little%20Lamb%20%26%20Other%20Cartoon%20Classics.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-21T15:28:17.761658+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "comic-toons-porky-pig",
       "title": "ComicToons - Porky Pig",
       "description": "<span style=\"color:rgb(3,3,3);font-family:Roboto, Arial, sans-serif;font-size:14px;white-space:pre-wrap;background-color:rgb(249,249,249);\">Dear Porky Pig is back in four cartoon adventures.:\nTHE TIMID TOREADOR:\nPorky fights a fierce bull in Old Mexico.\n\nALI-BABA BOUND:\nA battle in the desert with Porky as a member of the famous French Foreign Legion.\n\nWE, THE ANIMALS SQUEAK!:\nPorky becomes a radio presenter and introduces Kansas City Kitty, the best mouser in town to a spellbound audience - but there's a twist in her tale.\n\nNOTES TO YOU:\nWhen poor Porky Pig is tired and just wants to climb into bed and get some sleep, his local cat decides to be an opera singer and gives poor Porky terrible nightmares.\n\nBut Porky Pig takes it all in his stride and gives us a lot of laughs along the way.</span>",
@@ -7602,6 +7679,39 @@
       "playbackUrl": "https://archive.org/download/comic-toons-philip-loro-international-pictures/ComicToons%20-%20Teddy%20%26%20Friends.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
       "validatedAt": "2026-10-20T16:20:31.840799+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "comic-toons-winky-the-watchman-other-cartoon-classics",
+      "title": "ComicToons - Winky The Watchman & Other Cartoon Classics",
+      "description": "4 animated cartoon classics including:<div>WINKY THE WATCHMAN - Produced & directed by HUGH HARMAN, 1945.</div><div>AIN'T WE GOT FUN? - Produced by LEON SCHLESINGER, directed by TEX AVERY, 1937.</div><div>LOVE & CURSES - Produced by LEON SCHLESINGER, directed by BEN HARDAWAY & CAL DALTON, 1938.</div><div>COUNT ME OUT featuring Egghead - Produced by LEON SCHLESINGER, directed by BEN HARDAWAY & CAL DALTON, 1938.</div><div><br /></div><div>Released by COMICTOONS</div><div>Produced by PHILIP L'ORO INTERNATIONAL PICTURES</div>",
+      "year": "1990",
+      "creator": "Philip L'Oro International Pictures and ComicToons",
+      "subject": "public domain cartoons, public domain vhs, comictoons, comictoons vhs, winky the watchman, egghead, looney tunes, merrie melodies",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "detailsUrl": "https://archive.org/details/comic-toons-winky-the-watchman-other-cartoon-classics",
+      "thumbnail": "https://archive.org/services/img/comic-toons-winky-the-watchman-other-cartoon-classics",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "ComicToons - Winky the Watchman & Other Cartoon Classics.mp4",
+          "format": "h.264",
+          "size": 167742547,
+          "url": "https://archive.org/download/comic-toons-winky-the-watchman-other-cartoon-classics/ComicToons%20-%20Winky%20the%20Watchman%20%26%20Other%20Cartoon%20Classics.mp4"
+        },
+        {
+          "name": "ComicToons - Winky the Watchman & Other Cartoon Classics.mpg",
+          "format": "MPEG2",
+          "size": 1047267328,
+          "url": "https://archive.org/download/comic-toons-winky-the-watchman-other-cartoon-classics/ComicToons%20-%20Winky%20the%20Watchman%20%26%20Other%20Cartoon%20Classics.mpg"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/comic-toons-winky-the-watchman-other-cartoon-classics/ComicToons%20-%20Winky%20the%20Watchman%20%26%20Other%20Cartoon%20Classics.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "validatedAt": "2026-12-21T15:28:18.926088+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -11139,6 +11249,34 @@
       "playbackUrl": "https://archive.org/download/FifthColumnMouse19431/Fifth%20Column%20Mouse%20%281943%29-1.mp4",
       "validatedAt": "2026-10-20T16:21:10.798496+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:1080",
+      "source": "pixabay",
+      "source_id": "1080",
+      "title": "fish, cartoon, underwater, ocean, sea, aquatic, swimming, colorful, seaweed, seagrass, marine-life, animation, illustration, aquatic-plant, sunbeam, deep-water, nature, ecosystem, fantasy, blue, fish-character",
+      "description": "",
+      "creator": "Vimeo-Free-Videos",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-1080/",
+      "sourceUrl": "https://pixabay.com/videos/id-1080/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-21T15:30:12.627739+00:00",
+      "files": [
+        {
+          "name": "fish, cartoon, underwater, ocean, sea, aquatic, swimming, colorful, seaweed, seagrass, marine-life, animation, illustration, aquatic-plant, sunbeam, deep-water, nature, ecosystem, fantasy, blue, fish-character",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2015/10/18/1080-142790249_medium.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2015/10/18/1080-142790249_medium.mp4",
+      "validatedAt": "2026-12-21T15:33:37.991123+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -17220,6 +17358,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "nickelodeon-commercials-may-3-1999480p",
+      "title": "Nickelodeon May 1999 Commercial Collection",
+      "description": "A collection of commercials that aired on Nickelodeon on May 3, 1999 during episodes of Rugrats and CatDog. Originally recorded by Youtube user That Weirdo Who Makes Videos. The commercials are:<br /><br />- We'll be right back after these messages<br />- Nickelodeon Double Plays promo<br />- Pringles: \"Everybody Pringles!\"<br />- Pringles Pizza-Licious: \"Opera Chef\"<br />- Kellogg's K-Sentials: \"Win a one-on-one contest with Grant Hill\"/\"Win a ride with Jeff Gordon\"<br />- Reese's Crunchy Cookie Cup: \"Geologist Ted Barton\"<br />- Now back to the show<br />- Rugrats end credits/Hey Arnold on the Nickel-O-Zone audio promo<br />- Spongebob Squarepants promo<br />- Mott's Rugrats and Blue's Clues Apple Sauce (partial)<br />- McDonald's: \"Baseball Pit\"/\"Ronald McDonald and the Visitors from Outer Space\"<br />- Baby Bottle Pop: \"They look like babies!\"<br />- The Big Help Update<br />- Nickelodeon Farm bumper<br />- We'll be right back after these messages<br />- Hey Arnold Double Plays on the Nickel-O-Zone promo<br />- Kellogg's K-Sentials: \"Win a one-on-one contest with Grant Hill\"/\"Win a ride with Jeff Gordon\" (repeat)<br />- Little Caesars: \"Celebrating Turning 40 with Free Pizza\"<br />- Reese's Peanut Butter Cups: \"Stephanie Becker\"<br />- Walking Rugrats Dolls<br />- The Big Help promo<br />- Figure It Out promo<br />- Now back to the show",
+      "year": "1999",
+      "creator": "That Weirdo Who Makes Videos",
+      "subject": "1999, May, May 1999, Commercials, Cartoons, Nickelodeon, Rugrats, CatDog, The Journey of Allen Strange, The Angry Beavers, Cousin Skeeter, Rocko's Modern Life, Pringles, C+C Music Factory, Gonna Make You Sweat, Everybody Dance Now, Kellogg's, Cereal, K-Sentials, Froot Loops, Apple Jacks, Frosted Flakes, Corn Pops, Basketball, Grant Hill, Nascar, Jeff Gordon, Reese's, Spongebob, Nick Jr., Blue's Clues, Mott's, Apple Sauce, McDonald's, Happy Meal, Ronald McDonald, The Wacky Adventures of Ronald McDonald, Baby Bottle Pop, The Big Help, Burger King, Nickel-O-Zone, Hey Arnold, Little Caesars, Figure It Out",
+      "collection": "classic_tv_commercials, television",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/nickelodeon-commercials-may-3-1999480p",
+      "thumbnail": "https://archive.org/services/img/nickelodeon-commercials-may-3-1999480p",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Nickelodeon Commercials May 3 1999480p.ia.mp4",
+          "format": "h.264 IA",
+          "size": 50076813,
+          "url": "https://archive.org/download/nickelodeon-commercials-may-3-1999480p/Nickelodeon%20Commercials%20May%203%201999480p.ia.mp4"
+        },
+        {
+          "name": "Nickelodeon Commercials May 3 1999480p.mp4",
+          "format": "MPEG4",
+          "size": 50076813,
+          "url": "https://archive.org/download/nickelodeon-commercials-may-3-1999480p/Nickelodeon%20Commercials%20May%203%201999480p.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/nickelodeon-commercials-may-3-1999480p/Nickelodeon%20Commercials%20May%203%201999480p.ia.mp4",
+      "validatedAt": "2026-12-21T15:28:19.314080+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "noozles-complete",
       "title": "Noozles (Complete Series)",
       "description": "https://en.wikipedia.org/wiki/Noozles",
@@ -20722,6 +20892,33 @@
       ],
       "playbackUrl": "https://archive.org/download/SantasSurprise1947ChristmasCartoonHD/Santa%27s%20Surprise%20%281947%29%20-%20Christmas%20cartoon%20%5BHD%5D.MP4",
       "validatedAt": "2026-10-20T16:20:16.905870+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "fox-kids-abc-saturday-morning-nypd-blue-commercials-1995-1996",
+      "title": "Saturday Morning Cartoon Commercials - Fox Kids, ABC Kids & NYPD Blue (From 1995/1996)",
+      "description": "This took over 2 months to encode and repair to visible form. The original tape is currently missing, so I used a back-up made by a JVC DVD+/-RW recorder. Since the disc plays odd (the JVC recorder authored the disc to stop between titles), I was unable to to just record this by playing it out to via HDMI recorder. (I'm unable to secure time for just babysitting a DVD playing.) Anyway, I did the best, slowest, surest upconvert using Handbrake, VisualHub, and Lightworks.<div><br /></div><div>The Saturday Morning Cartoons commercials are from either Fox Kids or ABC Kids, from the cartoons Where on Earth is Carmen Sandiego? and ReBoot, while the non-children commercials are from NYPD Blue.</div><div><br /></div><div>From the autumn of 1995, I think, though I think one of the group of commercials is from early 1996.</div>",
+      "year": "1995",
+      "creator": "Tyrone L. Warbasse",
+      "subject": "KTNV, KTNV Ch. 13, KTNV Channel 13, ABC, American Broadcasting Company, KVVU, KVVU Ch. 5, KVVU Channel 5, Fox 5 Las Vegas, Fox 5, Fox, Fox Network, FOX, ReBoot, Where on Earth is Carmen Sandiego?, Where in the World is Carmen Sandiego?, Carmen Sandiego, Commercial Bumpers, Fox Kids Network, Fox Kids, ABC Saturday Morning, ABC Kids, 1 Saturday Morning, Prime Time TV, NYPD Blue, Andy Sipowicz, Dennis Franz, Jimmy Smits, Sitcoms, Tim Allen, In Living Color, Coach, Rosanne, Boy Meets World, PSA, Public Service Announcement, Partnership for a Drug-Free America, Nightmare Fuel, Saturday Morning Cartoons, Toy Commercials, American History, The 90s, Las Vegas, Las Vegas Broadcast Market, Tyrone L. Warbasse, Las Vegas Time Machine, Grumpy Bear Plays, Grumpy Bear, Annoyed Comic Book Grump, ACBG, Las Vegas History, Las Vegas Television, Nevada, Nevada History, Retro, Vintage, Nostalgia, Old, Past, History as it Happened, Commercials, VHS",
+      "collection": "vhscommercials, vhsvault",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/fox-kids-abc-saturday-morning-nypd-blue-commercials-1995-1996",
+      "thumbnail": "https://archive.org/services/img/fox-kids-abc-saturday-morning-nypd-blue-commercials-1995-1996",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Fox Kids ABC Saturday Morning NYPD Blue Commercials 1995-1996.mp4",
+          "format": "MPEG4",
+          "size": 1769633597,
+          "url": "https://archive.org/download/fox-kids-abc-saturday-morning-nypd-blue-commercials-1995-1996/Fox%20Kids%20ABC%20Saturday%20Morning%20NYPD%20Blue%20Commercials%201995-1996.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/fox-kids-abc-saturday-morning-nypd-blue-commercials-1995-1996/Fox%20Kids%20ABC%20Saturday%20Morning%20NYPD%20Blue%20Commercials%201995-1996.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-21T15:28:18.233458+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
