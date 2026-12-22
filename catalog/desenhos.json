@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-21T15:33:37.994694+00:00",
-  "count": 613,
+  "updatedAt": "2026-12-22T14:10:33.471325+00:00",
+  "count": 614,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -21352,6 +21352,75 @@
       ],
       "playbackUrl": "https://archive.org/download/secret-mountain-fort-awesome/Secret%20Mountain%20Fort%20Awesome%20Season%202_S02E06_Stealing%20the%20Sun%20_%205%20Disgustoids%20and%20a%20Baby.ia.mp4",
       "validatedAt": "2026-10-20T16:19:40.655765+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "kid-vid-see-and-learn-1985-vhs",
+      "title": "See and Learn: Classic Lessons for Kids",
+      "description": "A comprehensive classic educational series for young children, designed to build foundational skills and develop cognitive awareness. The videos offer diverse lessons covering numbers, colors, basic concepts, and interactive skills. The series relies on a simplified visual style, cheerful songs, and engaging games that make learning both fun and easy to comprehend.",
+      "year": "1985",
+      "creator": "Kid Stuff Records",
+      "subject": "kid-vid, kid-stuff-records, see-and-learn, 1985-vhs, educational-vhs, classic-kids-shows, 80s-cartoons, vintage-educational, children-learning, أشرطة_فيديو_قديمة, تعليم_الأطفال, أرشيف_الطفل, سلسلة_انظر_وتعلم, برامج_الثمانينات",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/kid-vid-see-and-learn-1985-vhs",
+      "thumbnail": "https://archive.org/services/img/kid-vid-see-and-learn-1985-vhs",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "20 see-and-sing-Rainy-Day-Finger-Play-&-Fun-Songs-(1985)-02.ia.mp4",
+          "format": "h.264 IA",
+          "size": 1188668401,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/20%20see-and-sing-Rainy-Day-Finger-Play-%26-Fun-Songs-%281985%29-02.ia.mp4"
+        },
+        {
+          "name": "20 see-and-sing-Rainy-Day-Finger-Play-&-Fun-Songs-(1985)-02.mp4",
+          "format": "MPEG4",
+          "size": 1188668401,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/20%20see-and-sing-Rainy-Day-Finger-Play-%26-Fun-Songs-%281985%29-02.mp4"
+        },
+        {
+          "name": "11 See-and-Read-Transformers-Satellite-of-Doom-When-Continents-Collide-03.mp4",
+          "format": "MPEG4",
+          "size": 1015839398,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/11%20See-and-Read-Transformers-Satellite-of-Doom-When-Continents-Collide-03.mp4"
+        },
+        {
+          "name": "22 See-And-Sing-All-Time-Favorites-1985-VHS-04.mp4",
+          "format": "MPEG4",
+          "size": 1000572412,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/22%20See-And-Sing-All-Time-Favorites-1985-VHS-04.mp4"
+        },
+        {
+          "name": "21 See-And-Sing-Songs-Of-America-1985-VHS-03.mp4",
+          "format": "MPEG4",
+          "size": 970104760,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/21%20See-And-Sing-Songs-Of-America-1985-VHS-03.mp4"
+        },
+        {
+          "name": "14 See-and-Read-G.I.-Joe-Cobra-Strikes!-Destro's-Doomsday-Auction-06.mp4",
+          "format": "MPEG4",
+          "size": 885191617,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/14%20See-and-Read-G.I.-Joe-Cobra-Strikes%21-Destro%27s-Doomsday-Auction-06.mp4"
+        },
+        {
+          "name": "13 See-and-Read-Super-Powers-Darkseid-of-the-Moon!-05.mp4",
+          "format": "MPEG4",
+          "size": 411583070,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/13%20See-and-Read-Super-Powers-Darkseid-of-the-Moon%21-05.mp4"
+        },
+        {
+          "name": "16 See-and-Read-Rainbow-Brite-Gloom-Over-Rainbow-Land-Twink's-Surprise-08.mp4",
+          "format": "MPEG4",
+          "size": 409288415,
+          "url": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/16%20See-and-Read-Rainbow-Brite-Gloom-Over-Rainbow-Land-Twink%27s-Surprise-08.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/kid-vid-see-and-learn-1985-vhs/20%20see-and-sing-Rainy-Day-Finger-Play-%26-Fun-Songs-%281985%29-02.ia.mp4",
+      "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-12-22T14:05:44.923121+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

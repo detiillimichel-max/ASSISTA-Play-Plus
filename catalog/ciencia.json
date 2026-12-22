@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-21T15:33:37.994694+00:00",
-  "count": 526,
+  "updatedAt": "2026-12-22T14:10:33.471325+00:00",
+  "count": 527,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -13222,6 +13222,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2017/11/02/12716-241674181_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.483493+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:91633",
+      "source": "pixabay",
+      "source_id": "91633",
+      "title": "neuron, brain, mind, psychology, thought, idea, electricity, current, blue, dark, synapse, network, connection, biology, neurology, science, circuit, technology, energy, lighting",
+      "description": "",
+      "creator": "mirerek8",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-91633/",
+      "sourceUrl": "https://pixabay.com/videos/id-91633/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-22T14:07:12.547190+00:00",
+      "files": [
+        {
+          "name": "neuron, brain, mind, psychology, thought, idea, electricity, current, blue, dark, synapse, network, connection, biology, neurology, science, circuit, technology, energy, lighting",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2021/10/10/91633-629213975_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2021/10/10/91633-629213975_large.mp4",
+      "validatedAt": "2026-12-22T14:10:33.468975+00:00",
       "moderationPolicy": "paused"
     },
     {
