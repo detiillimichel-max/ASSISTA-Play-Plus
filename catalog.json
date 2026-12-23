@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-22T14:10:33.471325+00:00",
+  "updatedAt": "2026-12-23T13:58:52.795594+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 113,
-  "multiSourceAcceptedThisRun": 1,
+  "metadataChecksThisRun": 118,
+  "multiSourceAcceptedThisRun": 4,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -18,7 +18,7 @@
     "pixabay": {
       "requests": 1,
       "found": 150,
-      "accepted": 141,
+      "accepted": 142,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -33,8 +33,8 @@
     },
     "wikimedia_commons": {
       "requests": 1,
-      "found": 64,
-      "accepted": 64,
+      "found": 53,
+      "accepted": 53,
       "errors": 0,
       "status": "ok",
       "partialResultsKept": true
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 1
+      "requestErrors": 3
     },
     "prelinger": {
       "requests": 1,
@@ -191,8 +191,8 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 5,
-      "cacheMisses": 245,
+      "cacheHits": 1,
+      "cacheMisses": 249,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
         "pexels": 8,
@@ -203,7 +203,7 @@
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 1,
+        "library_of_congress": 5,
         "internet_archive": 1
       },
       "apiBudgets": {
@@ -306,6 +306,14 @@
           {
             "type": "request",
             "error": "The read operation timed out"
+          },
+          {
+            "type": "request",
+            "error": "The read operation timed out"
+          },
+          {
+            "type": "request",
+            "error": "The read operation timed out"
           }
         ],
         "other": [
@@ -321,7 +329,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 4052,
+  "count": 4063,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -17181,6 +17189,34 @@
       "playbackUrl": "https://archive.org/download/satellites_202003/SATILLITES/HEXAGON%20PROGRAM.mp4",
       "validatedAt": "2026-10-20T16:35:32.725193+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:124488",
+      "source": "pixabay",
+      "source_id": "124488",
+      "title": "Saturn, planet, ring, space, star, moon, asteroid, spacecraft, solar system, orbit, astronomy, space animation, 3D animation, computer graphics, gas giant, planetary ring, space dust, deep space, celestial body, space exploration, space scene, orange glow",
+      "description": "",
+      "creator": "AdisResic",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-124488/",
+      "sourceUrl": "https://pixabay.com/videos/id-124488/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-23T13:54:57.786299+00:00",
+      "files": [
+        {
+          "name": "Saturn, planet, ring, space, star, moon, asteroid, spacecraft, solar system, orbit, astronomy, space animation, 3D animation, computer graphics, gas giant, planetary ring, space dust, deep space, celestial body, space exploration, space sce",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/07/17/124488-731103692_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/07/17/124488-731103692_large.mp4",
+      "validatedAt": "2026-12-23T13:58:52.790329+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -56523,6 +56559,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pixabay:12922",
+      "source": "pixabay",
+      "source_id": "12922",
+      "title": "piggy bank, golden, dollar sign, finance, saving, wealth, investment, currency, 3d animation, financial, money, banking, economy, business, illustration, loop, animated, design, pig, shiny",
+      "description": "",
+      "creator": "QuinceCreative",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-12922/",
+      "sourceUrl": "https://pixabay.com/videos/id-12922/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-23T13:55:00.392213+00:00",
+      "files": [
+        {
+          "name": "piggy bank, golden, dollar sign, finance, saving, wealth, investment, currency, 3d animation, financial, money, banking, economy, business, illustration, loop, animated, design, pig, shiny",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2017/11/13/12922-242538643_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2017/11/13/12922-242538643_large.mp4",
+      "validatedAt": "2026-12-23T13:58:52.790396+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "videoplayback_3_20181023",
       "title": "PIGS IN THE POLKA",
       "description": "CARTOON",
@@ -59178,6 +59242,62 @@
       ],
       "playbackUrl": "https://archive.org/download/vts-01-1_20221001_1526/VTS_01_3.mp4",
       "validatedAt": "2026-12-12T22:14:46.095962+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "vts-01-1_20220924_1540",
+      "title": "Saturday Morning Cartoons (Feburay 2, 1989) Marvel Action Universe",
+      "description": "<div>For NEXT Saturday Morning! I'll upload next Friday night!</div><div><br /></div><div>Enjoy!</div><div><br /></div><div>~CW~<br /></div>",
+      "year": "1989",
+      "creator": "",
+      "subject": "80s, 90s, cartoons, tv, woc",
+      "collection": "vhskids, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/vts-01-1_20220924_1540",
+      "thumbnail": "https://archive.org/services/img/vts-01-1_20220924_1540",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "VTS_01_3.mp4",
+          "format": "h.264",
+          "size": 183174302,
+          "url": "https://archive.org/download/vts-01-1_20220924_1540/VTS_01_3.mp4"
+        },
+        {
+          "name": "VTS_01_2.mp4",
+          "format": "h.264",
+          "size": 183120587,
+          "url": "https://archive.org/download/vts-01-1_20220924_1540/VTS_01_2.mp4"
+        },
+        {
+          "name": "VTS_01_1.mp4",
+          "format": "h.264",
+          "size": 181975375,
+          "url": "https://archive.org/download/vts-01-1_20220924_1540/VTS_01_1.mp4"
+        },
+        {
+          "name": "VTS_01_4.mp4",
+          "format": "h.264",
+          "size": 176974464,
+          "url": "https://archive.org/download/vts-01-1_20220924_1540/VTS_01_4.mp4"
+        },
+        {
+          "name": "VTS_01_5.mp4",
+          "format": "h.264",
+          "size": 35368689,
+          "url": "https://archive.org/download/vts-01-1_20220924_1540/VTS_01_5.mp4"
+        },
+        {
+          "name": "VIDEO_TS.mp4",
+          "format": "h.264",
+          "size": 8483,
+          "url": "https://archive.org/download/vts-01-1_20220924_1540/VIDEO_TS.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/vts-01-1_20220924_1540/VTS_01_3.mp4",
+      "validatedAt": "2026-12-23T13:53:02.168371+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -63777,6 +63897,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "the_telebugs_partially_complete_series",
+      "title": "The Telebugs (1986-1987) [Animated British Series]",
+      "description": "<div>The Telebugs was a british animated children's television show produced by Telemagination for the ITV regional franchise holder TVS (or \"Television South\")</div><div><br /></div><div>3 Seasons and 86 episodes were produced.</div><div>Only 52 out of 86 were found.</div><div><br /></div><div>this archive also includes compilations, dubs and others.</div><div><br /></div><div>Original 1986 Description:</div><div>\"Chip, Bug, Samantha and Mic are The Telebugs \n        - robots invented by Professor Brainstrain that \n        set out to stop the evil villians and enemies of Baron Bullybyte, Magna and their computer Angelbrain, Zudo Bug, Dr Albert and his Binods, Arcadia and Dr Decrypt whilst working as reporters for a TV excutive named Mr McStarch.\"</div><div><br /></div><div>In 1996 it was revamped by HIT Entertainment and (possibly) Ten Pin Alley Ltd with rewritten scripts done by Keith Littler and new voices, it was renamed to Gigglebytes.</div><div><br /></div><div>1996 description:</div><div>\"Gigglebytes are fun packed stories about three confused computers.  The \ncreation of eccentric Professor Brainstrain, Chip, Sam and Bug are \ndesigned to help humans.  But they have a problem.  It is very hard to \nknow how your average human will react to being helped!  To overcome \nthis difficulty the Gigglebytes must become more human themselves.  So \nlogic has to fly out of the window along with our three heroes, as they \nlearn how to understand and be like real people - emotional and \nunpredictable!\"</div><div><br /></div><div>the 1996 version was also show on The Pepe and Paco Show along with Bananaman, Fiddley Foodle Bird, Pow Wow ,Buzzy Bee and The Greedysaurus Gang.</div><div><br /></div><div>4 out of 52 episodes of Gigglebytes were found but only in croatian.</div><div><br /></div><div>Voices:</div><div>Ron Moody</div><div>Suzy Westerby</div><div>Andy Turvey</div><div>Regine Candler</div><div><br /></div><div>Originally uploaded onto Youtube and other sites by:</div><div>SAMANTHAtelebug<br />ZudoBug<br />ADC Collection<br />gibbonduder182<br />Tozlu Televizyon<br />Sinišina Videoteka<br />Off the Turntable Music Archive</div><div>Michele Battiloro</div><div><br /></div>",
+      "year": "1986",
+      "creator": "Telemagination; Television South TVS; Ten Pin Alley; HIT Entertainment; ITV",
+      "subject": "telebugs, the telebugs, gigglebytes, frkabajti, els telecuques, telemagination, television south, tvs, television south tvs, itv, children's itv, citv, abc tv, tvnz 2, trt, italia 1, hrt 1, rtp1, abc australia, tvnz, british, uk, united kingdom, 1980s, 80s cartoons, 1986, 1987, 1996, the pepe and paco show, telebug enterprises, hit entertainment, hit entertainment plc, obscure, obscure media, partially found, youtube, robot, robots, ten pin alley ltd, ten pin alley limited, les télébugs, el show de pepe y paco, canal+, gbc tv, abs-cbn, rtm tv1, premiere 12, super channel, the children's channel, zaz, ucv tv, cabou cadin",
+      "collection": "mirrortube, social-media-video, additional_collections_video, deemphasize",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/the_telebugs_partially_complete_series",
+      "thumbnail": "https://archive.org/services/img/the_telebugs_partially_complete_series",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Telebugs compilation - series 1 episodes 21 22 23 24 25 TVS 1986.ia.mp4",
+          "format": "h.264 IA",
+          "size": 201983172,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/Telebugs%20compilation%20-%20series%201%20episodes%2021%2022%2023%2024%2025%20TVS%201986.ia.mp4"
+        },
+        {
+          "name": "Telebugs compilation - series 1 episodes 21 22 23 24 25 TVS 1986.mp4",
+          "format": "MPEG4",
+          "size": 201983172,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/Telebugs%20compilation%20-%20series%201%20episodes%2021%2022%2023%2024%2025%20TVS%201986.mp4"
+        },
+        {
+          "name": "The Telebugs S2 - Three Episodes.ia.mp4",
+          "format": "h.264 IA",
+          "size": 166806076,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/The%20Telebugs%20S2%20-%20Three%20Episodes.ia.mp4"
+        },
+        {
+          "name": "The Telebugs S2 - Three Episodes.mp4",
+          "format": "MPEG4",
+          "size": 166806076,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/The%20Telebugs%20S2%20-%20Three%20Episodes.mp4"
+        },
+        {
+          "name": "Frkabajti - Humor.ia.mp4",
+          "format": "h.264 IA",
+          "size": 64202297,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/Frkabajti%20-%20Humor.ia.mp4"
+        },
+        {
+          "name": "Frkabajti - Humor.mp4",
+          "format": "MPEG4",
+          "size": 64202297,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/Frkabajti%20-%20Humor.mp4"
+        },
+        {
+          "name": "The Telebugs - Frankenheim's Monster.ia.mp4",
+          "format": "h.264 IA",
+          "size": 57232109,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/The%20Telebugs%20-%20Frankenheim%27s%20Monster.ia.mp4"
+        },
+        {
+          "name": "The Telebugs - Frankenheim's Monster.mp4",
+          "format": "MPEG4",
+          "size": 57232109,
+          "url": "https://archive.org/download/the_telebugs_partially_complete_series/The%20Telebugs%20-%20Frankenheim%27s%20Monster.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/the_telebugs_partially_complete_series/Telebugs%20compilation%20-%20series%201%20episodes%2021%2022%2023%2024%2025%20TVS%201986.ia.mp4",
+      "validatedAt": "2026-12-23T13:53:03.930714+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "the_new_three_stooges_dinopoodi",
       "title": "The Three Stooges: Dinopoodi",
       "description": "The Three Stooges win a prize from a pet shop, a very large and ugly beastie. Animation by Chick Otterstrom, Kay Wright and Frank Onaitis. Music by Paul Horn.",
@@ -64007,6 +64195,74 @@
       ],
       "playbackUrl": "https://archive.org/download/TheWabbitWhoCameToSupper1942YouTube1/The%20Wabbit%20Who%20Came%20to%20Supper%20%281942%29%20-%20YouTube-1.mp4",
       "validatedAt": "2026-10-20T16:19:37.770344+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "wardkimball",
+      "title": "The Work of Ward Kimball",
+      "description": "<p style=\"margin:0.5em 0px;line-height:inherit;color:rgb(34,34,34);font-family:sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><b>Ward Walrath Kimball</b> (March 4, 1914 – July 8, 2002), born in <a href=\"https://en.wikipedia.org/wiki/Minneapolis,_Minnesota\" class=\"mw-redirect\" title=\"Minneapolis, Minnesota\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">Minneapolis, Minnesota</a>, was an <a href=\"https://en.wikipedia.org/wiki/Animator\" title=\"Animator\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">animator</a> for <a href=\"https://en.wikipedia.org/wiki/Walt_Disney_Animation_Studios\" title=\"Walt Disney Animation Studios\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">Walt Disney Animation Studios</a>. He was one of <a href=\"https://en.wikipedia.org/wiki/Walt_Disney\" title=\"Walt Disney\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">Walt Disney</a>'s team of animators, known as <a href=\"https://en.wikipedia.org/wiki/Disney%27s_Nine_Old_Men\" title=\"Disney's Nine Old Men\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">Disney's Nine Old Men</a>. His films have been honored with two <a href=\"https://en.wikipedia.org/wiki/Academy_Award_for_Best_Animated_Short_Film\" title=\"Academy Award for Best Animated Short Film\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">Academy Awards for Best Animated Short Film</a>.</p><p style=\"margin:0.5em 0px;line-height:inherit;color:rgb(34,34,34);font-family:sans-serif;font-size:14px;background-color:rgb(255,255,255);\">Outside of his job as an animator, Kimball was a railroad enthusiast as well as a talented <a href=\"https://en.wikipedia.org/wiki/Jazz\" title=\"Jazz\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">jazz</a> trombonist. He founded and led the seven-piece <a href=\"https://en.wikipedia.org/wiki/Dixieland\" title=\"Dixieland\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">Dixieland</a> band <a href=\"https://en.wikipedia.org/wiki/Firehouse_Five_Plus_Two\" title=\"Firehouse Five Plus Two\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">Firehouse Five Plus Two</a>, in which he played <a href=\"https://en.wikipedia.org/wiki/Trombone\" title=\"Trombone\" style=\"color:rgb(11,0,128);background:none;\" rel=\"ugc nofollow\">trombone</a>.</p><p style=\"margin:0.5em 0px;line-height:inherit;color:rgb(34,34,34);font-family:sans-serif;font-size:14px;background-color:rgb(255,255,255);\">This is a selection of various works with his involvement. Some being directorial efforts - like <i>Toot, Whistle, Plunk and Boom </i>or his Disneyland Space trilogy - animation work, interviews and even some work of his with the <i>Firehouse Five (Plus 2).</i> Kimball was a classical renaissance man and this small representation of work represents that well.</p><p style=\"margin:0.5em 0px;line-height:inherit;color:rgb(34,34,34);font-family:sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><br /></p><p style=\"margin:0.5em 0px;line-height:inherit;color:rgb(34,34,34);font-family:sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><b>Video List:</b></p><p style=\"margin:0.5em 0px;line-height:inherit;background-color:rgb(255,255,255);\"></p><ul style=\"color:rgb(34,34,34);font-family:sans-serif;font-size:14px;\"><li>Ward Kimball - Disney Family Album</li><li>Adventures in Music - Melody</li><li>Dad...Can I Borrow the Car?</li><li>Adventures in Music - Toot, Whistle, Plunk and Boom</li><li>The Space Trilogy - (Man in Space, Man and the Moon, Mars and Beyond)</li><li>Escalation</li><li>Firehouse Five + Two (Compilation)</li><li>It's Tough to be a Bird</li><li>Snow White - Soup Eating Sequence</li><li>Tomorrow with Tom Snyder - Ward Kimball at Grizzly Flats</li><li>Animation Reel</li><li>An Adventure in Color and Mathmagicland</li></ul><p></p>",
+      "year": "1955",
+      "creator": "Ward Kimball",
+      "subject": "ward kimball, ward, kimball, disney, animation, cartoons, jazz, trains, grizzly, railroad, interview, animator, director, academy award, oscar, cartoon, walt disney, space, disneyland, film, movies, shorts, firehouse five plus two, firehouse",
+      "collection": "opensource_movies, community",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/wardkimball",
+      "thumbnail": "https://archive.org/services/img/wardkimball",
+      "category": "desenhos",
+      "files": [
+        {
+          "name": "Dad... Can I Borrow the Car.mp4",
+          "format": "MPEG4",
+          "size": 521116430,
+          "url": "https://archive.org/download/wardkimball/Dad...%20Can%20I%20Borrow%20the%20Car.mp4"
+        },
+        {
+          "name": "Tomorrow with Tom Snyder - Ward Kimball at Grizzly Flats.mp4",
+          "format": "MPEG4",
+          "size": 423728778,
+          "url": "https://archive.org/download/wardkimball/Tomorrow%20with%20Tom%20Snyder%20-%20Ward%20Kimball%20at%20Grizzly%20Flats.mp4"
+        },
+        {
+          "name": "#104_ Ward Kimball - Disney Family Album.mp4",
+          "format": "MPEG4",
+          "size": 252093226,
+          "url": "https://archive.org/download/wardkimball/%23104_%20Ward%20Kimball%20-%20Disney%20Family%20Album.mp4"
+        },
+        {
+          "name": "Firehouse Five + Two Compilation.mp4",
+          "format": "MPEG4",
+          "size": 209184104,
+          "url": "https://archive.org/download/wardkimball/Firehouse%20Five%20%2B%20Two%20Compilation.mp4"
+        },
+        {
+          "name": "An Adventure In Color  Mathmagicland (Disney 1961).mp4",
+          "format": "MPEG4",
+          "size": 174130205,
+          "url": "https://archive.org/download/wardkimball/An%20Adventure%20In%20Color%20%20Mathmagicland%20%28Disney%201961%29.mp4"
+        },
+        {
+          "name": "Disney Education Animation -   Man and the Moon 1955.mp4",
+          "format": "MPEG4",
+          "size": 168519115,
+          "url": "https://archive.org/download/wardkimball/Disney%20Education%20Animation%20-%20%20%20Man%20and%20the%20Moon%201955.mp4"
+        },
+        {
+          "name": "Disneyland - Mars and Beyond.mp4",
+          "format": "MPEG4",
+          "size": 159100190,
+          "url": "https://archive.org/download/wardkimball/Disneyland%20-%20Mars%20and%20Beyond.mp4"
+        },
+        {
+          "name": "Disney Animated Educational Video  Man in Space 1955.mp4",
+          "format": "MPEG4",
+          "size": 156950619,
+          "url": "https://archive.org/download/wardkimball/Disney%20Animated%20Educational%20Video%20%20Man%20in%20Space%201955.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/wardkimball/Dad...%20Can%20I%20Borrow%20the%20Car.mp4",
+      "validatedAt": "2026-12-23T13:53:03.108183+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -76418,6 +76674,38 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "penguins-dual",
+      "title": "Penguins ★ Double Feature Nature DVD - with MKV",
+      "description": "<b>Penguins ★ Double Feature Nature DVD - with MKV</b><br /><br /> . _ .  <br /><br />I found the original DVD source materials here: <a href=\"https://archive.org/details/NatureISO\" rel=\"ugc nofollow\">https://archive.org/details/NatureISO</a> I am grateful to RatterFat Video for posting this! <b>Thank you for sharing - RatterFat Video! </b><br /><br /><br /> There is much more to penguins than Happy Feet. Well-loved and well-dressed, the penguin is popularly known as awkward and comical. But the complete story is not so black and white. The closer you get to penguins in two fascinating episodes of NATURE, the more these \"strange birds\" will surprise you. In \"Penguins of the Antarctic,\" remarkable footage captures penguins as they cope with some of the harshest weather on the planet. \"The World of Penguins\" explores the unexpected places you'll find penguins, from the scorching deserts of South America and the forests of New Zealand to suburban streets. <br /><br /><br /><br /><br /><b>If you like shows like this: you are highly encouraged to donate to your local PBS affiliate - now, more than ever, they need your help.<br /><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a></b> <br />\"<b>Urge Congress:</b> Protect PBS Funding. The federal funding that supports Public Media has been eliminated in July of 2025 by the Republicans. Your PBS viewing experience is going away. Now is a critical time to act.\"<br /><a href=\"https://protectmypublicmedia.org/\" rel=\"ugc nofollow\">https://protectmypublicmedia.org/</a><br /><br />(<i>See, you CAN give back something ... </i><b>you can pay \"Attention\"</b><i> … now a viable currency in 2026.</i>)<br /><br /> <br /><b>Videos:</b><br />01 Penguins of the Antarctic <br />02 The World of Penguins <br /><br /><br /><br /><br /><br /><b>You may download the videos - as MP4 ★ both at once, HERE (1.2 GB): <a href=\"https://archive.org/compress/penguins-dual/formats=MPEG4&amp;file=/penguins-dual.zip\" rel=\"ugc nofollow\">https://archive.org/compress/penguins-dual/formats=MPEG4&amp;file=/penguins-dual.zip</a></b> <br /><br /><br /><br /><br /><b>You may download the ★ entire series - as MKV ★ all at once, HERE (1.2 GB): <a href=\"https://archive.org/compress/penguins-dual/formats=MATROSKA&amp;file=/penguins-dual.zip\" rel=\"ugc nofollow\">https://archive.org/compress/penguins-dual/formats=MATROSKA&amp;file=/penguins-dual.zip</a></b> <br /><br /><br /><br /><br /><br /><b>____________________________________________________________________________________<br /><a href=\"https://archive.org/download/metadata-repo/Fair%20Use%20Notice.pdf\" rel=\"ugc nofollow\">Copyright Disclaimer</a>:</b><br />Under Section 107 of the Copyright Act 1976,<br />allowance is made for \"fair use\" for purposes such as criticism,<br />comment, news reporting, teaching, scholarship, and research. Fair use<br />is a use permitted by copyright statute that might otherwise be<br />infringing. Non-profit, educational or personal use tips the balance in<br />favor of fair use.<br /><br />These videos are all to be used only for free, personal, historical and archival purposes. No other use is authorized.<br />___________________________________________________________________________________<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><i>11:50 to upload and create page.</i><br /><br />",
+      "year": "",
+      "creator": "WNET",
+      "subject": "Penguins, MKV, Nature, Chapter Markers, Entire Set Download Link, Entire Set, Educational, Documentary, Adult Learners, Home School",
+      "collection": "lost-telecourses, culturalandacademicfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/penguins-dual",
+      "thumbnail": "https://archive.org/services/img/penguins-dual",
+      "category": "documentarios",
+      "files": [
+        {
+          "name": "02 The World of Penguins.mp4",
+          "format": "MPEG4",
+          "size": 631862875,
+          "url": "https://archive.org/download/penguins-dual/02%20The%20World%20of%20Penguins.mp4"
+        },
+        {
+          "name": "01 Penguins of the Antarctic.mp4",
+          "format": "MPEG4",
+          "size": 616585092,
+          "url": "https://archive.org/download/penguins-dual/01%20Penguins%20of%20the%20Antarctic.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/penguins-dual/02%20The%20World%20of%20Penguins.mp4",
+      "validatedAt": "2026-12-23T13:53:22.080131+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "RosenDocumentaryQT",
       "title": "Peter H. Rosen Documentary",
       "description": "The story of how an artist received a vision that insipired him to dedicate his life to bringing into existence, a new kind of venue (Creativity Cafe) where edutainment is created and shared, and where interactive theater can help to heal hearts, open minds, and make the world a better place by tapping into and unleashing creative force for good on planet Earth. Narration, video clips, and music (all rights reserved) composed, recorded, performed and mixed by Peter Rosen.  Please contact V.A.R.I.O.U.S. Media, if you are on the same path, would like to join forces, or to make a donation to support this work.",
@@ -86905,6 +87193,32 @@
       ],
       "playbackUrl": "https://archive.org/download/C-Man/C-Man.mp4",
       "validatedAt": "2026-10-17T06:16:00.348874+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2",
+      "title": "C.A.V.E. Tape #3 (Around the World)",
+      "description": "<div>Welcome to Cosmicwheelz Archive of Video Entertainment!</div><div><br /></div><div>I have a BUNCH of tapes with multiple shows,genres from every decade spanning over 120 YEARS!</div><div><br /></div><div>I'm\n starting off with some REALLY AMAZING BATCH! Early 2021 and I find a \nguy that has 5,000+ tapes in a storage bin! These are from 1983-1986 \nSouthern Ohio. They are a mixture of 50s-70s TV shows of every \ngenre....mostly basic Fathers Knows Best,Ben Casey,Get Smart,Andy \nGriffith etc. But then there are some other stuff that is a bit more \nunusual Mr. and Mrs. North,Space 1999,The Saint,It Takes a Thief,Room \n222, Man from U.N.C.L.E. The New Zorro so we are looking at older \nperson/people,conservative etc. BUT THEN I GET The Tomorrow \nPeople,Salvage 1,Laugh-In,Benny Hill,Logan's Run,Dr. Who (60s) AND THEN \nTHE BIG KAHUNA! CURRENT 80S SHOWS FOR KIDS! Viper,Night Rider,Picture \npage (Cosby short) The A-Team Belle and Sebastion etc. and even some \nregular shows  ALL WITH 80s ctuff small Ohio ads etc.!</div><div><br /></div><div>So I'll start with one of those! I have quite a few AND THEY ARE ALL 100% FULL! NOTHING UNDER 5 1/2 HOURS!</div><div><br /></div><div>We are Hoppin' all over in this bunch! Worlds and then the globe!<br /></div><div><br />1- One Step Beyond</div><div>2- Dobie Gillis <br /></div><div>3- Maya x2</div><div>4- The New Zorro</div><div>5- Combat x2</div><div><br /></div><div>TRT: 5:54:38<br /></div><div><br /></div><div>Enjoy!</div><div><br /></div><div>~CW~<br /></div>",
+      "year": "1986",
+      "creator": "",
+      "subject": "50s, 60s, 79s, 80s, 1986, sitcom, adventure, fantasy, woc, cbn, tv, ohio",
+      "collection": "vhstvshows, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2",
+      "thumbnail": "https://archive.org/services/img/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "One Step Beyond Dobie Gillis Maya x2 The New Zorro x2 Combat x2.mp4",
+          "format": "MPEG4",
+          "size": 6596297552,
+          "url": "https://archive.org/download/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2/One%20Step%20Beyond%20Dobie%20Gillis%20Maya%20x2%20The%20New%20Zorro%20x2%20Combat%20x2.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2/One%20Step%20Beyond%20Dobie%20Gillis%20Maya%20x2%20The%20New%20Zorro%20x2%20Combat%20x2.mp4",
+      "validatedAt": "2026-12-23T13:53:01.482166+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -123087,6 +123401,34 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "pexels:30485429",
+      "source": "pexels",
+      "source_id": "30485429",
+      "title": "Samir Smier — vídeo 30485429",
+      "description": "",
+      "creator": "Samir Smier",
+      "category": "historia",
+      "thumbnail": "https://images.pexels.com/videos/30485429/4k-aerial-aerial-aerial-nature-aerial-photography-30485429.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/aerial-view-of-ancient-archeological-site-30485429/",
+      "sourceUrl": "https://www.pexels.com/video/aerial-view-of-ancient-archeological-site-30485429/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-23T13:54:55.245621+00:00",
+      "files": [
+        {
+          "name": "Samir Smier — vídeo 30485429",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/30485429/13063606_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/30485429/13063606_640_360_30fps.mp4",
+      "validatedAt": "2026-12-23T13:58:52.790273+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "SatanHollywoodHervvRyssen",
       "title": "Satan À Hollywood Hervé Ryssen",
       "description": "Herve Ryssen's latest documentary, on the role of Hollywood in demonizing Christianity and Western culture. Available in English and French.",
@@ -128892,6 +129234,32 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "soul-train-october-7-1972-with-the-jackson-5",
+      "title": "\"Soul Train\" (October 7, 1972) with The Jackson 5",
+      "description": "<div>The Jackson 5 Timestamps:</div><div><div>1. Interview / \"I Want You Back\" Performance (2:13 - 5:32)</div><div>2. Interview / \"Corner of the Sky\" Performance (5:47 - 9:12)</div><div>3. \"Daddy's Home\" Performance (9:30 - 12:28)</div><div>4. \"Lookin' Through the Windows\" Performance (12:40 - 16:14)</div></div><div><br /></div><div>Lossless rip (using MakeMKV) sourced from defunct Time Life's out-of-print \"The Best of Soul Train\" DVD boxset (Volume 3) released in 2010.</div><div><br /></div><div>Archived DVD listing:</div><div>https://web.archive.org/web/20120731231326/http://timelife.com/products/the-best-of-soul-train</div><div><br /></div><div><div>Video: MPEG2 Video 720x480 (4:3) 29.97fps [V: English [eng] (mpeg2 main, yuv420p, 720x480)]</div><div>Audio: Dolby AC3 48000Hz stereo 192kbps [A: Stereo [eng] (ac3, 48000 Hz, stereo, 192 kb/s) [default]]</div></div>",
+      "year": "",
+      "creator": "",
+      "subject": "\"Soul Train\" (October 7, 1972) with The Jackson 5",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/soul-train-october-7-1972-with-the-jackson-5",
+      "thumbnail": "https://archive.org/services/img/soul-train-october-7-1972-with-the-jackson-5",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Soul_Train_(October_7_1972).mp4",
+          "format": "h.264",
+          "size": 105143125,
+          "url": "https://archive.org/download/soul-train-october-7-1972-with-the-jackson-5/Soul_Train_%28October_7_1972%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/soul-train-october-7-1972-with-the-jackson-5/Soul_Train_%28October_7_1972%29.mp4",
+      "validatedAt": "2026-12-23T13:54:48.950451+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "ready-to-drop-1989-vhs-clip",
       "title": "'Ready To Drop' (1989) VHS Pregnancy Porn Clip Trinity Loren & Shane Hunter D.D.Teoli Jr. A.C.",
       "description": "<div><br /></div><div><div>Notice:</div><div><br /></div><div>In 2019 Tumblr deleted all 48 of my websites.</div><div><br /></div><div>In 2020, the Internet Archive shut down this account you are looking at...then it was restored...but only by chance.</div><div><br /></div><div>In 2012 Flickr deleted my account.</div><div><br /></div><div>In 2014 Wiki Commons deleted all my contributions.</div><div><br /></div><div>In 2018 LinkedIn deleted my account</div><div><br /></div><div>... same thing with YouTube, Vimeo, PetaPixel, DP Review, Facebook and on and on and on.</div><div><br /></div><div>Here is the deal...</div><div><br /></div><div>Don't be like some of the small-minded curators I deal with. They will refuse an acquisition because they say it is 'already on the internet.' You can see how far 'it is on the internet' goes. It is not a case of the old adage, 'here today, gone tomorrow.' In this day and age it can be a case of 'here today...gone today'. </div><div><br /></div><div>Whether it is my Archive or something else you see on the internet...if you find it useful...archive it! Put it on M-Disc or laser engraved quartz. Those are the only methods of archival preservation for digital material.</div><div><br /></div><div>'Ready To Drop' (1989) VHS Pregnancy Porn Clip Trinity Loren &amp; Shane Hunter <br /></div><div><br /></div><div>Selection from the Daniel D. Teoli Jr. VHS / Betamax Video Archives</div><div><br /></div><div>Note: If you have a slow computer or connection, film is best viewed as a download. </div><div><br /></div><div>Contributed to the Internet Archive in Honor and Memory of Mike Wallace &amp; Arthur Edeson.</div><div><br /></div><div>On another topic...</div><div><br /></div><div>Do you have an interest in cine' film preservation?</div><div><br /></div><div>The Daniel D. Teoli Jr. Small Gauge Film Archive has a collection of thousands of reels measuring in the millions of feet of film. It is mostly 16mm, with some 8mm. While I have silent scanning equipment, sound 16mm scanners are out of my reach due to cost. </div><div><br /></div><div>If you have an interest in investing in vintage film preservation and would like to contribute part or all of a scanner to the Archive, please contact me. I'm not looking for nickel and dime contributions. I tried that with Kickstarter, but they refused to run it. </div><div><br /></div><div>I run 'The Peoples' Archive' and all the material I offer is open content...aka free. All the work I do is generally self-funded. Consequently, when I speak of investing, your return on investment is love for the preservation of history, which is the same payment I get for my work.</div><div><br /></div><div>Daniel D. Teoli Jr. Archival Collection</div><div>Daniel D. Teoli Jr. Small Gauge Film Archive</div><div>Daniel D. Teoli Jr. Advertising Archive</div><div>Daniel D. Teoli Jr. VHS Video Archive</div><div>Daniel D. Teoli Jr. Popular Culture Archive</div><div>Daniel D. Teoli Jr. Audio Archive</div><div>Daniel D. Teoli Jr. Social Documentary Photography</div><div><br /></div><div><br /></div></div>",
@@ -130861,6 +131229,34 @@
       "playbackUrl": "https://archive.org/download/NPIDinnerStormed11182016540p/NPI_Dinner_Stormed_11-18-2016_540p.mp4",
       "validatedAt": "2026-10-21T19:44:42.880743+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:31616899",
+      "source": "pexels",
+      "source_id": "31616899",
+      "title": "Arijit Dey — vídeo 31616899",
+      "description": "",
+      "creator": "Arijit Dey",
+      "category": "musica",
+      "thumbnail": "https://images.pexels.com/videos/31616899/pexels-photo-31616899.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/harmonium-player-performing-traditional-music-31616899/",
+      "sourceUrl": "https://www.pexels.com/video/harmonium-player-performing-traditional-music-31616899/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-23T13:54:54.641245+00:00",
+      "files": [
+        {
+          "name": "Arijit Dey — vídeo 31616899",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/31616899/13470534_640_360_60fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/31616899/13470534_640_360_60fps.mp4",
+      "validatedAt": "2026-12-23T13:58:52.790227+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -143627,6 +144023,32 @@
       "playbackUrl": "https://archive.org/download/song_for_miss_julie/song_for_miss_julie.mp4",
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-21T19:44:31.006802+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq",
+      "title": "Soul Train - aired on May 19, 1979 - with The Gap Band, Carrie Lucas & GQ",
+      "description": "<span style=\"color:rgb(13,13,13);font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;background-color:rgb(255,255,255);\"><b><u>Soul Train playlist</u></b>\nThe Isley Brothers - I Wanna Be With You\nThe Gap Band – Shake\nBarry White - Any Fool Could See\nCarrie Lucas – Dance with You\nFoxy – Hot Number\nDonna Summer – Hot Stuff\nSister Sledge &amp; Chic – We Are Family\nG.Q. - Disco Nights\nNarada Michael Walden - I Don't Want Nobody Else\nCarrie Lucas - Sometimes a Love Goes Wrong\nYvonne Stevens (Taka Boom ) Night Dancing\nG.Q. – This Happy Feeling</span>",
+      "year": "1979",
+      "creator": "",
+      "subject": "Taka Boom, Sister Sledge, Chic, Donna Summer, The Isley Brothers, The Gap Band, GQ, Carrie Lucas, Foxy, Barry White, Narada Michael Walden, dancing, fun, entertainment, enjoyment, Soul Train, Dance Show, Soul Music, Rhythm & Blues, Disco Music",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq",
+      "thumbnail": "https://archive.org/services/img/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Soul Train - aired on May 19, 1979 - with The Gap Band, Carrie Lucas & GQ.mp4",
+          "format": "MPEG4",
+          "size": 167654404,
+          "url": "https://archive.org/download/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq/Soul%20Train%20-%20aired%20on%20May%2019%2C%201979%20-%20with%20The%20Gap%20Band%2C%20Carrie%20Lucas%20%26%20GQ.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq/Soul%20Train%20-%20aired%20on%20May%2019%2C%201979%20-%20with%20The%20Gap%20Band%2C%20Carrie%20Lucas%20%26%20GQ.mp4",
+      "validatedAt": "2026-12-23T13:54:46.609933+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -169346,13 +169768,13 @@
     {
       "key": "filmes",
       "title": "Filmes",
-      "count": 727,
+      "count": 728,
       "path": "catalog/filmes.json"
     },
     {
       "key": "desenhos",
       "title": "Desenhos",
-      "count": 614,
+      "count": 618,
       "path": "catalog/desenhos.json"
     },
     {
@@ -169364,7 +169786,7 @@
     {
       "key": "documentarios",
       "title": "Documentários",
-      "count": 399,
+      "count": 400,
       "path": "catalog/documentarios.json"
     },
     {
@@ -169376,19 +169798,19 @@
     {
       "key": "historia",
       "title": "História",
-      "count": 456,
+      "count": 457,
       "path": "catalog/historia.json"
     },
     {
       "key": "ciencia",
       "title": "Ciência e espaço",
-      "count": 527,
+      "count": 528,
       "path": "catalog/ciencia.json"
     },
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 472,
+      "count": 475,
       "path": "catalog/musica.json"
     }
   ],

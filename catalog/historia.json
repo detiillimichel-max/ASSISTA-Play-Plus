@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-22T14:10:33.471325+00:00",
-  "count": 456,
+  "updatedAt": "2026-12-23T13:58:52.795594+00:00",
+  "count": 457,
   "items": [
     {
       "identifier": "xd-38664-storyof-civilization-the-oceans-vwr",
@@ -11601,6 +11601,34 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/29929681/12845214_640_360_30fps.mp4",
       "validatedAt": "2026-10-21T19:48:33.483067+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:30485429",
+      "source": "pexels",
+      "source_id": "30485429",
+      "title": "Samir Smier — vídeo 30485429",
+      "description": "",
+      "creator": "Samir Smier",
+      "category": "historia",
+      "thumbnail": "https://images.pexels.com/videos/30485429/4k-aerial-aerial-aerial-nature-aerial-photography-30485429.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/aerial-view-of-ancient-archeological-site-30485429/",
+      "sourceUrl": "https://www.pexels.com/video/aerial-view-of-ancient-archeological-site-30485429/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-23T13:54:55.245621+00:00",
+      "files": [
+        {
+          "name": "Samir Smier — vídeo 30485429",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/30485429/13063606_640_360_30fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/30485429/13063606_640_360_30fps.mp4",
+      "validatedAt": "2026-12-23T13:58:52.790273+00:00",
       "moderationPolicy": "paused"
     },
     {

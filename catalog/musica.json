@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-22T14:10:33.471325+00:00",
-  "count": 472,
+  "updatedAt": "2026-12-23T13:58:52.795594+00:00",
+  "count": 475,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -34,6 +34,32 @@
       "playbackUrl": "https://archive.org/download/notongue2-july1994/notongue2-july1994.mp4",
       "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
       "validatedAt": "2026-10-21T19:44:54.842008+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "soul-train-october-7-1972-with-the-jackson-5",
+      "title": "\"Soul Train\" (October 7, 1972) with The Jackson 5",
+      "description": "<div>The Jackson 5 Timestamps:</div><div><div>1. Interview / \"I Want You Back\" Performance (2:13 - 5:32)</div><div>2. Interview / \"Corner of the Sky\" Performance (5:47 - 9:12)</div><div>3. \"Daddy's Home\" Performance (9:30 - 12:28)</div><div>4. \"Lookin' Through the Windows\" Performance (12:40 - 16:14)</div></div><div><br /></div><div>Lossless rip (using MakeMKV) sourced from defunct Time Life's out-of-print \"The Best of Soul Train\" DVD boxset (Volume 3) released in 2010.</div><div><br /></div><div>Archived DVD listing:</div><div>https://web.archive.org/web/20120731231326/http://timelife.com/products/the-best-of-soul-train</div><div><br /></div><div><div>Video: MPEG2 Video 720x480 (4:3) 29.97fps [V: English [eng] (mpeg2 main, yuv420p, 720x480)]</div><div>Audio: Dolby AC3 48000Hz stereo 192kbps [A: Stereo [eng] (ac3, 48000 Hz, stereo, 192 kb/s) [default]]</div></div>",
+      "year": "",
+      "creator": "",
+      "subject": "\"Soul Train\" (October 7, 1972) with The Jackson 5",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/soul-train-october-7-1972-with-the-jackson-5",
+      "thumbnail": "https://archive.org/services/img/soul-train-october-7-1972-with-the-jackson-5",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Soul_Train_(October_7_1972).mp4",
+          "format": "h.264",
+          "size": 105143125,
+          "url": "https://archive.org/download/soul-train-october-7-1972-with-the-jackson-5/Soul_Train_%28October_7_1972%29.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/soul-train-october-7-1972-with-the-jackson-5/Soul_Train_%28October_7_1972%29.mp4",
+      "validatedAt": "2026-12-23T13:54:48.950451+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -2007,6 +2033,34 @@
       "playbackUrl": "https://archive.org/download/NPIDinnerStormed11182016540p/NPI_Dinner_Stormed_11-18-2016_540p.mp4",
       "validatedAt": "2026-10-21T19:44:42.880743+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:31616899",
+      "source": "pexels",
+      "source_id": "31616899",
+      "title": "Arijit Dey — vídeo 31616899",
+      "description": "",
+      "creator": "Arijit Dey",
+      "category": "musica",
+      "thumbnail": "https://images.pexels.com/videos/31616899/pexels-photo-31616899.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/harmonium-player-performing-traditional-music-31616899/",
+      "sourceUrl": "https://www.pexels.com/video/harmonium-player-performing-traditional-music-31616899/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-23T13:54:54.641245+00:00",
+      "files": [
+        {
+          "name": "Arijit Dey — vídeo 31616899",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/31616899/13470534_640_360_60fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/31616899/13470534_640_360_60fps.mp4",
+      "validatedAt": "2026-12-23T13:58:52.790227+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -14773,6 +14827,32 @@
       "playbackUrl": "https://archive.org/download/song_for_miss_julie/song_for_miss_julie.mp4",
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-21T19:44:31.006802+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq",
+      "title": "Soul Train - aired on May 19, 1979 - with The Gap Band, Carrie Lucas & GQ",
+      "description": "<span style=\"color:rgb(13,13,13);font-family:Roboto, Noto, sans-serif;font-size:15px;white-space:pre-wrap;background-color:rgb(255,255,255);\"><b><u>Soul Train playlist</u></b>\nThe Isley Brothers - I Wanna Be With You\nThe Gap Band – Shake\nBarry White - Any Fool Could See\nCarrie Lucas – Dance with You\nFoxy – Hot Number\nDonna Summer – Hot Stuff\nSister Sledge &amp; Chic – We Are Family\nG.Q. - Disco Nights\nNarada Michael Walden - I Don't Want Nobody Else\nCarrie Lucas - Sometimes a Love Goes Wrong\nYvonne Stevens (Taka Boom ) Night Dancing\nG.Q. – This Happy Feeling</span>",
+      "year": "1979",
+      "creator": "",
+      "subject": "Taka Boom, Sister Sledge, Chic, Donna Summer, The Isley Brothers, The Gap Band, GQ, Carrie Lucas, Foxy, Barry White, Narada Michael Walden, dancing, fun, entertainment, enjoyment, Soul Train, Dance Show, Soul Music, Rhythm & Blues, Disco Music",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq",
+      "thumbnail": "https://archive.org/services/img/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq",
+      "category": "musica",
+      "files": [
+        {
+          "name": "Soul Train - aired on May 19, 1979 - with The Gap Band, Carrie Lucas & GQ.mp4",
+          "format": "MPEG4",
+          "size": 167654404,
+          "url": "https://archive.org/download/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq/Soul%20Train%20-%20aired%20on%20May%2019%2C%201979%20-%20with%20The%20Gap%20Band%2C%20Carrie%20Lucas%20%26%20GQ.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/soul-train-aired-on-may-19-1979-with-the-gap-band-carrie-lucas-gq/Soul%20Train%20-%20aired%20on%20May%2019%2C%201979%20-%20with%20The%20Gap%20Band%2C%20Carrie%20Lucas%20%26%20GQ.mp4",
+      "validatedAt": "2026-12-23T13:54:46.609933+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

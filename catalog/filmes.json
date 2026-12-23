@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-22T14:10:33.471325+00:00",
-  "count": 727,
+  "updatedAt": "2026-12-23T13:58:52.795594+00:00",
+  "count": 728,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -3284,6 +3284,32 @@
       ],
       "playbackUrl": "https://archive.org/download/C-Man/C-Man.mp4",
       "validatedAt": "2026-10-17T06:16:00.348874+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2",
+      "title": "C.A.V.E. Tape #3 (Around the World)",
+      "description": "<div>Welcome to Cosmicwheelz Archive of Video Entertainment!</div><div><br /></div><div>I have a BUNCH of tapes with multiple shows,genres from every decade spanning over 120 YEARS!</div><div><br /></div><div>I'm\n starting off with some REALLY AMAZING BATCH! Early 2021 and I find a \nguy that has 5,000+ tapes in a storage bin! These are from 1983-1986 \nSouthern Ohio. They are a mixture of 50s-70s TV shows of every \ngenre....mostly basic Fathers Knows Best,Ben Casey,Get Smart,Andy \nGriffith etc. But then there are some other stuff that is a bit more \nunusual Mr. and Mrs. North,Space 1999,The Saint,It Takes a Thief,Room \n222, Man from U.N.C.L.E. The New Zorro so we are looking at older \nperson/people,conservative etc. BUT THEN I GET The Tomorrow \nPeople,Salvage 1,Laugh-In,Benny Hill,Logan's Run,Dr. Who (60s) AND THEN \nTHE BIG KAHUNA! CURRENT 80S SHOWS FOR KIDS! Viper,Night Rider,Picture \npage (Cosby short) The A-Team Belle and Sebastion etc. and even some \nregular shows  ALL WITH 80s ctuff small Ohio ads etc.!</div><div><br /></div><div>So I'll start with one of those! I have quite a few AND THEY ARE ALL 100% FULL! NOTHING UNDER 5 1/2 HOURS!</div><div><br /></div><div>We are Hoppin' all over in this bunch! Worlds and then the globe!<br /></div><div><br />1- One Step Beyond</div><div>2- Dobie Gillis <br /></div><div>3- Maya x2</div><div>4- The New Zorro</div><div>5- Combat x2</div><div><br /></div><div>TRT: 5:54:38<br /></div><div><br /></div><div>Enjoy!</div><div><br /></div><div>~CW~<br /></div>",
+      "year": "1986",
+      "creator": "",
+      "subject": "50s, 60s, 79s, 80s, 1986, sitcom, adventure, fantasy, woc, cbn, tv, ohio",
+      "collection": "vhstvshows, vhsvault",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2",
+      "thumbnail": "https://archive.org/services/img/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2",
+      "category": "filmes",
+      "files": [
+        {
+          "name": "One Step Beyond Dobie Gillis Maya x2 The New Zorro x2 Combat x2.mp4",
+          "format": "MPEG4",
+          "size": 6596297552,
+          "url": "https://archive.org/download/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2/One%20Step%20Beyond%20Dobie%20Gillis%20Maya%20x2%20The%20New%20Zorro%20x2%20Combat%20x2.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/one-step-beyond-dobie-gillis-maya-x-2-the-new-zorro-x-2-combat-x-2/One%20Step%20Beyond%20Dobie%20Gillis%20Maya%20x2%20The%20New%20Zorro%20x2%20Combat%20x2.mp4",
+      "validatedAt": "2026-12-23T13:53:01.482166+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },

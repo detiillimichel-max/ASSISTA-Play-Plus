@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-22T14:10:33.471325+00:00",
-  "count": 527,
+  "updatedAt": "2026-12-23T13:58:52.795594+00:00",
+  "count": 528,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -16862,6 +16862,34 @@
       "playbackUrl": "https://archive.org/download/satellites_202003/SATILLITES/HEXAGON%20PROGRAM.mp4",
       "validatedAt": "2026-10-20T16:35:32.725193+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:124488",
+      "source": "pixabay",
+      "source_id": "124488",
+      "title": "Saturn, planet, ring, space, star, moon, asteroid, spacecraft, solar system, orbit, astronomy, space animation, 3D animation, computer graphics, gas giant, planetary ring, space dust, deep space, celestial body, space exploration, space scene, orange glow",
+      "description": "",
+      "creator": "AdisResic",
+      "category": "ciencia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-124488/",
+      "sourceUrl": "https://pixabay.com/videos/id-124488/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-23T13:54:57.786299+00:00",
+      "files": [
+        {
+          "name": "Saturn, planet, ring, space, star, moon, asteroid, spacecraft, solar system, orbit, astronomy, space animation, 3D animation, computer graphics, gas giant, planetary ring, space dust, deep space, celestial body, space exploration, space sce",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/07/17/124488-731103692_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/07/17/124488-731103692_large.mp4",
+      "validatedAt": "2026-12-23T13:58:52.790329+00:00",
       "moderationPolicy": "paused"
     },
     {
