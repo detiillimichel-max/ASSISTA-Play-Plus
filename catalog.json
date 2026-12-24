@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-23T13:58:52.795594+00:00",
+  "updatedAt": "2026-12-24T14:01:33.548571+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 118,
-  "multiSourceAcceptedThisRun": 4,
+  "metadataChecksThisRun": 112,
+  "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 3
+      "requestErrors": 2
     },
     "prelinger": {
       "requests": 1,
@@ -191,20 +191,14 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 1,
-      "cacheMisses": 249,
+      "cacheHits": 227,
+      "cacheMisses": 23,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
-        "pexels": 8,
-        "pixabay": 8,
-        "nasa": 134,
-        "wikimedia_commons": 7,
-        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 5,
-        "internet_archive": 1
+        "library_of_congress": 3
       },
       "apiBudgets": {
         "pexels": 60,
@@ -310,10 +304,6 @@
           {
             "type": "request",
             "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
           }
         ],
         "other": [
@@ -329,7 +319,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 4063,
+  "count": 4064,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -33513,6 +33503,45 @@
       "playbackUrl": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:39:23.377411+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "SteptoeAndSonS1xE2ThePiano",
+      "title": "Steptoe and Son - S1 x E2 - The Piano",
+      "description": "Harold is offered a piano, providing he moves it himself. He gets Albert\n to help, only to find out that it is on the top floor of a block of \nflats.<br /><br />Wilfrid Brambell as Albert Steptoe<br />Harry H. Corbett as Harold Steptoe<br /><br />Written by Ray Galton and Alan Simpson<br />Directed by Duncan Wood<br /><br />First aired: 21 June 1962<br />",
+      "year": "1962",
+      "creator": "BBC",
+      "subject": "classic tv, british, sitcom, funny, humour, humor, bbc, steptoe, and, son, sanford and son",
+      "collection": "classic_tv_1960s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/SteptoeAndSonS1xE2ThePiano",
+      "thumbnail": "https://archive.org/services/img/SteptoeAndSonS1xE2ThePiano",
+      "category": "comedia",
+      "files": [
+        {
+          "name": "Steptoe And Son_ S1E2 - The Piano.mp4",
+          "format": "h.264",
+          "size": 183998355,
+          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4"
+        },
+        {
+          "name": "Steptoe And Son_ S1E2 - The Piano.avi",
+          "format": "Cinepack",
+          "size": 133920198,
+          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.avi"
+        },
+        {
+          "name": "Steptoe And Son_ S1E2 - The Piano.ogv",
+          "format": "Ogg Video",
+          "size": 131080618,
+          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-10-20T16:30:41.695608+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -163291,6 +163320,74 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "sergeant_preston_of_the_yukon",
+      "title": "Sergeant Preston of the Yukon (1955) [Complete Series]",
+      "description": "<i>Sergeant Preston of the Yukon</i> is an American action adventure television series created by George W. Trendle and Fran Striker.  Based on the radio series <i>Challenge of the Yukon</i>, the show revolves around a Canadian Mountie patrolling the Yukon with his faithful dog.  <i>Sergeant Preston of the Yukon</i> aired for three seasons on CBS from September 29, 1955 to September 25, 1958.  Included here are all 78 episodes of the series.",
+      "year": "1958",
+      "creator": "George W. Trendle, Fran Striker",
+      "subject": "George W. Trendle, George W Trendle, George Washington Trendle, George Trendle, Fran Striker, Francis Hamilton Striker, Francis Striker, CBS, Columbia Broadcasting System, Canada, Yukon, action adventure, adventure action, action, action series",
+      "collection": "opensource_movies",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/sergeant_preston_of_the_yukon",
+      "thumbnail": "https://archive.org/services/img/sergeant_preston_of_the_yukon",
+      "category": "series",
+      "files": [
+        {
+          "name": "sergeant.preston.of.the.yukon.125.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244176896,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.125.dvdrip.xvid-ositv.avi"
+        },
+        {
+          "name": "sergeant.preston.of.the.yukon.106.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244170752,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.106.dvdrip.xvid-ositv.avi"
+        },
+        {
+          "name": "sergeant.preston.of.the.yukon.123.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244170752,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.123.dvdrip.xvid-ositv.avi"
+        },
+        {
+          "name": "sergeant.preston.of.the.yukon.126.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244170752,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.126.dvdrip.xvid-ositv.avi"
+        },
+        {
+          "name": "sergeant.preston.of.the.yukon.108.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244168704,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.108.dvdrip.xvid-ositv.avi"
+        },
+        {
+          "name": "sergeant.preston.of.the.yukon.107.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244166656,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.107.dvdrip.xvid-ositv.avi"
+        },
+        {
+          "name": "sergeant.preston.of.the.yukon.127.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244164608,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.127.dvdrip.xvid-ositv.avi"
+        },
+        {
+          "name": "sergeant.preston.of.the.yukon.133.dvdrip.xvid-ositv.avi",
+          "format": "Cinepack",
+          "size": 244162560,
+          "url": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.133.dvdrip.xvid-ositv.avi"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/sergeant_preston_of_the_yukon/sergeant.preston.of.the.yukon.125.dvdrip.xvid-ositv.avi",
+      "validatedAt": "2026-12-24T13:57:23.913741+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "serial-experiments-lain-english",
       "title": "Serial Experiments Lain English Dubbed",
       "description": "All 13 Serial Experiments Lain episodes English dubbed in order. Download the Matroska (.mkv) files for the best quality. \"Lain Iwakura, an awkward and introverted fourteen-year-old, is one of the many girls from her school to receive a disturbing email from her classmate Chisa Yomoda—the very same Chisa who recently committed suicide. Lain has neither the desire nor the experience to handle even basic technology; yet, when the technophobe opens the email, it leads her straight into the Wired, a virtual world of communication networks similar to what we know as the internet. Lain's life is turned upside down as she begins to encounter cryptic mysteries one after another. Strange men called the Men in Black begin to appear wherever she goes, asking her questions and somehow knowing more about her than even she herself knows. With the boundaries between reality and cyberspace rapidly blurring, Lain is plunged into more surreal and bizarre events where identity, consciousness, and perception are concepts that take on new meanings. Written by Chiaki J. Konaka, whose other works include Texhnolyze, Serial Experiments Lain is a psychological avant-garde mystery series that follows Lain a",
@@ -164359,45 +164456,6 @@
       "playbackUrl": "https://archive.org/download/SteptoeAndSon1x05/Steptoe%20And%20Son_%20S1E5%20-%20The%20Holiday.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-20T16:30:24.423721+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
-      "identifier": "SteptoeAndSonS1xE2ThePiano",
-      "title": "Steptoe and Son - S1 x E2 - The Piano",
-      "description": "Harold is offered a piano, providing he moves it himself. He gets Albert\n to help, only to find out that it is on the top floor of a block of \nflats.<br /><br />Wilfrid Brambell as Albert Steptoe<br />Harry H. Corbett as Harold Steptoe<br /><br />Written by Ray Galton and Alan Simpson<br />Directed by Duncan Wood<br /><br />First aired: 21 June 1962<br />",
-      "year": "1962",
-      "creator": "BBC",
-      "subject": "classic tv, british, sitcom, funny, humour, humor, bbc, steptoe, and, son, sanford and son",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/SteptoeAndSonS1xE2ThePiano",
-      "thumbnail": "https://archive.org/services/img/SteptoeAndSonS1xE2ThePiano",
-      "category": "series",
-      "files": [
-        {
-          "name": "Steptoe And Son_ S1E2 - The Piano.mp4",
-          "format": "h.264",
-          "size": 183998355,
-          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4"
-        },
-        {
-          "name": "Steptoe And Son_ S1E2 - The Piano.avi",
-          "format": "Cinepack",
-          "size": 133920198,
-          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.avi"
-        },
-        {
-          "name": "Steptoe And Son_ S1E2 - The Piano.ogv",
-          "format": "Ogg Video",
-          "size": 131080618,
-          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.ogv"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-20T16:30:41.695608+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -169792,7 +169850,7 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 386,
+      "count": 387,
       "path": "catalog/comedia.json"
     },
     {
