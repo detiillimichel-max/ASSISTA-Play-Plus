@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-24T14:01:33.548571+00:00",
+  "updatedAt": "2026-12-25T13:53:49.196502+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
-  "metadataChecksThisRun": 112,
+  "metadataChecksThisRun": 116,
   "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
@@ -91,9 +91,8 @@
       "found": 0,
       "accepted": 0,
       "errors": 0,
-      "status": "unavailable",
-      "partialResultsKept": true,
-      "requestErrors": 2
+      "status": "no_results",
+      "partialResultsKept": true
     },
     "prelinger": {
       "requests": 1,
@@ -296,16 +295,6 @@
             "error": "HTTP Error 404: Not Found"
           }
         ],
-        "library_of_congress": [
-          {
-            "type": "request",
-            "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
-          }
-        ],
         "other": [
           {
             "type": "request",
@@ -319,7 +308,7 @@
     "status": "paused",
     "textEnabled": false
   },
-  "count": 4064,
+  "count": 4069,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -112233,6 +112222,44 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "roman-empire-part-1_202111",
+      "title": "A Tour of the Ancient Roman Empire",
+      "description": "A Tour of the Ancient Roman Empire",
+      "year": "2021",
+      "creator": "Brother Elias",
+      "subject": "Ancient Rome, Hesiod, Works And Days, Trojan Women, Euripides, Ancient Greek Music, Great Books, Memphis, Anubis, Sun God, Plutarch, latin, Xenophon, sacred war, Cleopatra, Greek Fire, Parthenon, Rome, Christian Era, Polybius, Ark of the Covenant, Seth, Tacitus, Livy, Gibbon, Crete, Tanis, Alexander the Great, Brutus, Ancient Greek, Homer, Well of the Souls, Hesiod, 10 Commandments, I Claudius, lesbos, Livy, Caesar, Indiana Jones, BBC, Iliad, Caligula, Thermopylae, Trajan, Zoroaster, Hadrian, Gladiator, Raiders of the Lost Ark, Stoicism, Roman Republic, Burial, Palastine, Michael Wood, catacombs, Troy, In Search of, salamis, In the Footsteps of, Syria, marathon, Ra, Western Civilization, Western Tradition, Ancient Egypt, Alexandria, Thebes, Sinai, Red Sea, tomb, Εὐριπίδης, Homer's Odyssey, Τρῳάδες, canobic, Mummy, Alcibiades, Heliopolis, The Mummy, Curse, gods, King Tut, Hesiod, Papyri, Pyrrhus Of Epirus, Arabia, Pyramid, Mesopotamia, Plutarch, Iraq, Levant, pagan, River, Ancient Wisdom, Hermes, Pharaoh, Croesus, 300 Spartans, Isis, Obelisk, Bubastis, Philippi, Socrates, afterlife, Leonidas, Thutmose, Moses, Classical History, Homer, Josephus, Mystery, oracle of Delphi, Literature, Learning, astronomy, Classical Lectures, classical history, Roman Senate, peloponnesian war, cosmology, Diodorus, Cambridge, Cesar, Documentary, Plato, Aristotle, Solon, ancient, Alexander the Great, Phillip of Macedon, 1st Century, Rome, Darius, rome, Xerxes, Herodotus, Thucydides, Augustus, greek, Julius Caesar, Athens, Sparta, Thebes, Nile River, Pella, Achilles, Persian, Thoth",
+      "collection": "moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/roman-empire-part-1_202111",
+      "thumbnail": "https://archive.org/services/img/roman-empire-part-1_202111",
+      "category": "historia",
+      "files": [
+        {
+          "name": "Roman Empire Part 1.mp4",
+          "format": "MPEG4",
+          "size": 227245255,
+          "url": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%201.mp4"
+        },
+        {
+          "name": "Roman Empire Part 3.mp4",
+          "format": "MPEG4",
+          "size": 196587895,
+          "url": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%203.mp4"
+        },
+        {
+          "name": "Roman Empire Part 2.mp4",
+          "format": "MPEG4",
+          "size": 194272631,
+          "url": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%202.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%201.mp4",
+      "validatedAt": "2026-12-25T13:51:29.185129+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "europeana:-91660-SMVK_EM_video_4147287",
       "source": "europeana",
       "source_id": "/91660/SMVK_EM_video_4147287",
@@ -119507,6 +119534,32 @@
       ],
       "playbackUrl": "https://archive.org/download/JZ_interview_Yu_Koyo_Peya/John_Zerzan_Interview_for_Yu_Koyo_Peya.mp4",
       "validatedAt": "2026-10-21T19:42:27.939060+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "julius-caesar-1970",
+      "title": "Julius Caesar (1970)",
+      "description": "Julius Caesar (1970)",
+      "year": "1970",
+      "creator": "Brother Elias",
+      "subject": "Sounds of Ancient Rome, Hesiod, Works And Days, Trojan Women, Euripides, Ancient Greek Music, Great Books, Memphis, Anubis, Sun God, Red Sea, gods, pagan, Socrates, Mystery, oracle of Delphi, Literature, Learning, astronomy, Classical Lectures, classical history, Roman Senate, peloponnesian war, cosmology, Diodorus, Cambridge, Cesar, Documentary, Plato, Aristotle, Solon, ancient, Alexander the Great, Phillip of Macedon, 1st Century, Rome, Darius, rome, Xerxes, Herodotus, Thucydides, Augustus, greek, Julius Caesar, Athens, Sparta, Thebes, Nile River, Pella, Achilles, Persian, Thoth, Plutarch, latin, Xenophon, sacred war, Cleopatra, Greek Fire, Parthenon, Rome, Christian Era, Polybius, Seth, Tacitus, Livy, Gibbon, Crete, Tanis, Alexander the Great, Brutus, Ancient Greek, Homer, Hesiod, 10 Commandments, I Claudius, lesbos, Livy, Caesar, Indiana Jones, BBC, Iliad, Caligula, Trajan, Zoroaster, Hadrian, Gladiator, Raiders of the Lost Ark, Stoicism, Roman Republic, Burial, Palastine, Michael Wood, Troy, In Search of, salamis, In the Footsteps of, Syria, marathon, Ra, Ark of the Covenant, Well of the Souls, Thermopylae, catacombs, Western Civilization, Western Tradition, Ancient Egypt, Alexandria, Thebes, Sinai, tomb, Εὐριπίδης, Homer's Odyssey, Τρῳάδες, canobic, Mummy, Alcibiades, Heliopolis, The Mummy, Curse, King Tut, Hesiod, Papyri, Pyrrhus Of Epirus, Arabia, Pyramid, Mesopotamia, Plutarch, Iraq, Levant, River, Ancient Wisdom, Hermes, Pharaoh, Croesus, 300 Spartans, Isis, Obelisk, Bubastis, Philippi, afterlife, Leonidas, Thutmose, Moses, Classical History, Homer, Josephus",
+      "collection": "moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/julius-caesar-1970",
+      "thumbnail": "https://archive.org/services/img/julius-caesar-1970",
+      "category": "historia",
+      "files": [
+        {
+          "name": "Julius Caesar 1970.mp4",
+          "format": "MPEG4",
+          "size": 1322205485,
+          "url": "https://archive.org/download/julius-caesar-1970/Julius%20Caesar%201970.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/julius-caesar-1970/Julius%20Caesar%201970.mp4",
+      "validatedAt": "2026-12-25T13:51:34.360222+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -127514,6 +127567,50 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "thewargamereel2",
+      "title": "The War Game",
+      "description": "Fictionally enacts the carnage and destruction that would result from a thermonuclear war between the Soviet Union and England. Raises questions about the societal logic that permits the existence of thermonuclear weapons. <p></p><p></p><p><b>Summary</b></p><p>Enacts the carnage and destruction that would result from a thermonuclear war between the Soviet Union and England in a fictional sequence. Raises questions about the societal logic that permits the existence of thermonuclear weapons. Produced in 1966 in England.</p>",
+      "year": "1966",
+      "creator": "Films Inc.",
+      "subject": "Educational Film, Social psychology, War (Political science), Technology and civilization",
+      "collection": "educationalfilms, ephemera",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/thewargamereel2",
+      "thumbnail": "https://archive.org/services/img/thewargamereel2",
+      "category": "historia",
+      "files": [
+        {
+          "name": "thewargamereel2.mp4",
+          "format": "h.264",
+          "size": 200255459,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel2.mp4"
+        },
+        {
+          "name": "thewargamereel1.mp4",
+          "format": "h.264",
+          "size": 117290691,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel1.mp4"
+        },
+        {
+          "name": "thewargamereel2.ogv",
+          "format": "Ogg Video",
+          "size": 144733560,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel2.ogv"
+        },
+        {
+          "name": "thewargamereel1.ogv",
+          "format": "Ogg Video",
+          "size": 84974894,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel1.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/thewargamereel2/thewargamereel2.mp4",
+      "validatedAt": "2026-12-25T13:51:28.238379+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "youtube-450Khv9uhOU",
       "title": "The War on American History",
       "description": "From the outset, liberal socialist forces have conspired to bring the American Republic within the grasp of international, globalist control. The following production is a general survey and book review of the first 100 years of the domestic consequences stemming from this existential struggle...\n\n\nSource: https://www.thenewamerican.com/reviews/books/item/23445-managing-history-a-review-of-to-the-victor-go-the-myths-and-monuments\n\nFollow us on Twitter: https://twitter.com/ThaLastWhiteMan <br /><br />Source: <a href=\"https://www.youtube.com/watch?v=450Khv9uhOU\" rel=\"ugc nofollow\">https://www.youtube.com/watch?v=450Khv9uhOU</a><br />Uploader: <a href=\"http://www.youtube.com/channel/UCKnvwOUtvogKAa_1lDf5NoA\" rel=\"ugc nofollow\">TheLastWhiteMan</a>",
@@ -133574,6 +133671,51 @@
       "playbackUrl": "https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4",
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:37:43.472354+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "doa_1949",
+      "title": "D.O.A.",
+      "description": "D.O.A. (1950) is a film noir drama film directed by Rudolph Maté, considered a classic of the stylistic genre. The frantically-paced plot revolves around a doomed man's quest to find out who has poisoned him – and why – before he dies. The film begins with a scene called \"perhaps one of cinema's most innovative opening sequences\" by a BBC reviewer. The scene is a long, behind-the-back tracking sequence featuring Frank Bigelow (O'Brien) walking through a hallway into a police station to report a murder: his own. Disconcertingly, the police almost seem to have been expecting him and already know who he is.",
+      "year": "1949",
+      "creator": "Leo C. Popkin",
+      "subject": "suspense;film noir;pdmovies",
+      "collection": "Film_Noir, feature_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "detailsUrl": "https://archive.org/details/doa_1949",
+      "thumbnail": "https://archive.org/services/img/doa_1949",
+      "category": "musica",
+      "files": [
+        {
+          "name": "doa_1949.mp4",
+          "format": "h.264",
+          "size": 519759194,
+          "url": "https://archive.org/download/doa_1949/doa_1949.mp4"
+        },
+        {
+          "name": "doa_1949_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 362565435,
+          "url": "https://archive.org/download/doa_1949/doa_1949_512kb.mp4"
+        },
+        {
+          "name": "doa_1949.mpeg",
+          "format": "MPEG2",
+          "size": 3895545860,
+          "url": "https://archive.org/download/doa_1949/doa_1949.mpeg"
+        },
+        {
+          "name": "doa_1949.ogv",
+          "format": "Ogg Video",
+          "size": 358156945,
+          "url": "https://archive.org/download/doa_1949/doa_1949.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/doa_1949/doa_1949.mp4",
+      "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+      "validatedAt": "2026-12-25T13:52:37.022988+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -144214,6 +144356,52 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2022/10/07/133932-758336585_large.mp4",
       "validatedAt": "2026-11-23T18:18:53.870057+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "SPIDERBABY1964_0",
+      "title": "SPIDER BABY  1964",
+      "description": "CLASSIC HORROR FILM WITH LON CHANEY",
+      "year": "",
+      "creator": "",
+      "subject": "",
+      "collection": "SciFi_Horror, feature_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "detailsUrl": "https://archive.org/details/SPIDERBABY1964_0",
+      "thumbnail": "https://archive.org/services/img/SPIDERBABY1964_0",
+      "category": "musica",
+      "files": [
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4",
+          "format": "h.264",
+          "size": 503096654,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4"
+        },
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 349996814,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video_512kb.mp4"
+        },
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video.mpg",
+          "format": "MPEG1",
+          "size": 812470272,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mpg"
+        },
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video.ogv",
+          "format": "Ogg Video",
+          "size": 346548200,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4",
+      "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+      "format": "Video",
+      "validatedAt": "2026-12-25T13:52:37.582383+00:00",
+      "source": "internet-archive",
       "moderationPolicy": "paused"
     },
     {
@@ -169856,7 +170044,7 @@
     {
       "key": "historia",
       "title": "História",
-      "count": 457,
+      "count": 460,
       "path": "catalog/historia.json"
     },
     {
@@ -169868,7 +170056,7 @@
     {
       "key": "musica",
       "title": "Música e shows",
-      "count": 475,
+      "count": 477,
       "path": "catalog/musica.json"
     }
   ],

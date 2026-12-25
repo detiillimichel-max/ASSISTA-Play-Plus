@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-24T14:01:33.548571+00:00",
-  "count": 475,
+  "updatedAt": "2026-12-25T13:53:49.196502+00:00",
+  "count": 477,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -4349,6 +4349,51 @@
       "playbackUrl": "https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4",
       "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
       "validatedAt": "2026-10-20T16:37:43.472354+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "doa_1949",
+      "title": "D.O.A.",
+      "description": "D.O.A. (1950) is a film noir drama film directed by Rudolph Maté, considered a classic of the stylistic genre. The frantically-paced plot revolves around a doomed man's quest to find out who has poisoned him – and why – before he dies. The film begins with a scene called \"perhaps one of cinema's most innovative opening sequences\" by a BBC reviewer. The scene is a long, behind-the-back tracking sequence featuring Frank Bigelow (O'Brien) walking through a hallway into a police station to report a murder: his own. Disconcertingly, the police almost seem to have been expecting him and already know who he is.",
+      "year": "1949",
+      "creator": "Leo C. Popkin",
+      "subject": "suspense;film noir;pdmovies",
+      "collection": "Film_Noir, feature_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "detailsUrl": "https://archive.org/details/doa_1949",
+      "thumbnail": "https://archive.org/services/img/doa_1949",
+      "category": "musica",
+      "files": [
+        {
+          "name": "doa_1949.mp4",
+          "format": "h.264",
+          "size": 519759194,
+          "url": "https://archive.org/download/doa_1949/doa_1949.mp4"
+        },
+        {
+          "name": "doa_1949_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 362565435,
+          "url": "https://archive.org/download/doa_1949/doa_1949_512kb.mp4"
+        },
+        {
+          "name": "doa_1949.mpeg",
+          "format": "MPEG2",
+          "size": 3895545860,
+          "url": "https://archive.org/download/doa_1949/doa_1949.mpeg"
+        },
+        {
+          "name": "doa_1949.ogv",
+          "format": "Ogg Video",
+          "size": 358156945,
+          "url": "https://archive.org/download/doa_1949/doa_1949.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/doa_1949/doa_1949.mp4",
+      "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+      "validatedAt": "2026-12-25T13:52:37.022988+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -14989,6 +15034,52 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2022/10/07/133932-758336585_large.mp4",
       "validatedAt": "2026-11-23T18:18:53.870057+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "SPIDERBABY1964_0",
+      "title": "SPIDER BABY  1964",
+      "description": "CLASSIC HORROR FILM WITH LON CHANEY",
+      "year": "",
+      "creator": "",
+      "subject": "",
+      "collection": "SciFi_Horror, feature_films, moviesandfilms",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/licenses/by/3.0/",
+      "detailsUrl": "https://archive.org/details/SPIDERBABY1964_0",
+      "thumbnail": "https://archive.org/services/img/SPIDERBABY1964_0",
+      "category": "musica",
+      "files": [
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4",
+          "format": "h.264",
+          "size": 503096654,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4"
+        },
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video_512kb.mp4",
+          "format": "512Kb MPEG4",
+          "size": 349996814,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video_512kb.mp4"
+        },
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video.mpg",
+          "format": "MPEG1",
+          "size": 812470272,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mpg"
+        },
+        {
+          "name": "SPIDER_BABY_1964_mpeg2video_mpeg2video.ogv",
+          "format": "Ogg Video",
+          "size": 346548200,
+          "url": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SPIDERBABY1964_0/SPIDER_BABY_1964_mpeg2video_mpeg2video.mp4",
+      "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+      "format": "Video",
+      "validatedAt": "2026-12-25T13:52:37.582383+00:00",
+      "source": "internet-archive",
       "moderationPolicy": "paused"
     },
     {

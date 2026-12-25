@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-24T14:01:33.548571+00:00",
-  "count": 457,
+  "updatedAt": "2026-12-25T13:53:49.196502+00:00",
+  "count": 460,
   "items": [
     {
       "identifier": "xd-38664-storyof-civilization-the-oceans-vwr",
@@ -403,6 +403,44 @@
       ],
       "playbackUrl": "https://archive.org/download/Hellstorm.ENG/Hellstorm-TheRealGenocideOfNaziGermany-EnglishHardcodedSubtitles.mp4",
       "validatedAt": "2026-10-20T16:32:25.234458+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "roman-empire-part-1_202111",
+      "title": "A Tour of the Ancient Roman Empire",
+      "description": "A Tour of the Ancient Roman Empire",
+      "year": "2021",
+      "creator": "Brother Elias",
+      "subject": "Ancient Rome, Hesiod, Works And Days, Trojan Women, Euripides, Ancient Greek Music, Great Books, Memphis, Anubis, Sun God, Plutarch, latin, Xenophon, sacred war, Cleopatra, Greek Fire, Parthenon, Rome, Christian Era, Polybius, Ark of the Covenant, Seth, Tacitus, Livy, Gibbon, Crete, Tanis, Alexander the Great, Brutus, Ancient Greek, Homer, Well of the Souls, Hesiod, 10 Commandments, I Claudius, lesbos, Livy, Caesar, Indiana Jones, BBC, Iliad, Caligula, Thermopylae, Trajan, Zoroaster, Hadrian, Gladiator, Raiders of the Lost Ark, Stoicism, Roman Republic, Burial, Palastine, Michael Wood, catacombs, Troy, In Search of, salamis, In the Footsteps of, Syria, marathon, Ra, Western Civilization, Western Tradition, Ancient Egypt, Alexandria, Thebes, Sinai, Red Sea, tomb, Εὐριπίδης, Homer's Odyssey, Τρῳάδες, canobic, Mummy, Alcibiades, Heliopolis, The Mummy, Curse, gods, King Tut, Hesiod, Papyri, Pyrrhus Of Epirus, Arabia, Pyramid, Mesopotamia, Plutarch, Iraq, Levant, pagan, River, Ancient Wisdom, Hermes, Pharaoh, Croesus, 300 Spartans, Isis, Obelisk, Bubastis, Philippi, Socrates, afterlife, Leonidas, Thutmose, Moses, Classical History, Homer, Josephus, Mystery, oracle of Delphi, Literature, Learning, astronomy, Classical Lectures, classical history, Roman Senate, peloponnesian war, cosmology, Diodorus, Cambridge, Cesar, Documentary, Plato, Aristotle, Solon, ancient, Alexander the Great, Phillip of Macedon, 1st Century, Rome, Darius, rome, Xerxes, Herodotus, Thucydides, Augustus, greek, Julius Caesar, Athens, Sparta, Thebes, Nile River, Pella, Achilles, Persian, Thoth",
+      "collection": "moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/roman-empire-part-1_202111",
+      "thumbnail": "https://archive.org/services/img/roman-empire-part-1_202111",
+      "category": "historia",
+      "files": [
+        {
+          "name": "Roman Empire Part 1.mp4",
+          "format": "MPEG4",
+          "size": 227245255,
+          "url": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%201.mp4"
+        },
+        {
+          "name": "Roman Empire Part 3.mp4",
+          "format": "MPEG4",
+          "size": 196587895,
+          "url": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%203.mp4"
+        },
+        {
+          "name": "Roman Empire Part 2.mp4",
+          "format": "MPEG4",
+          "size": 194272631,
+          "url": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%202.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/roman-empire-part-1_202111/Roman%20Empire%20Part%201.mp4",
+      "validatedAt": "2026-12-25T13:51:29.185129+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -7681,6 +7719,32 @@
       ],
       "playbackUrl": "https://archive.org/download/JZ_interview_Yu_Koyo_Peya/John_Zerzan_Interview_for_Yu_Koyo_Peya.mp4",
       "validatedAt": "2026-10-21T19:42:27.939060+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "julius-caesar-1970",
+      "title": "Julius Caesar (1970)",
+      "description": "Julius Caesar (1970)",
+      "year": "1970",
+      "creator": "Brother Elias",
+      "subject": "Sounds of Ancient Rome, Hesiod, Works And Days, Trojan Women, Euripides, Ancient Greek Music, Great Books, Memphis, Anubis, Sun God, Red Sea, gods, pagan, Socrates, Mystery, oracle of Delphi, Literature, Learning, astronomy, Classical Lectures, classical history, Roman Senate, peloponnesian war, cosmology, Diodorus, Cambridge, Cesar, Documentary, Plato, Aristotle, Solon, ancient, Alexander the Great, Phillip of Macedon, 1st Century, Rome, Darius, rome, Xerxes, Herodotus, Thucydides, Augustus, greek, Julius Caesar, Athens, Sparta, Thebes, Nile River, Pella, Achilles, Persian, Thoth, Plutarch, latin, Xenophon, sacred war, Cleopatra, Greek Fire, Parthenon, Rome, Christian Era, Polybius, Seth, Tacitus, Livy, Gibbon, Crete, Tanis, Alexander the Great, Brutus, Ancient Greek, Homer, Hesiod, 10 Commandments, I Claudius, lesbos, Livy, Caesar, Indiana Jones, BBC, Iliad, Caligula, Trajan, Zoroaster, Hadrian, Gladiator, Raiders of the Lost Ark, Stoicism, Roman Republic, Burial, Palastine, Michael Wood, Troy, In Search of, salamis, In the Footsteps of, Syria, marathon, Ra, Ark of the Covenant, Well of the Souls, Thermopylae, catacombs, Western Civilization, Western Tradition, Ancient Egypt, Alexandria, Thebes, Sinai, tomb, Εὐριπίδης, Homer's Odyssey, Τρῳάδες, canobic, Mummy, Alcibiades, Heliopolis, The Mummy, Curse, King Tut, Hesiod, Papyri, Pyrrhus Of Epirus, Arabia, Pyramid, Mesopotamia, Plutarch, Iraq, Levant, River, Ancient Wisdom, Hermes, Pharaoh, Croesus, 300 Spartans, Isis, Obelisk, Bubastis, Philippi, afterlife, Leonidas, Thutmose, Moses, Classical History, Homer, Josephus",
+      "collection": "moviesandfilms",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/julius-caesar-1970",
+      "thumbnail": "https://archive.org/services/img/julius-caesar-1970",
+      "category": "historia",
+      "files": [
+        {
+          "name": "Julius Caesar 1970.mp4",
+          "format": "MPEG4",
+          "size": 1322205485,
+          "url": "https://archive.org/download/julius-caesar-1970/Julius%20Caesar%201970.mp4"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/julius-caesar-1970/Julius%20Caesar%201970.mp4",
+      "validatedAt": "2026-12-25T13:51:34.360222+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -15684,6 +15748,50 @@
       ],
       "playbackUrl": "https://archive.org/download/the-wandering-of-the-forgotten-green-city/The%20Wandering%20Automaton%20and%20the%20Enigmatic%20Green%20City%20observation%20passage%208.mp4",
       "validatedAt": "2026-12-11T23:35:42.913270+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "thewargamereel2",
+      "title": "The War Game",
+      "description": "Fictionally enacts the carnage and destruction that would result from a thermonuclear war between the Soviet Union and England. Raises questions about the societal logic that permits the existence of thermonuclear weapons. <p></p><p></p><p><b>Summary</b></p><p>Enacts the carnage and destruction that would result from a thermonuclear war between the Soviet Union and England in a fictional sequence. Raises questions about the societal logic that permits the existence of thermonuclear weapons. Produced in 1966 in England.</p>",
+      "year": "1966",
+      "creator": "Films Inc.",
+      "subject": "Educational Film, Social psychology, War (Political science), Technology and civilization",
+      "collection": "educationalfilms, ephemera",
+      "mediatype": "movies",
+      "license": "",
+      "detailsUrl": "https://archive.org/details/thewargamereel2",
+      "thumbnail": "https://archive.org/services/img/thewargamereel2",
+      "category": "historia",
+      "files": [
+        {
+          "name": "thewargamereel2.mp4",
+          "format": "h.264",
+          "size": 200255459,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel2.mp4"
+        },
+        {
+          "name": "thewargamereel1.mp4",
+          "format": "h.264",
+          "size": 117290691,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel1.mp4"
+        },
+        {
+          "name": "thewargamereel2.ogv",
+          "format": "Ogg Video",
+          "size": 144733560,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel2.ogv"
+        },
+        {
+          "name": "thewargamereel1.ogv",
+          "format": "Ogg Video",
+          "size": 84974894,
+          "url": "https://archive.org/download/thewargamereel2/thewargamereel1.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/thewargamereel2/thewargamereel2.mp4",
+      "validatedAt": "2026-12-25T13:51:28.238379+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
