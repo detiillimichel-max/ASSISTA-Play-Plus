@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-26T13:11:39.395858+00:00",
+  "updatedAt": "2026-12-27T13:25:58.582217+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
   "metadataChecksThisRun": 111,
@@ -93,7 +93,7 @@
       "errors": 0,
       "status": "unavailable",
       "partialResultsKept": true,
-      "requestErrors": 3
+      "requestErrors": 1
     },
     "prelinger": {
       "requests": 1,
@@ -299,15 +299,7 @@
         "library_of_congress": [
           {
             "type": "request",
-            "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "HTTP Error 520: <none>"
+            "error": "Expecting value: line 1 column 238188 (char 238187)"
           }
         ],
         "other": [
