@@ -1,8 +1,8 @@
 {
   "category": "historia",
   "title": "História",
-  "updatedAt": "2026-12-27T13:25:58.582217+00:00",
-  "count": 460,
+  "updatedAt": "2026-12-28T16:51:22.426035+00:00",
+  "count": 461,
   "items": [
     {
       "identifier": "xd-38664-storyof-civilization-the-oceans-vwr",
@@ -11019,6 +11019,34 @@
       "playbackUrl": "https://archive.org/download/PCLongplay1026SidMeiersCivilizationIV/PC_Longplay_1026_Sid_Meiers_Civilization_IV.mp4",
       "validatedAt": "2026-10-21T19:42:43.330972+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:137573",
+      "source": "pixabay",
+      "source_id": "137573",
+      "title": "Petra, Jordan, Treasury, Al-Khazneh, Nabataean, Ancient, Archaeology, Landmark, Architecture, Rock-cut, Facade, Sandstone, Canyon, Siq, Desert, History, Tourism, Travel, Monument, Carving, Camera movement",
+      "description": "",
+      "creator": "ucuzucuyorum",
+      "category": "historia",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-137573/",
+      "sourceUrl": "https://pixabay.com/videos/id-137573/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:18.070412+00:00",
+      "files": [
+        {
+          "name": "Petra, Jordan, Treasury, Al-Khazneh, Nabataean, Ancient, Archaeology, Landmark, Architecture, Rock-cut, Facade, Sandstone, Canyon, Siq, Desert, History, Tourism, Travel, Monument, Carving, Camera movement",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/11/03/137573-766917914_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/11/03/137573-766917914_large.mp4",
+      "validatedAt": "2026-12-28T16:51:22.422108+00:00",
       "moderationPolicy": "paused"
     },
     {

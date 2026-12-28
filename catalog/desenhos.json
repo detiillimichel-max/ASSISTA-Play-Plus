@@ -1,8 +1,8 @@
 {
   "category": "desenhos",
   "title": "Desenhos",
-  "updatedAt": "2026-12-27T13:25:58.582217+00:00",
-  "count": 618,
+  "updatedAt": "2026-12-28T16:51:22.426035+00:00",
+  "count": 625,
   "items": [
     {
       "identifier": "opening-to-blues-clues-stop-look-and-listen-2000-vhs-1080p",
@@ -5362,6 +5362,174 @@
       "playbackUrl": "https://archive.org/download/Breakfas1939/Breakfas1939_edit.mp4",
       "validatedAt": "2026-10-16T11:38:17.937119+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41821775",
+      "source": "pexels",
+      "source_id": "41821775",
+      "title": "Brecht Corbeel — vídeo 41821775",
+      "description": "",
+      "creator": "Brecht Corbeel",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41821775/pexels-photo-41821775.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/colorful-animated-fish-with-boat-background-41821775/",
+      "sourceUrl": "https://www.pexels.com/video/colorful-animated-fish-with-boat-background-41821775/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:14.667483+00:00",
+      "files": [
+        {
+          "name": "Brecht Corbeel — vídeo 41821775",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41821775/17922820_640_360_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41821775/17922820_640_360_24fps.mp4",
+      "validatedAt": "2026-12-28T16:51:22.421944+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41821777",
+      "source": "pexels",
+      "source_id": "41821777",
+      "title": "Brecht Corbeel — vídeo 41821777",
+      "description": "",
+      "creator": "Brecht Corbeel",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41821777/pexels-photo-41821777.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/whimsical-toy-train-with-animated-chickens-41821777/",
+      "sourceUrl": "https://www.pexels.com/video/whimsical-toy-train-with-animated-chickens-41821777/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:14.667507+00:00",
+      "files": [
+        {
+          "name": "Brecht Corbeel — vídeo 41821777",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41821777/17922835_640_360_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41821777/17922835_640_360_24fps.mp4",
+      "validatedAt": "2026-12-28T16:51:22.421969+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41821788",
+      "source": "pexels",
+      "source_id": "41821788",
+      "title": "Brecht Corbeel — vídeo 41821788",
+      "description": "",
+      "creator": "Brecht Corbeel",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41821788/pexels-photo-41821788.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/cute-animated-penguin-adventure-in-ice-world-41821788/",
+      "sourceUrl": "https://www.pexels.com/video/cute-animated-penguin-adventure-in-ice-world-41821788/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:14.667529+00:00",
+      "files": [
+        {
+          "name": "Brecht Corbeel — vídeo 41821788",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41821788/17922713_640_360_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41821788/17922713_640_360_24fps.mp4",
+      "validatedAt": "2026-12-28T16:51:22.421981+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41821791",
+      "source": "pexels",
+      "source_id": "41821791",
+      "title": "Brecht Corbeel — vídeo 41821791",
+      "description": "",
+      "creator": "Brecht Corbeel",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41821791/pexels-photo-41821791.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/colorful-mechanical-plant-animation-loop-41821791/",
+      "sourceUrl": "https://www.pexels.com/video/colorful-mechanical-plant-animation-loop-41821791/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:14.667650+00:00",
+      "files": [
+        {
+          "name": "Brecht Corbeel — vídeo 41821791",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41821791/17922657_640_360_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41821791/17922657_640_360_24fps.mp4",
+      "validatedAt": "2026-12-28T16:51:22.422004+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41821798",
+      "source": "pexels",
+      "source_id": "41821798",
+      "title": "Brecht Corbeel — vídeo 41821798",
+      "description": "",
+      "creator": "Brecht Corbeel",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41821798/pexels-photo-41821798.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/animated-underwater-scene-with-colorful-fish-41821798/",
+      "sourceUrl": "https://www.pexels.com/video/animated-underwater-scene-with-colorful-fish-41821798/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:14.667632+00:00",
+      "files": [
+        {
+          "name": "Brecht Corbeel — vídeo 41821798",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41821798/17922847_640_360_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41821798/17922847_640_360_24fps.mp4",
+      "validatedAt": "2026-12-28T16:51:22.421994+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:41916119",
+      "source": "pexels",
+      "source_id": "41916119",
+      "title": "Brecht Corbeel — vídeo 41916119",
+      "description": "",
+      "creator": "Brecht Corbeel",
+      "category": "desenhos",
+      "thumbnail": "https://images.pexels.com/videos/41916119/pexels-photo-41916119.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+      "detailsUrl": "https://www.pexels.com/video/animated-bee-hovering-over-flower-circle-41916119/",
+      "sourceUrl": "https://www.pexels.com/video/animated-bee-hovering-over-flower-circle-41916119/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:14.667667+00:00",
+      "files": [
+        {
+          "name": "Brecht Corbeel — vídeo 41916119",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/41916119/17959481_640_360_24fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/41916119/17959481_640_360_24fps.mp4",
+      "validatedAt": "2026-12-28T16:51:22.422014+00:00",
       "moderationPolicy": "paused"
     },
     {
@@ -26922,6 +27090,34 @@
       "playbackUrl": "https://archive.org/download/transformers-prime-complete-tv-series/Transformers%20Prime%20-%201x12%20-%20Predatory.mp4",
       "validatedAt": "2026-10-21T19:38:00.490783+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:130940",
+      "source": "pixabay",
+      "source_id": "130940",
+      "title": "truck, wheel, tire, road, driving, vehicle, lorry, animation, anime, two-dimensional animation, close-up, low-angle, motion, undercarriage, asphalt, transport, heavy vehicle, shadow, daylight, cinematic",
+      "description": "",
+      "creator": "miukia_aki",
+      "category": "desenhos",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-130940/",
+      "sourceUrl": "https://pixabay.com/videos/id-130940/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:18.638467+00:00",
+      "files": [
+        {
+          "name": "truck, wheel, tire, road, driving, vehicle, lorry, animation, anime, two-dimensional animation, close-up, low-angle, motion, undercarriage, asphalt, transport, heavy vehicle, shadow, daylight, cinematic",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2022/09/11/130940-748595980_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2022/09/11/130940-748595980_large.mp4",
+      "validatedAt": "2026-12-28T16:51:22.422124+00:00",
       "moderationPolicy": "paused"
     },
     {

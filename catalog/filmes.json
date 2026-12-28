@@ -1,8 +1,8 @@
 {
   "category": "filmes",
   "title": "Filmes",
-  "updatedAt": "2026-12-27T13:25:58.582217+00:00",
-  "count": 728,
+  "updatedAt": "2026-12-28T16:51:22.426035+00:00",
+  "count": 729,
   "items": [
     {
       "identifier": "cannibal-holocaust-1980-720p",
@@ -19912,6 +19912,34 @@
       "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
       "validatedAt": "2026-12-20T12:21:58.280700+00:00",
       "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:383541",
+      "source": "pixabay",
+      "source_id": "383541",
+      "title": "sunset, golden hour, reflection, ocean, sea, water, waves, ripples, sunlight, horizon, scenic, landscape, nature, marine, outdoors, glow, twilight, sun glint, natural, evening",
+      "description": "",
+      "creator": "Mario_Krimer",
+      "category": "filmes",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-383541/",
+      "sourceUrl": "https://pixabay.com/videos/id-383541/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:15.167154+00:00",
+      "files": [
+        {
+          "name": "sunset, golden hour, reflection, ocean, sea, water, waves, ripples, sunlight, horizon, scenic, landscape, nature, marine, outdoors, glow, twilight, sun glint, natural, evening",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2026/10/19/383541_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2026/10/19/383541_large.mp4",
+      "validatedAt": "2026-12-28T16:51:22.422038+00:00",
       "moderationPolicy": "paused"
     },
     {

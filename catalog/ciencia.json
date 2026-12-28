@@ -1,8 +1,8 @@
 {
   "category": "ciencia",
   "title": "Ciência e espaço",
-  "updatedAt": "2026-12-27T13:25:58.582217+00:00",
-  "count": 528,
+  "updatedAt": "2026-12-28T16:51:22.426035+00:00",
+  "count": 529,
   "items": [
     {
       "identifier": "30482ManIntoSpacePart1",
@@ -15204,6 +15204,34 @@
       ],
       "playbackUrl": "https://videos.pexels.com/video-files/8381577/8381577-hd_1080_1920_25fps.mp4",
       "validatedAt": "2026-10-21T19:48:33.482246+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pexels:8381578",
+      "source": "pexels",
+      "source_id": "8381578",
+      "title": "Pavel Danilyuk — vídeo 8381578",
+      "description": "",
+      "creator": "Pavel Danilyuk",
+      "category": "ciencia",
+      "thumbnail": "https://images.pexels.com/videos/8381578/pexels-photo-8381578.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+      "detailsUrl": "https://www.pexels.com/video/side-view-of-a-person-using-a-microscope-in-a-lab-8381578/",
+      "sourceUrl": "https://www.pexels.com/video/side-view-of-a-person-using-a-microscope-in-a-lab-8381578/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:09.533509+00:00",
+      "files": [
+        {
+          "name": "Pavel Danilyuk — vídeo 8381578",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://videos.pexels.com/video-files/8381578/8381578-hd_1080_1920_25fps.mp4"
+        }
+      ],
+      "playbackUrl": "https://videos.pexels.com/video-files/8381578/8381578-hd_1080_1920_25fps.mp4",
+      "validatedAt": "2026-12-28T16:51:22.421874+00:00",
       "moderationPolicy": "paused"
     },
     {

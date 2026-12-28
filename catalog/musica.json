@@ -1,8 +1,8 @@
 {
   "category": "musica",
   "title": "Música e shows",
-  "updatedAt": "2026-12-27T13:25:58.582217+00:00",
-  "count": 477,
+  "updatedAt": "2026-12-28T16:51:22.426035+00:00",
+  "count": 478,
   "items": [
     {
       "identifier": "notongue2-july1994",
@@ -11297,6 +11297,34 @@
       ],
       "playbackUrl": "https://cdn.pixabay.com/video/2023/08/14/175995-854496228_large.mp4",
       "validatedAt": "2026-10-21T19:48:33.484289+00:00",
+      "moderationPolicy": "paused"
+    },
+    {
+      "identifier": "pixabay:33522",
+      "source": "pixabay",
+      "source_id": "33522",
+      "title": "music, musical-note, treble-clef, eighth-note, note, melody, rhythm, musical-symbol, musical-notation, animation, floating, motion, blue-background, black, abstract, pattern, illustration, graphic, sound, composition",
+      "description": "",
+      "creator": "Prora",
+      "category": "musica",
+      "thumbnail": "",
+      "detailsUrl": "https://pixabay.com/videos/id-33522/",
+      "sourceUrl": "https://pixabay.com/videos/id-33522/",
+      "license": "",
+      "licenseUrl": "",
+      "mediaType": "video",
+      "mimeType": "video/mp4",
+      "collectedAt": "2026-12-28T16:47:17.565097+00:00",
+      "files": [
+        {
+          "name": "music, musical-note, treble-clef, eighth-note, note, melody, rhythm, musical-symbol, musical-notation, animation, floating, motion, blue-background, black, abstract, pattern, illustration, graphic, sound, composition",
+          "format": "video/mp4",
+          "size": 0,
+          "url": "https://cdn.pixabay.com/video/2020/03/11/33522-397143851_large.mp4"
+        }
+      ],
+      "playbackUrl": "https://cdn.pixabay.com/video/2020/03/11/33522-397143851_large.mp4",
+      "validatedAt": "2026-12-28T16:51:22.422094+00:00",
       "moderationPolicy": "paused"
     },
     {
