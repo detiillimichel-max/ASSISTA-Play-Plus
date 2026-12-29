@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-28T16:51:22.426035+00:00",
+  "updatedAt": "2026-12-29T15:08:42.450964+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
   "metadataChecksThisRun": 111,
-  "multiSourceAcceptedThisRun": 11,
+  "multiSourceAcceptedThisRun": 0,
   "sourceMetrics": {
     "pexels": {
       "requests": 1,
@@ -91,9 +91,8 @@
       "found": 0,
       "accepted": 0,
       "errors": 0,
-      "status": "unavailable",
-      "partialResultsKept": true,
-      "requestErrors": 2
+      "status": "no_results",
+      "partialResultsKept": true
     },
     "prelinger": {
       "requests": 1,
@@ -191,20 +190,14 @@
     },
     "_runtime": {
       "cacheTtlDays": 5,
-      "cacheHits": 1,
-      "cacheMisses": 249,
+      "cacheHits": 228,
+      "cacheMisses": 22,
       "apiRateBudgetRatio": 0.3,
       "apiRequests": {
-        "pexels": 8,
-        "pixabay": 8,
-        "nasa": 134,
-        "wikimedia_commons": 7,
-        "europeana": 5,
         "dvids": 5,
         "dpla": 6,
         "twitch": 8,
-        "library_of_congress": 5,
-        "internet_archive": 1
+        "library_of_congress": 2
       },
       "apiBudgets": {
         "pexels": 60,
@@ -300,16 +293,6 @@
           {
             "type": "request",
             "error": "HTTP Error 404: Not Found"
-          }
-        ],
-        "library_of_congress": [
-          {
-            "type": "request",
-            "error": "The read operation timed out"
-          },
-          {
-            "type": "request",
-            "error": "The read operation timed out"
           }
         ],
         "other": [
@@ -33537,45 +33520,6 @@
       "playbackUrl": "https://archive.org/download/SteptoeAndSon1x04/Steptoe%20And%20Son_%20S1E4%20-%20The%20Diploma.mp4",
       "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
       "validatedAt": "2026-10-21T19:39:23.377411+00:00",
-      "source": "internet-archive",
-      "moderationPolicy": "paused"
-    },
-    {
-      "identifier": "SteptoeAndSonS1xE2ThePiano",
-      "title": "Steptoe and Son - S1 x E2 - The Piano",
-      "description": "Harold is offered a piano, providing he moves it himself. He gets Albert\n to help, only to find out that it is on the top floor of a block of \nflats.<br /><br />Wilfrid Brambell as Albert Steptoe<br />Harry H. Corbett as Harold Steptoe<br /><br />Written by Ray Galton and Alan Simpson<br />Directed by Duncan Wood<br /><br />First aired: 21 June 1962<br />",
-      "year": "1962",
-      "creator": "BBC",
-      "subject": "classic tv, british, sitcom, funny, humour, humor, bbc, steptoe, and, son, sanford and son",
-      "collection": "classic_tv_1960s, classic_tv, television",
-      "mediatype": "movies",
-      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "detailsUrl": "https://archive.org/details/SteptoeAndSonS1xE2ThePiano",
-      "thumbnail": "https://archive.org/services/img/SteptoeAndSonS1xE2ThePiano",
-      "category": "comedia",
-      "files": [
-        {
-          "name": "Steptoe And Son_ S1E2 - The Piano.mp4",
-          "format": "h.264",
-          "size": 183998355,
-          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4"
-        },
-        {
-          "name": "Steptoe And Son_ S1E2 - The Piano.avi",
-          "format": "Cinepack",
-          "size": 133920198,
-          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.avi"
-        },
-        {
-          "name": "Steptoe And Son_ S1E2 - The Piano.ogv",
-          "format": "Ogg Video",
-          "size": 131080618,
-          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.ogv"
-        }
-      ],
-      "playbackUrl": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4",
-      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "validatedAt": "2026-10-20T16:30:41.695608+00:00",
       "source": "internet-archive",
       "moderationPolicy": "paused"
     },
@@ -164973,6 +164917,45 @@
       "moderationPolicy": "paused"
     },
     {
+      "identifier": "SteptoeAndSonS1xE2ThePiano",
+      "title": "Steptoe and Son - S1 x E2 - The Piano",
+      "description": "Harold is offered a piano, providing he moves it himself. He gets Albert\n to help, only to find out that it is on the top floor of a block of \nflats.<br /><br />Wilfrid Brambell as Albert Steptoe<br />Harry H. Corbett as Harold Steptoe<br /><br />Written by Ray Galton and Alan Simpson<br />Directed by Duncan Wood<br /><br />First aired: 21 June 1962<br />",
+      "year": "1962",
+      "creator": "BBC",
+      "subject": "classic tv, british, sitcom, funny, humour, humor, bbc, steptoe, and, son, sanford and son",
+      "collection": "classic_tv_1960s, classic_tv, television",
+      "mediatype": "movies",
+      "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "detailsUrl": "https://archive.org/details/SteptoeAndSonS1xE2ThePiano",
+      "thumbnail": "https://archive.org/services/img/SteptoeAndSonS1xE2ThePiano",
+      "category": "series",
+      "files": [
+        {
+          "name": "Steptoe And Son_ S1E2 - The Piano.mp4",
+          "format": "h.264",
+          "size": 183998355,
+          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4"
+        },
+        {
+          "name": "Steptoe And Son_ S1E2 - The Piano.avi",
+          "format": "Cinepack",
+          "size": 133920198,
+          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.avi"
+        },
+        {
+          "name": "Steptoe And Son_ S1E2 - The Piano.ogv",
+          "format": "Ogg Video",
+          "size": 131080618,
+          "url": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.ogv"
+        }
+      ],
+      "playbackUrl": "https://archive.org/download/SteptoeAndSonS1xE2ThePiano/Steptoe%20And%20Son_%20S1E2%20-%20The%20Piano.mp4",
+      "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "validatedAt": "2026-10-20T16:30:41.695608+00:00",
+      "source": "internet-archive",
+      "moderationPolicy": "paused"
+    },
+    {
       "identifier": "11May2017",
       "title": "Steve Rimmer",
       "description": "Daily video show for students of English. We offer a wide range of podcasts delivered in handy bite size bits. Great for teachers, students and quite frankly anyone who likes their podcasts in small manageable chunks! Not fussy with a particular topic? Just skip to the next episode!  Broadcasting from England. Featuring books, jokes and loads of fun! Throughout our broadcasts we encourage families to rediscover the pleasures of reading books together. Check-out our daily book suggestions. In the Summer of 2016 we launched our new campaign to get everyone more involved in sports and to understand the many benefits that regular exercise brings to both our mental and physical health. All videos on this topic have been produced out on location in all the beautiful local parks and sports centres. We offer encouragement and motivation to every single one of our viewers considering taking-up a new sport or getting-back into an old one.  Whilst this campaign does have a particular focus on women and girls who are greatly unrepresented in most sports and at most levels, generally it's open to all. We continue to try to get as many of you as we can to switch off the TV and to spend more of y",
@@ -170351,7 +170334,7 @@
     {
       "key": "series",
       "title": "Séries",
-      "count": 471,
+      "count": 472,
       "path": "catalog/series.json"
     },
     {
@@ -170363,7 +170346,7 @@
     {
       "key": "comedia",
       "title": "Comédia",
-      "count": 387,
+      "count": 386,
       "path": "catalog/comedia.json"
     },
     {
