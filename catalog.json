@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "Internet Archive + fontes públicas configuradas",
-  "updatedAt": "2026-12-29T15:08:42.450964+00:00",
+  "updatedAt": "2026-12-30T14:26:50.460155+00:00",
   "candidateTarget": 3000,
   "candidatesCollectedThisRun": 3000,
   "metadataChecksThisRun": 111,
@@ -91,8 +91,9 @@
       "found": 0,
       "accepted": 0,
       "errors": 0,
-      "status": "no_results",
-      "partialResultsKept": true
+      "status": "unavailable",
+      "partialResultsKept": true,
+      "requestErrors": 1
     },
     "prelinger": {
       "requests": 1,
@@ -293,6 +294,12 @@
           {
             "type": "request",
             "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "library_of_congress": [
+          {
+            "type": "request",
+            "error": "The read operation timed out"
           }
         ],
         "other": [
